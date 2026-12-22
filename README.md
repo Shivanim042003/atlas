@@ -92,6 +92,20 @@ Code map: `src/atlas/retrieve.py` (retrieval), `routing.py` (per-company queries
 Run `py scripts\bootstrap_ci.py RUN_FOLDER --questions eval\finance_heldout2.json` for confidence intervals on a saved run;
 CI (`.github/workflows/ci.yml`) runs lint and the test suite on Python 3.11 and 3.12.
 
+## Speed and cost
+
+Measured once with `scripts/latency_cost.py` on the 36 questions of set 4, asked as the guest role, with `qwen/qwen-2.5-72b-instruct` through OpenRouter, from a home network rather than a server. Raw results: `eval/runs/latency_heldout4.json`.
+
+| Queries | n | p50 | p95 | mean |
+|---|---|---|---|---|
+| all | 36 | 1,277 ms | 2,487 ms | 1,276 ms |
+| reached the model | 31 | 1,317 ms | 2,487 ms | 1,479 ms |
+| answered or refused without the model | 5 | 13 ms | 33 ms | 18 ms |
+
+Cost: 165,411 prompt tokens and 1,137 completion tokens over the 36 queries, at OpenRouter's listed $0.36 and $0.40 per million tokens. That is about $0.0017 per query ($0.0019 per model call, about $1.67 per 1,000 queries). Prompt tokens dominate: roughly 5,300 per model call.
+
+Caveats: one run of 36 queries, so the 95th percentile rests on a handful of slow calls; latency depends on the hosted model's load and on the network; the price is the listed price at the time; indexing time is not included. Queries refused before the model is called are answered in tens of milliseconds.
+
 ## Limits
 
 - The Northbridge documents are invented; the filings are read from their PDF text layer. Nothing here shows robust OCR
