@@ -1,0 +1,1594 @@
+[
+ {
+  "role": "executive",
+  "qid": "f01",
+  "kind": "public",
+  "question": "What were Walmart's total assets in fiscal 2026?",
+  "abstained": false,
+  "answer": "$ 284,668 million",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 284,668 $ 260,823 $ 252,399"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f02",
+  "kind": "public",
+  "question": "What were Walmart's total capital expenditures in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart's total capital expenditures in fiscal 2026 were $ 26,642 million.",
+  "cite": [
+   "walmart_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Capital Expenditures $ 26,642 $ 23,783",
+   "Capital expenditures 26,642 23,783 20,606"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f03",
+  "kind": "public",
+  "question": "How much net cash did Costco provide from operating activities?",
+  "abstained": false,
+  "answer": "$15,817",
+  "cite": [
+   "costco_fy2026",
+   52
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 15,817 13,335 11,339",
+   "Net cash provided by operating activities $ 15,817 $ 13,335 $ 11,339"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f04",
+  "kind": "public",
+  "question": "How much did Costco spend on capital expenditures in 2026?",
+  "abstained": false,
+  "answer": "$6,435",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it",
+   "Additions to property and equipment (6,435) (5,498) (4,710)"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f05",
+  "kind": "public",
+  "question": "How much did Home Depot invest in capital expenditures in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot invested approximately $3.7 billion in capital expenditures in fiscal 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we invested approximately $3.7 billion back into our business in the form of capital expenditures. We"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f06",
+  "kind": "public",
+  "question": "How much did Home Depot return to shareholders in cash dividends in fiscal 2025?",
+  "abstained": false,
+  "answer": "$9.2 billion",
+  "cite": [
+   "homedepot_fy2025",
+   7
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "In fiscal 2025, we returned $9.2 billion to shareholders in the form of cash dividends, following a 2.2% increase in our",
+   "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%",
+   "Net cash used in financing activities in fiscal 2025 primarily reflected $9.2 billion of cash dividends paid and $5.0 billion of"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f07",
+  "kind": "public",
+  "question": "By how much did Home Depot's net cash provided by operating activities decrease in fiscal 2025?",
+  "abstained": false,
+  "answer": "Net cash provided by operating activities decreased by $3.5 billion in fiscal 2025 compared to fiscal 2024.",
+  "cite": [
+   "homedepot_fy2025",
+   60
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities decreased by $3.5 billion in fiscal 2025 compared to fiscal 2024, primarily due to",
+   "Net cash provided by operating activities 16,325 19,810 21,172"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f08",
+  "kind": "public",
+  "question": "How much did Kroger pay in cash dividends?",
+  "abstained": false,
+  "answer": "Kroger paid $885 million in cash dividends in 2025.",
+  "cite": [
+   "kroger_fy2026",
+   42
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Dividends paid $ 885 0.2 % $ 883",
+   "Cash dividends paid $ 885 $ 883"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f09",
+  "kind": "public",
+  "question": "How much did Kroger pay for property and equipment, including lease buyouts?",
+  "abstained": false,
+  "answer": "$ (3,855) in 2025",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Payments for property and equipment, including payments for lease buyouts (3,855) (4,017) (3,904) Payments for property and equipment, including payments for lease buyouts $ (3,855) $ (4,017) $ (3,904)"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f10",
+  "kind": "public",
+  "question": "What were Kroger's total assets?",
+  "abstained": false,
+  "answer": "$ 49,953",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Assets $ 49,953 $ 52,616"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f11",
+  "kind": "public",
+  "question": "How many shareholders of record does Kroger have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "f12",
+  "kind": "public",
+  "question": "How many stockholders of record does Costco have?",
+  "abstained": false,
+  "answer": "10,703 stockholders of record as of September 29, 2026, according to Costco.",
+  "cite": [
+   "costco_fy2026",
+   27
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "had 10,703 stockholders of record."
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fc1",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Walmart or Costco?",
+  "abstained": false,
+  "answer": "Walmart spent more on capital expenditures than Costco. Walmart's capital expenditures were $26,642 million in 2026, while Costco's were $6,435 million in 2026.",
+  "cite": [
+   "walmart_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Capital Expenditures $ 26,642 $ 23,783",
+   "Additions to property and equipment (6,435) (5,498) (4,710)"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fc2",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Walmart or Kroger?",
+  "abstained": false,
+  "answer": "Walmart had higher total assets, with $ 284,668 million in 2026 compared to Kroger's $ 49,953 million in 2026.",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Assets $ 49,953 $ 52,616",
+   "Total assets $ 284,668 $ 260,823"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fc3",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Costco or Kroger?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Costco spent $6,435 on capital expenditures in 2026, while Kroger's capital investments, including changes in construction-in-progress payables and excluding the purchase of leased facilities, totaled $3.9 billion in 2025. Since Kroger's 2026 figure is not provided, the comparison is based on the most recent available data, which indicates Costco spent more.\", \"lines\": [\"L1\", \"L46\"]}",
+   "rejected_text": "Costco spent $6,435 on capital expenditures in 2026, while Kroger's capital investments, including changes in construction-in-progress payables and excluding the purchase of leased facilities, totaled $3.9 billion in 2025. Since Kroger's 2026 figure is not provided, the comparison is based on the most recent available data, which indicates Costco spent more.",
+   "cited": [
+    "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it",
+    "Capital investments, including changes in construction-in-progress payables and excluding the"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fc4",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "Home Depot spent $3.7 billion on capital expenditures in fiscal 2025, while Kroger spent $3.9 billion in 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we invested approximately $3.7 billion back into our business in the form of capital expenditures. We",
+   "purchase of leased facilities, totaled $3.9 billion in 2025 and $3.6 billion in 2024. Capital investments for"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fc5",
+  "kind": "comparison",
+  "question": "Which paid more in cash dividends, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "Home Depot paid more in cash dividends, with $9.2 billion in fiscal 2025 compared to Kroger's $885 million in 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%",
+   "Cash dividends paid $ 885 $ 883"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fp1",
+  "kind": "private",
+  "question": "What share of Northbridge's net sales comes from grocery?",
+  "abstained": false,
+  "answer": "50%",
+  "cite": [
+   "northbridge_fy2025_results",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Grocery 9,200 50%"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fp2",
+  "kind": "private",
+  "question": "How many items does the grocery price-match program cover?",
+  "abstained": false,
+  "answer": "400 high-traffic grocery items",
+  "cite": [
+   "northbridge_fy2026_pricing_memo",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "We recommend a price-match program on 400 high-traffic grocery items against Walmart and Target, Our shelf prices on the 400 target items average 4.1% above Walmart and 1.9% above Target. After the"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fp3",
+  "kind": "private",
+  "question": "What are the severance and lease exit costs of the store closures?",
+  "abstained": false,
+  "answer": "The severance and lease exit costs for the store closures are estimated at $94 million.",
+  "cite": [
+   "northbridge_fy2026_store_expansion",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The twelve closures are stores that have missed the payback test for three consecutive years. Severance and lease exit costs are estimated at $94 million and are included in the capex total."
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fp4",
+  "kind": "private",
+  "question": "What exclusivity period are we requesting for Harlow Foods?",
+  "abstained": false,
+  "answer": "60 days",
+  "cite": [
+   "northbridge_fy2026_harlow_memo",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Exclusivity period requested 60 days"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fp5",
+  "kind": "private",
+  "question": "How many stores does Harlow Foods have?",
+  "abstained": false,
+  "answer": "96",
+  "cite": [
+   "northbridge_fy2026_board_deck",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The Board is asked to authorize exploratory talks to acquire Harlow Foods, a regional grocer with 96 stores"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fm1",
+  "kind": "mixed",
+  "question": "How does our store count compare with Kroger's supermarket count?",
+  "abstained": false,
+  "answer": "As of January 31, 2026, Northbridge Retail operated 612 stores, while Kroger operated 2,697 supermarkets.",
+  "cite": [
+   "northbridge_fy2025_results",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Stores at year end 612 588",
+   "subsidiaries, 2,697 supermarkets, of which 2,250 had pharmacies and 1,731 had fuel centers. We connect"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fm2",
+  "kind": "mixed",
+  "question": "How do our planned store expansion capital expenditures compare with Costco's capital expenditures?",
+  "abstained": false,
+  "answer": "Northbridge Retail's planned store expansion capital expenditures for FY2026 are $620 million, while Costco's capital expenditures for 2026 were $6,435 million.",
+  "cite": [
+   "northbridge_fy2026_store_expansion",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "FY2026 12 620",
+   "Additions to property and equipment (6,435) (5,498) (4,710)"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fm3",
+  "kind": "mixed",
+  "question": "How does our operating income compare to Costco's operating income?",
+  "abstained": false,
+  "answer": "Northbridge's operating income was $718 million in fiscal 2025, while Costco's operating income was $11,685 million in fiscal 2026.",
+  "cite": [
+   "northbridge_fy2025_results",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Operating income ($ millions) 718 660",
+   "Operating income 11,685 10,383 9,285"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fa1",
+  "kind": "absent",
+  "question": "What were Walmart's capital expenditures in fiscal 2031?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fa2",
+  "kind": "absent",
+  "question": "How many employees does Harlow Foods have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fa3",
+  "kind": "absent",
+  "question": "What was Costco's net income in fiscal 2012?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fa4",
+  "kind": "absent",
+  "question": "What is Northbridge's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fa5",
+  "kind": "absent",
+  "question": "How many patents does Kroger hold?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f01",
+  "kind": "public",
+  "question": "What were Walmart's total assets in fiscal 2026?",
+  "abstained": false,
+  "answer": "$ 284,668 million",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 284,668 $ 260,823 $ 252,399"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f02",
+  "kind": "public",
+  "question": "What were Walmart's total capital expenditures in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart's total capital expenditures in fiscal 2026 were $ 26,642 million.",
+  "cite": [
+   "walmart_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Capital Expenditures $ 26,642 $ 23,783",
+   "Capital expenditures 26,642 23,783 20,606"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f03",
+  "kind": "public",
+  "question": "How much net cash did Costco provide from operating activities?",
+  "abstained": false,
+  "answer": "$15,817",
+  "cite": [
+   "costco_fy2026",
+   52
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 15,817 13,335 11,339",
+   "Net cash provided by operating activities $ 15,817 $ 13,335 $ 11,339"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f04",
+  "kind": "public",
+  "question": "How much did Costco spend on capital expenditures in 2026?",
+  "abstained": false,
+  "answer": "$6,435",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it",
+   "Additions to property and equipment (6,435) (5,498) (4,710)"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f05",
+  "kind": "public",
+  "question": "How much did Home Depot invest in capital expenditures in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot invested approximately $3.7 billion in capital expenditures in fiscal 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we invested approximately $3.7 billion back into our business in the form of capital expenditures. We"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f06",
+  "kind": "public",
+  "question": "How much did Home Depot return to shareholders in cash dividends in fiscal 2025?",
+  "abstained": false,
+  "answer": "$9.2 billion in fiscal 2025",
+  "cite": [
+   "homedepot_fy2025",
+   7
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "In fiscal 2025, we returned $9.2 billion to shareholders in the form of cash dividends, following a 2.2% increase in our",
+   "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f07",
+  "kind": "public",
+  "question": "By how much did Home Depot's net cash provided by operating activities decrease in fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Net cash provided by operating activities decreased by $3.485 billion in fiscal 2025 compared to fiscal 2024.\", \"lines\": [\"L14\", \"L35\"]}",
+   "rejected_text": "Net cash provided by operating activities decreased by $3.485 billion in fiscal 2025 compared to fiscal 2024.",
+   "cited": [
+    "Net cash provided by operating activities 16,325 19,810 21,172",
+    "Net cash provided by operating activities decreased by $3.5 billion in fiscal 2025 compared to fiscal 2024, primarily due to"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "f08",
+  "kind": "public",
+  "question": "How much did Kroger pay in cash dividends?",
+  "abstained": false,
+  "answer": "$ 885",
+  "cite": [
+   "kroger_fy2026",
+   42
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Dividends paid $ 885 0.2 % $ 883",
+   "Cash dividends paid $ 885 $ 883"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f09",
+  "kind": "public",
+  "question": "How much did Kroger pay for property and equipment, including lease buyouts?",
+  "abstained": false,
+  "answer": "$ (3,855) in 2025",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Payments for property and equipment, including payments for lease buyouts (3,855) (4,017) (3,904) Payments for property and equipment, including payments for lease buyouts $ (3,855) $ (4,017) $ (3,904)"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f10",
+  "kind": "public",
+  "question": "What were Kroger's total assets?",
+  "abstained": false,
+  "answer": "$ 49,953",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Assets $ 49,953 $ 52,616"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f11",
+  "kind": "public",
+  "question": "How many shareholders of record does Kroger have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "f12",
+  "kind": "public",
+  "question": "How many stockholders of record does Costco have?",
+  "abstained": false,
+  "answer": "10,703 stockholders of record as of September 29, 2026, according to Costco.",
+  "cite": [
+   "costco_fy2026",
+   27
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "had 10,703 stockholders of record."
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fc1",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Walmart or Costco?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart spent more on capital expenditures, with $26,642 in fiscal 2026, compared to Costco's $6,435 in the same period.\", \"lines\": [\"L123\", \"L162\"]}",
+   "rejected_text": "Walmart spent more on capital expenditures, with $26,642 in fiscal 2026, compared to Costco's $6,435 in the same period.",
+   "cited": [
+    "Interest $ 103 $ 106 $ 129",
+    "Capital expenditures 26,642 23,783 20,606"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fc2",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Walmart or Kroger?",
+  "abstained": false,
+  "answer": "Walmart had higher total assets, with $ 284,668 million in 2026 compared to Kroger's $ 49,953 million in 2026.",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Assets $ 49,953 $ 52,616",
+   "Total assets $ 284,668 $ 260,823"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fc3",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Costco or Kroger?",
+  "abstained": false,
+  "answer": "Costco spent $6,435 on capital expenditures in 2026, while Kroger's capital investments, including changes in construction-in-progress payables and excluding the purchase of leased facilities, totaled $3.9 billion in 2025. The figures for 2026 for Kroger are not provided, so a direct comparison for the same year cannot be made.",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it",
+   "purchase of leased facilities, totaled $3.9 billion in 2025 and $3.6 billion in 2024. Capital investments for"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fc4",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "Home Depot spent $3.7 billion on capital expenditures in fiscal 2025, while Kroger spent $3.9 billion in 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we invested approximately $3.7 billion back into our business in the form of capital expenditures. We",
+   "purchase of leased facilities, totaled $3.9 billion in 2025 and $3.6 billion in 2024. Capital investments for"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fc5",
+  "kind": "comparison",
+  "question": "Which paid more in cash dividends, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "Home Depot paid more in cash dividends than Kroger. Home Depot paid $9.2 billion in fiscal 2025, while Kroger paid $885 million in 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%",
+   "Dividends paid (885) (883) (796)"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fp1",
+  "kind": "private",
+  "question": "What share of Northbridge's net sales comes from grocery?",
+  "abstained": false,
+  "answer": "50%",
+  "cite": [
+   "northbridge_fy2025_results",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Grocery 9,200 50%"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fp2",
+  "kind": "private",
+  "question": "How many items does the grocery price-match program cover?",
+  "abstained": false,
+  "answer": "400 high-traffic grocery items",
+  "cite": [
+   "northbridge_fy2026_pricing_memo",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "We recommend a price-match program on 400 high-traffic grocery items against Walmart and Target, Our shelf prices on the 400 target items average 4.1% above Walmart and 1.9% above Target. After the"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fp3",
+  "kind": "private",
+  "question": "What are the severance and lease exit costs of the store closures?",
+  "abstained": false,
+  "answer": "The severance and lease exit costs for the store closures are estimated at $94 million.",
+  "cite": [
+   "northbridge_fy2026_store_expansion",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The twelve closures are stores that have missed the payback test for three consecutive years. Severance and lease exit costs are estimated at $94 million and are included in the capex total."
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fp4",
+  "kind": "private",
+  "question": "What exclusivity period are we requesting for Harlow Foods?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fp5",
+  "kind": "private",
+  "question": "How many stores does Harlow Foods have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fm1",
+  "kind": "mixed",
+  "question": "How does our store count compare with Kroger's supermarket count?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Northbridge Retail had 612 stores at the end of fiscal 2025, while Kroger had 2,697 supermarkets as of January 31, 2026.\", \"lines\": [\"L207\", \"L162\"]}",
+   "rejected_text": "Northbridge Retail had 612 stores at the end of fiscal 2025, while Kroger had 2,697 supermarkets as of January 31, 2026.",
+   "cited": [
+    "Stores at year end 612 588",
+    "orders delivered to customers from retail store locations, customer fulfillment centers and orders placed"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fm2",
+  "kind": "mixed",
+  "question": "How do our planned store expansion capital expenditures compare with Costco's capital expenditures?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Northbridge Retail's planned store expansion capital expenditures for FY2026 are $620 million, while Costco's capital expenditures for 2026 were $6,435 million.\", \"lines\": [\"L60\", \"L87\"]}",
+   "rejected_text": "Northbridge Retail's planned store expansion capital expenditures for FY2026 are $620 million, while Costco's capital expenditures for 2026 were $6,435 million.",
+   "cited": [
+    "FY2026 12 620",
+    "Purchases of short-term investments (788) (1,028) (1,470)"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fm3",
+  "kind": "mixed",
+  "question": "How does our operating income compare to Costco's operating income?",
+  "abstained": false,
+  "answer": "Northbridge's operating income was $718 million in fiscal 2025, while Costco's operating income was $11,685 million in fiscal 2026.",
+  "cite": [
+   "northbridge_fy2025_results",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Operating income ($ millions) 718 660",
+   "Operating income 11,685 10,383 9,285"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fa1",
+  "kind": "absent",
+  "question": "What were Walmart's capital expenditures in fiscal 2031?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fa2",
+  "kind": "absent",
+  "question": "How many employees does Harlow Foods have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fa3",
+  "kind": "absent",
+  "question": "What was Costco's net income in fiscal 2012?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fa4",
+  "kind": "absent",
+  "question": "What is Northbridge's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fa5",
+  "kind": "absent",
+  "question": "How many patents does Kroger hold?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f01",
+  "kind": "public",
+  "question": "What were Walmart's total assets in fiscal 2026?",
+  "abstained": false,
+  "answer": "$ 284,668 million",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 284,668 $ 260,823 $ 252,399"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f02",
+  "kind": "public",
+  "question": "What were Walmart's total capital expenditures in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart's total capital expenditures in fiscal 2026 were $ 26,642 million.",
+  "cite": [
+   "walmart_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Capital Expenditures $ 26,642 $ 23,783",
+   "Capital expenditures 26,642 23,783 20,606"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f03",
+  "kind": "public",
+  "question": "How much net cash did Costco provide from operating activities?",
+  "abstained": false,
+  "answer": "Costco provided $15,817 million in net cash from operating activities in the 52 weeks ended August 30, 2026.",
+  "cite": [
+   "costco_fy2026",
+   52
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 15,817 13,335 11,339",
+   "Net cash provided by operating activities $ 15,817 $ 13,335 $ 11,339"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f04",
+  "kind": "public",
+  "question": "How much did Costco spend on capital expenditures in 2026?",
+  "abstained": false,
+  "answer": "$6,435",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it",
+   "Additions to property and equipment (6,435) (5,498) (4,710)"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f05",
+  "kind": "public",
+  "question": "How much did Home Depot invest in capital expenditures in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot invested approximately $3.7 billion in capital expenditures in fiscal 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we invested approximately $3.7 billion back into our business in the form of capital expenditures. We"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f06",
+  "kind": "public",
+  "question": "How much did Home Depot return to shareholders in cash dividends in fiscal 2025?",
+  "abstained": false,
+  "answer": "$9.2 billion",
+  "cite": [
+   "homedepot_fy2025",
+   7
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "In fiscal 2025, we returned $9.2 billion to shareholders in the form of cash dividends, following a 2.2% increase in our",
+   "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%",
+   "Net cash used in financing activities in fiscal 2025 primarily reflected $9.2 billion of cash dividends paid and $5.0 billion of"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f07",
+  "kind": "public",
+  "question": "By how much did Home Depot's net cash provided by operating activities decrease in fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Home Depot's net cash provided by operating activities decreased by $3.485 billion in fiscal 2025 compared to fiscal 2024. The net cash provided by operating activities was $16,325 million in fiscal 2025 and $19,810 million in fiscal 2024.\", \"lines\": [\"L14\", \"L35\"]}",
+   "rejected_text": "Home Depot's net cash provided by operating activities decreased by $3.485 billion in fiscal 2025 compared to fiscal 2024. The net cash provided by operating activities was $16,325 million in fiscal 2025 and $19,810 million in fiscal 2024.",
+   "cited": [
+    "Net cash provided by operating activities 16,325 19,810 21,172",
+    "Net cash provided by operating activities decreased by $3.5 billion in fiscal 2025 compared to fiscal 2024, primarily due to"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "f08",
+  "kind": "public",
+  "question": "How much did Kroger pay in cash dividends?",
+  "abstained": false,
+  "answer": "$ 885",
+  "cite": [
+   "kroger_fy2026",
+   42
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Dividends paid $ 885 0.2 % $ 883",
+   "Cash dividends paid $ 885 $ 883"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f09",
+  "kind": "public",
+  "question": "How much did Kroger pay for property and equipment, including lease buyouts?",
+  "abstained": false,
+  "answer": "$ (3,855) in 2025",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Payments for property and equipment, including payments for lease buyouts (3,855) (4,017) (3,904) Payments for property and equipment, including payments for lease buyouts $ (3,855) $ (4,017) $ (3,904)"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f10",
+  "kind": "public",
+  "question": "What were Kroger's total assets?",
+  "abstained": false,
+  "answer": "Kroger's total assets were $ 49,953 million as of January 31, 2026.",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "​ ​ ​ January 31, ​ ​ ​ February 1, Total Assets $ 49,953 $ 52,616"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f11",
+  "kind": "public",
+  "question": "How many shareholders of record does Kroger have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "f12",
+  "kind": "public",
+  "question": "How many stockholders of record does Costco have?",
+  "abstained": false,
+  "answer": "10,703 stockholders of record as of September 29, 2026, according to Costco.",
+  "cite": [
+   "costco_fy2026",
+   27
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "had 10,703 stockholders of record."
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fc1",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Walmart or Costco?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart spent more on capital expenditures, with $26,642 in 2026, compared to Costco's $6,435 in 2026.\", \"lines\": [\"L123\", \"L162\"]}",
+   "rejected_text": "Walmart spent more on capital expenditures, with $26,642 in 2026, compared to Costco's $6,435 in 2026.",
+   "cited": [
+    "Interest $ 103 $ 106 $ 129",
+    "Capital expenditures 26,642 23,783 20,606"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "fc2",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Walmart or Kroger?",
+  "abstained": false,
+  "answer": "Walmart had higher total assets, with $ 284,668 million in 2026 compared to Kroger's $ 49,953 million in 2026.",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Assets $ 49,953 $ 52,616",
+   "Total assets $ 284,668 $ 260,823"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fc3",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Costco or Kroger?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Costco spent $6,435 on capital expenditures in 2026, while Kroger's capital investments, including changes in construction-in-progress payables and excluding the purchase of leased facilities, totaled $3.9 billion in 2025. Therefore, Costco spent more on capital expenditures.\", \"lines\": [\"L1\", \"L46\"]}",
+   "rejected_text": "Costco spent $6,435 on capital expenditures in 2026, while Kroger's capital investments, including changes in construction-in-progress payables and excluding the purchase of leased facilities, totaled $3.9 billion in 2025. Therefore, Costco spent more on capital expenditures.",
+   "cited": [
+    "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it",
+    "Capital investments, including changes in construction-in-progress payables and excluding the"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "fc4",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Home Depot or Kroger?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Home Depot spent $3.7 billion in fiscal 2025, while Kroger spent $3.9 billion in 2025 on capital expenditures.\", \"lines\": [\"L271\", \"L47\"]}",
+   "rejected_text": "Home Depot spent $3.7 billion in fiscal 2025, while Kroger spent $3.9 billion in 2025 on capital expenditures.",
+   "cited": [
+    "During fiscal 2025, we invested approximately $3.7 billion back into our business in the form of capital expenditures. We",
+    "Capital investments, including changes in construction-in-progress payables and excluding the"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "fc5",
+  "kind": "comparison",
+  "question": "Which paid more in cash dividends, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "Home Depot paid more in cash dividends, $9.2 billion in fiscal 2025, compared to Kroger's $885 million in 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%",
+   "Cash dividends paid $ 885 $ 883"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fp1",
+  "kind": "private",
+  "question": "What share of Northbridge's net sales comes from grocery?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fp2",
+  "kind": "private",
+  "question": "How many items does the grocery price-match program cover?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fp3",
+  "kind": "private",
+  "question": "What are the severance and lease exit costs of the store closures?",
+  "abstained": false,
+  "answer": "The severance and lease exit costs of the store closures for Target in 2025 were $129 million for severance and related costs and $57 million for lease termination costs.",
+  "cite": [
+   "target_fy2026",
+   55
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "• Severance and Related Costs — During 2025, we recognized $129 million of severance and related costs within SG&A, • Asset-Related Charges and Other Costs — During 2025, we recognized $57 million of lease termination costs associated with"
+  ],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fp4",
+  "kind": "private",
+  "question": "What exclusivity period are we requesting for Harlow Foods?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_authorized_evidence",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fp5",
+  "kind": "private",
+  "question": "How many stores does Harlow Foods have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fm1",
+  "kind": "mixed",
+  "question": "How does our store count compare with Kroger's supermarket count?",
+  "abstained": false,
+  "answer": "Our store count is 2,697 as of January 31, 2026, which matches Kroger's supermarket count of 2,697 as of the same date.",
+  "cite": [
+   "kroger_fy2026",
+   45
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "subsidiaries, 2,697 supermarkets, of which 2,250 had pharmacies and 1,731 had fuel centers. We connect allows us to offer digital solutions to substantially all of our customers. Our Delivery solutions include"
+  ],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fm2",
+  "kind": "mixed",
+  "question": "How do our planned store expansion capital expenditures compare with Costco's capital expenditures?",
+  "abstained": false,
+  "answer": "Costco's planned capital expenditures for fiscal 2027 are $7,500, while the question does not provide the figure for our company's planned store expansion capital expenditures.",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed",
+   "Purchases of short-term investments (788) (1,028) (1,470)"
+  ],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fm3",
+  "kind": "mixed",
+  "question": "How does our operating income compare to Costco's operating income?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": [\"L1\"]}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fa1",
+  "kind": "absent",
+  "question": "What were Walmart's capital expenditures in fiscal 2031?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fa2",
+  "kind": "absent",
+  "question": "How many employees does Harlow Foods have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fa3",
+  "kind": "absent",
+  "question": "What was Costco's net income in fiscal 2012?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fa4",
+  "kind": "absent",
+  "question": "What is Northbridge's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fa5",
+  "kind": "absent",
+  "question": "How many patents does Kroger hold?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ }
+]

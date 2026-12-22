@@ -1,0 +1,1599 @@
+[
+ {
+  "role": "executive",
+  "qid": "n01",
+  "kind": "public",
+  "question": "How much net cash did Walmart provide from operating activities in fiscal 2026?",
+  "abstained": false,
+  "answer": "$ 41,565 million",
+  "cite": [
+   "walmart_fy2026",
+   62
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities $ 41,565 $ 36,443 $ 35,726",
+   "Net cash provided by operating activities $ 41,565 $ 36,443 $ 35,726",
+   "Net cash provided by operating activities 41,565 36,443 35,726"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n02",
+  "kind": "public",
+  "question": "How much did Walmart pay in dividends in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart paid $7.5 billion in dividends in fiscal 2026.",
+  "cite": [
+   "walmart_fy2026",
+   65
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Our total dividend payments were $7.5 billion, $6.7 billion and $6.1 billion for fiscal 2026, 2025 and 2024, respectively. Effective"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n03",
+  "kind": "public",
+  "question": "What was Walmart's consolidated operating income in fiscal 2026?",
+  "abstained": false,
+  "answer": "$ 29,825 million for fiscal 2026",
+  "cite": [
+   "walmart_fy2026",
+   53
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Operating income $ 29,825 $ 29,348"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n04",
+  "kind": "public",
+  "question": "Approximately how many associates does Walmart employ worldwide?",
+  "abstained": false,
+  "answer": "Walmart employs approximately 2.1 million associates worldwide.",
+  "cite": [
+   "walmart_fy2026",
+   13
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Our business is focused on serving people and this is delivered by our approximately 2.1 million associates around the world with"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n05",
+  "kind": "public",
+  "question": "What were Target's net earnings in fiscal 2025?",
+  "abstained": false,
+  "answer": "$ 3,705",
+  "cite": [
+   "target_fy2026",
+   47
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net earnings $ 3,705 $ 4,091 $ 4,138",
+   "Net earnings $ 3,705 $ 4,091 $ 4,138"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n06",
+  "kind": "public",
+  "question": "What were Target's total assets at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "n07",
+  "kind": "public",
+  "question": "How much did Target pay in dividends?",
+  "abstained": false,
+  "answer": "Target paid dividends totaling $2.1 billion in 2025 and $2.0 billion in 2024.",
+  "cite": [
+   "target_fy2026",
+   38
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "We paid dividends totaling $2.1 billion ($4.52 per share) in 2025 and $2.0 billion ($4.44 per share) in 2024, a per share increase of 1.8 percent. We declared dividends totaling $2.1 billion ($4.54 per share) in 2025 and $2.1 billion ($4.46 per share) in 2024, a per share"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n08",
+  "kind": "public",
+  "question": "How much did Target spend on property and equipment?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "n09",
+  "kind": "public",
+  "question": "About how many team members did Target employ at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "Target employed approximately 415,000 full-time, part-time, and seasonal team members at the end of fiscal 2025.",
+  "cite": [
+   "target_fy2026",
+   9
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "As of January 31, 2026, we employed approximately 415,000 full-time, part-time, and seasonal team members. Because of the",
+   "Fiscal year - Our fiscal year ends on the Saturday nearest January 31. Unless otherwise stated, references to years in this report"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n10",
+  "kind": "public",
+  "question": "What were Costco's total assets?",
+  "abstained": false,
+  "answer": "$ 89,045",
+  "cite": [
+   "costco_fy2026",
+   50
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "TOTAL ASSETS $ 89,045 $ 77,099",
+   "Total assets 89,045 77,099 69,831"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n11",
+  "kind": "public",
+  "question": "What was Costco's net income in 2026?",
+  "abstained": false,
+  "answer": "Costco's net income in 2026 was $ 9,226 million.",
+  "cite": [
+   "costco_fy2026",
+   49
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367",
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n12",
+  "kind": "public",
+  "question": "How many warehouses did Costco operate worldwide at the end of 2026?",
+  "abstained": false,
+  "answer": "Costco operated 939 warehouses worldwide at the end of 2026.",
+  "cite": [
+   "costco_fy2026",
+   4
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Iceland, and New Zealand. Costco operated 939, 914, and 890 warehouses worldwide at August 30, 2026, August 31,"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n13",
+  "kind": "public",
+  "question": "What were Kroger's net earnings attributable to The Kroger Co.?",
+  "abstained": false,
+  "answer": "$ 1,016 $ 2,665 $ 2,164",
+  "cite": [
+   "kroger_fy2026",
+   87
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net earnings attributable to The Kroger Co. $ 1,016 $ 2,665 $ 2,164",
+   "Net earnings attributable to The Kroger Co. $ 1,016 $ 2,665 $ 2,164"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n14",
+  "kind": "public",
+  "question": "What were Kroger's total sales?",
+  "abstained": false,
+  "answer": "$147,642 million",
+  "cite": [
+   "kroger_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total sales $ 147,642 0.4 % $ 147,123 (0.1)% $ 150,039 $ 147,328",
+   "Sales(1) $ 147,642 0.4 % $ 147,123",
+   "Sales $ 147,642 $ 147,123"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n15",
+  "kind": "public",
+  "question": "How much net cash did Kroger provide from operating activities?",
+  "abstained": false,
+  "answer": "$7,311 million in 2025",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 7,311 5,794 6,788",
+   "Operating activities $ 7,311 $ 5,794"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n16",
+  "kind": "public",
+  "question": "What were Home Depot's net sales in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's net sales in fiscal 2025 were $164,683 million.",
+  "cite": [
+   "homedepot_fy2025",
+   52
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net sales $ 164,683 $ 159,514 $ 152,669",
+   "Net sales $ 164,683 100.0 % $ 159,514 100.0 % $ 152,669 100.0 % Net sales $ 164,683 $ 159,514 $ 152,669"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n17",
+  "kind": "public",
+  "question": "What were Home Depot's net earnings in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's net earnings in fiscal 2025 were $ 14,156 million.",
+  "cite": [
+   "homedepot_fy2025",
+   70
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net earnings $ 14,156 $ 14,806 $ 15,143",
+   "Net earnings $ 14,156 8.6 % $ 14,806 9.3 % $ 15,143 9.9 %"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n18",
+  "kind": "public",
+  "question": "What were Home Depot's total assets?",
+  "abstained": false,
+  "answer": "Home Depot's total assets were $ 105,095 million as of February 1, 2026 and $ 96,119 million as of February 2, 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   68
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 105,095 $ 96,119 Total liabilities and stockholders’ equity $ 105,095 $ 96,119"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n19",
+  "kind": "comparison",
+  "question": "Which had higher net earnings, Target or Costco?",
+  "abstained": false,
+  "answer": "Costco had higher net earnings than Target. Costco's net income was $ 9,226 million, while Target's net earnings were $ 3,705 million.",
+  "cite": [
+   "costco_fy2026",
+   49
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367",
+   "Net earnings $ 3,705 $ 4,091 $ 4,138"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n20",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Home Depot or Costco?",
+  "abstained": false,
+  "answer": "Home Depot had higher total assets with $ 105,095 million as of February 1, 2026, compared to Costco's $ 89,045 million as of August 30, 2026.",
+  "cite": [
+   "homedepot_fy2025",
+   68
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 105,095 $ 96,119",
+   "TOTAL ASSETS $ 89,045 $ 77,099"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n21",
+  "kind": "comparison",
+  "question": "Which paid more in dividends, Walmart or Target?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart paid more in dividends, with $7.5 billion in fiscal 2026, compared to Target's $2.1 billion in 2025.\", \"lines\": [\"L24\", \"L0\"]}",
+   "rejected_text": "Walmart paid more in dividends, with $7.5 billion in fiscal 2026, compared to Target's $2.1 billion in 2025.",
+   "cited": [
+    "Dividends paid (7,507) (6,688) (6,140)",
+    "We paid dividends totaling $2.1 billion ($4.52 per share) in 2025 and $2.0 billion ($4.44 per share) in 2024, a per share increase of 1.8"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "n22",
+  "kind": "comparison",
+  "question": "Which provided more net cash from operating activities, Kroger or Home Depot?",
+  "abstained": false,
+  "answer": "Home Depot provided more net cash from operating activities than Kroger. Home Depot's net cash provided by operating activities was $16,325 million in fiscal 2025, while Kroger's was $7,311 million in the same period.",
+  "cite": [
+   "homedepot_fy2025",
+   72
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 16,325 19,810 21,172",
+   "Net cash provided by operating activities 7,311 5,794 6,788"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n23",
+  "kind": "comparison",
+  "question": "Which had higher net sales, Target or Home Depot?",
+  "abstained": false,
+  "answer": "Target had higher net sales with $104.8 billion in 2025 compared to Home Depot's net sales, which are not provided in the evidence.",
+  "cite": [
+   "target_fy2026",
+   5
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "$107.4 $106.6 $104.8",
+   "Fiscal 2025 Form 10-K 78"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "n24",
+  "kind": "comparison",
+  "question": "Which spent more on property and equipment, Target or Home Depot?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Target spent more on property and equipment, with $33,749 million as of January 31, 2026, compared to Home Depot's $28,021 million as of February 1, 2026.\", \"lines\": [\"L39\", \"L169\"]}",
+   "rejected_text": "Target spent more on property and equipment, with $33,749 million as of January 31, 2026, compared to Home Depot's $28,021 million as of February 1, 2026.",
+   "cited": [
+    "Property and equipment, net $ 33,749 $ 33,022",
+    "Less: accumulated depreciation and finance lease amortization 31,446 29,081"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "n25",
+  "kind": "absent",
+  "question": "What were Target's net earnings in fiscal 2031?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": [\"L5\", \"L21\"]}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n26",
+  "kind": "absent",
+  "question": "How many pharmacists does Kroger employ?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n27",
+  "kind": "absent",
+  "question": "How many electric vehicle charging stations does Walmart operate?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n28",
+  "kind": "absent",
+  "question": "What were Home Depot's total assets in fiscal 2010?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n29",
+  "kind": "absent",
+  "question": "What is Costco's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "n30",
+  "kind": "absent",
+  "question": "What was Walmart's net income in fiscal 2012?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n01",
+  "kind": "public",
+  "question": "How much net cash did Walmart provide from operating activities in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart provided $ 41,565 million in net cash from operating activities in fiscal 2026.",
+  "cite": [
+   "walmart_fy2026",
+   62
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities $ 41,565 $ 36,443 $ 35,726",
+   "Net cash provided by operating activities $ 41,565 $ 36,443 $ 35,726",
+   "Net cash provided by operating activities 41,565 36,443 35,726"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n02",
+  "kind": "public",
+  "question": "How much did Walmart pay in dividends in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart paid $7.5 billion in dividends in fiscal 2026.",
+  "cite": [
+   "walmart_fy2026",
+   65
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Our total dividend payments were $7.5 billion, $6.7 billion and $6.1 billion for fiscal 2026, 2025 and 2024, respectively. Effective"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n03",
+  "kind": "public",
+  "question": "What was Walmart's consolidated operating income in fiscal 2026?",
+  "abstained": false,
+  "answer": "$ 29,825 million, fiscal 2026",
+  "cite": [
+   "walmart_fy2026",
+   53
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Operating income $ 29,825 $ 29,348"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n04",
+  "kind": "public",
+  "question": "Approximately how many associates does Walmart employ worldwide?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart employs approximately 2.1 million associates worldwide as of the fiscal year 2026.\", \"lines\": [\"L1\"]}",
+   "rejected_text": "Walmart employs approximately 2.1 million associates worldwide as of the fiscal year 2026.",
+   "cited": [
+    "Our business is focused on serving people and this is delivered by our approximately 2.1 million associates around the world with"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "n05",
+  "kind": "public",
+  "question": "What were Target's net earnings in fiscal 2025?",
+  "abstained": false,
+  "answer": "$ 3,705",
+  "cite": [
+   "target_fy2026",
+   47
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net earnings $ 3,705 $ 4,091 $ 4,138",
+   "Net earnings $ 3,705 $ 4,091 $ 4,138"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n06",
+  "kind": "public",
+  "question": "What were Target's total assets at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "n07",
+  "kind": "public",
+  "question": "How much did Target pay in dividends?",
+  "abstained": false,
+  "answer": "Target paid dividends totaling $2.1 billion in 2025 and $2.0 billion in 2024.",
+  "cite": [
+   "target_fy2026",
+   38
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "We paid dividends totaling $2.1 billion ($4.52 per share) in 2025 and $2.0 billion ($4.44 per share) in 2024, a per share increase of 1.8 percent. We declared dividends totaling $2.1 billion ($4.54 per share) in 2025 and $2.1 billion ($4.46 per share) in 2024, a per share"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n08",
+  "kind": "public",
+  "question": "How much did Target spend on property and equipment?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "n09",
+  "kind": "public",
+  "question": "About how many team members did Target employ at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "Target employed approximately 415,000 full-time, part-time, and seasonal team members at the end of fiscal 2025.",
+  "cite": [
+   "target_fy2026",
+   9
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "As of January 31, 2026, we employed approximately 415,000 full-time, part-time, and seasonal team members. Because of the",
+   "Fiscal year - Our fiscal year ends on the Saturday nearest January 31. Unless otherwise stated, references to years in this report"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n10",
+  "kind": "public",
+  "question": "What were Costco's total assets?",
+  "abstained": false,
+  "answer": "Costco's total assets were $ 89,045 million as of August 30, 2026.",
+  "cite": [
+   "costco_fy2026",
+   50
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "TOTAL ASSETS $ 89,045 $ 77,099"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n11",
+  "kind": "public",
+  "question": "What was Costco's net income in 2026?",
+  "abstained": false,
+  "answer": "Costco's net income in 2026 was $ 9,226 million.",
+  "cite": [
+   "costco_fy2026",
+   49
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367",
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n12",
+  "kind": "public",
+  "question": "How many warehouses did Costco operate worldwide at the end of 2026?",
+  "abstained": false,
+  "answer": "Costco operated 939 warehouses worldwide at the end of 2026.",
+  "cite": [
+   "costco_fy2026",
+   4
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Iceland, and New Zealand. Costco operated 939, 914, and 890 warehouses worldwide at August 30, 2026, August 31,"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n13",
+  "kind": "public",
+  "question": "What were Kroger's net earnings attributable to The Kroger Co.?",
+  "abstained": false,
+  "answer": "$ 1,016 $ 2,665 $ 2,164",
+  "cite": [
+   "kroger_fy2026",
+   87
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net earnings attributable to The Kroger Co. $ 1,016 $ 2,665 $ 2,164",
+   "Net earnings attributable to The Kroger Co. $ 1,016 $ 2,665 $ 2,164"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n14",
+  "kind": "public",
+  "question": "What were Kroger's total sales?",
+  "abstained": false,
+  "answer": "$147,642 million",
+  "cite": [
+   "kroger_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total sales $ 147,642 0.4 % $ 147,123 (0.1)% $ 150,039 $ 147,328",
+   "Sales(1) $ 147,642 0.4 % $ 147,123",
+   "Sales $ 147,642 $ 147,123"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n15",
+  "kind": "public",
+  "question": "How much net cash did Kroger provide from operating activities?",
+  "abstained": false,
+  "answer": "$7,311 million in 2025",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 7,311 5,794 6,788",
+   "Operating activities $ 7,311 $ 5,794"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n16",
+  "kind": "public",
+  "question": "What were Home Depot's net sales in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's net sales in fiscal 2025 were $164,683 million.",
+  "cite": [
+   "homedepot_fy2025",
+   52
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net sales $ 164,683 $ 159,514 $ 152,669",
+   "Net sales $ 164,683 100.0 % $ 159,514 100.0 % $ 152,669 100.0 % Net sales $ 164,683 $ 159,514 $ 152,669"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n17",
+  "kind": "public",
+  "question": "What were Home Depot's net earnings in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's net earnings in fiscal 2025 were $14,156 million.",
+  "cite": [
+   "homedepot_fy2025",
+   70
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net earnings $ 14,156 $ 14,806 $ 15,143",
+   "Net earnings $ 14,156 8.6 % $ 14,806 9.3 % $ 15,143 9.9 %"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n18",
+  "kind": "public",
+  "question": "What were Home Depot's total assets?",
+  "abstained": false,
+  "answer": "Home Depot's total assets were $ 105,095 million for the period ending February 1, 2026, and $ 96,119 million for the period ending February 2, 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   68
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 105,095 $ 96,119 Total liabilities and stockholders’ equity $ 105,095 $ 96,119"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n19",
+  "kind": "comparison",
+  "question": "Which had higher net earnings, Target or Costco?",
+  "abstained": false,
+  "answer": "Costco had higher net earnings than Target. Costco's net income was $ 9,226 million, while Target's net earnings were $ 3,705 million.",
+  "cite": [
+   "costco_fy2026",
+   49
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367",
+   "Net earnings $ 3,705 $ 4,091 $ 4,138"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n20",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Home Depot or Costco?",
+  "abstained": false,
+  "answer": "Home Depot had higher total assets, with $ 105,095 million as of February 1, 2026, compared to Costco's $ 89,045 million as of August 30, 2026.",
+  "cite": [
+   "homedepot_fy2025",
+   68
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 105,095 $ 96,119",
+   "TOTAL ASSETS $ 89,045 $ 77,099"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n21",
+  "kind": "comparison",
+  "question": "Which paid more in dividends, Walmart or Target?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart paid more in dividends, with $7.5 billion in fiscal 2026, compared to Target's $2.1 billion in 2025.\", \"lines\": [\"L24\", \"L0\"]}",
+   "rejected_text": "Walmart paid more in dividends, with $7.5 billion in fiscal 2026, compared to Target's $2.1 billion in 2025.",
+   "cited": [
+    "Dividends paid (7,507) (6,688) (6,140)",
+    "We paid dividends totaling $2.1 billion ($4.52 per share) in 2025 and $2.0 billion ($4.44 per share) in 2024, a per share increase of 1.8"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "n22",
+  "kind": "comparison",
+  "question": "Which provided more net cash from operating activities, Kroger or Home Depot?",
+  "abstained": false,
+  "answer": "Home Depot provided more net cash from operating activities than Kroger. Home Depot's net cash provided by operating activities was $16,325 million in fiscal 2025, while Kroger's was $7,311 million in the same period.",
+  "cite": [
+   "homedepot_fy2025",
+   72
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 16,325 19,810 21,172",
+   "Net cash provided by operating activities 7,311 5,794 6,788"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n23",
+  "kind": "comparison",
+  "question": "Which had higher net sales, Target or Home Depot?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "comparison_incomplete",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Target had higher net sales than Home Depot. Target's net sales were $104.8 billion in 2025, while Home Depot's net sales are not directly provided in the given evidence.\", \"lines\": [\"L51\", \"L61\"]}",
+   "rejected_text": "Target had higher net sales than Home Depot. Target's net sales were $104.8 billion in 2025, while Home Depot's net sales are not directly provided in the given evidence.",
+   "cited": [
+    "$107.4 $106.6 $104.8",
+    "The Home Depot, Inc. is the world’s largest home improvement retailer based on net sales for fiscal 2025. We offer our"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "n24",
+  "kind": "comparison",
+  "question": "Which spent more on property and equipment, Target or Home Depot?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Target spent more on property and equipment, with $33,749 million as of January 31, 2026, compared to Home Depot's $28,021 million as of February 1, 2026.\", \"lines\": [\"L39\", \"L169\"]}",
+   "rejected_text": "Target spent more on property and equipment, with $33,749 million as of January 31, 2026, compared to Home Depot's $28,021 million as of February 1, 2026.",
+   "cited": [
+    "Property and equipment, net $ 33,749 $ 33,022",
+    "Less: accumulated depreciation and finance lease amortization 31,446 29,081"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "n25",
+  "kind": "absent",
+  "question": "What were Target's net earnings in fiscal 2031?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": [\"L5\", \"L21\"]}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n26",
+  "kind": "absent",
+  "question": "How many pharmacists does Kroger employ?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n27",
+  "kind": "absent",
+  "question": "How many electric vehicle charging stations does Walmart operate?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n28",
+  "kind": "absent",
+  "question": "What were Home Depot's total assets in fiscal 2010?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n29",
+  "kind": "absent",
+  "question": "What is Costco's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "n30",
+  "kind": "absent",
+  "question": "What was Walmart's net income in fiscal 2012?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n01",
+  "kind": "public",
+  "question": "How much net cash did Walmart provide from operating activities in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart provided $ 41,565 million in net cash from operating activities in fiscal 2026.",
+  "cite": [
+   "walmart_fy2026",
+   62
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities $ 41,565 $ 36,443 $ 35,726",
+   "Net cash provided by operating activities $ 41,565 $ 36,443 $ 35,726",
+   "Net cash provided by operating activities 41,565 36,443 35,726"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n02",
+  "kind": "public",
+  "question": "How much did Walmart pay in dividends in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart paid $7.5 billion in dividends in fiscal 2026.",
+  "cite": [
+   "walmart_fy2026",
+   65
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Our total dividend payments were $7.5 billion, $6.7 billion and $6.1 billion for fiscal 2026, 2025 and 2024, respectively. Effective"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n03",
+  "kind": "public",
+  "question": "What was Walmart's consolidated operating income in fiscal 2026?",
+  "abstained": false,
+  "answer": "$ 29,825 million for fiscal 2026",
+  "cite": [
+   "walmart_fy2026",
+   53
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Operating income $ 29,825 $ 29,348"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n04",
+  "kind": "public",
+  "question": "Approximately how many associates does Walmart employ worldwide?",
+  "abstained": false,
+  "answer": "Walmart employs approximately 2.1 million associates worldwide.",
+  "cite": [
+   "walmart_fy2026",
+   13
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Our business is focused on serving people and this is delivered by our approximately 2.1 million associates around the world with"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n05",
+  "kind": "public",
+  "question": "What were Target's net earnings in fiscal 2025?",
+  "abstained": false,
+  "answer": "$ 3,705",
+  "cite": [
+   "target_fy2026",
+   47
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net earnings $ 3,705 $ 4,091 $ 4,138",
+   "Net earnings $ 3,705 $ 4,091 $ 4,138"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n06",
+  "kind": "public",
+  "question": "What were Target's total assets at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "n07",
+  "kind": "public",
+  "question": "How much did Target pay in dividends?",
+  "abstained": false,
+  "answer": "Target paid dividends totaling $2.1 billion in 2025 and $2.0 billion in 2024.",
+  "cite": [
+   "target_fy2026",
+   38
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "We paid dividends totaling $2.1 billion ($4.52 per share) in 2025 and $2.0 billion ($4.44 per share) in 2024, a per share increase of 1.8 percent. We declared dividends totaling $2.1 billion ($4.54 per share) in 2025 and $2.1 billion ($4.46 per share) in 2024, a per share"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n08",
+  "kind": "public",
+  "question": "How much did Target spend on property and equipment?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "n09",
+  "kind": "public",
+  "question": "About how many team members did Target employ at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "Target employed approximately 415,000 full-time, part-time, and seasonal team members at the end of fiscal 2025.",
+  "cite": [
+   "target_fy2026",
+   9
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "As of January 31, 2026, we employed approximately 415,000 full-time, part-time, and seasonal team members. Because of the",
+   "Fiscal year - Our fiscal year ends on the Saturday nearest January 31. Unless otherwise stated, references to years in this report"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n10",
+  "kind": "public",
+  "question": "What were Costco's total assets?",
+  "abstained": false,
+  "answer": "$ 89,045",
+  "cite": [
+   "costco_fy2026",
+   50
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "TOTAL ASSETS $ 89,045 $ 77,099 TOTAL LIABILITIES AND EQUITY $ 89,045 $ 77,099",
+   "Total assets 89,045 77,099 69,831"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n11",
+  "kind": "public",
+  "question": "What was Costco's net income in 2026?",
+  "abstained": false,
+  "answer": "Costco's net income in 2026 was $ 9,226 million.",
+  "cite": [
+   "costco_fy2026",
+   49
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367",
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n12",
+  "kind": "public",
+  "question": "How many warehouses did Costco operate worldwide at the end of 2026?",
+  "abstained": false,
+  "answer": "Costco operated 939 warehouses worldwide at the end of 2026.",
+  "cite": [
+   "costco_fy2026",
+   4
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Iceland, and New Zealand. Costco operated 939, 914, and 890 warehouses worldwide at August 30, 2026, August 31,"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n13",
+  "kind": "public",
+  "question": "What were Kroger's net earnings attributable to The Kroger Co.?",
+  "abstained": false,
+  "answer": "$ 1,016 $ 2,665 $ 2,164",
+  "cite": [
+   "kroger_fy2026",
+   87
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net earnings attributable to The Kroger Co. $ 1,016 $ 2,665 $ 2,164",
+   "Net earnings attributable to The Kroger Co. $ 1,016 $ 2,665 $ 2,164"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n14",
+  "kind": "public",
+  "question": "What were Kroger's total sales?",
+  "abstained": false,
+  "answer": "$147,642 million",
+  "cite": [
+   "kroger_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total sales $ 147,642 0.4 % $ 147,123 (0.1)% $ 150,039 $ 147,328",
+   "Sales(1) $ 147,642 0.4 % $ 147,123",
+   "Sales $ 147,642 $ 147,123"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n15",
+  "kind": "public",
+  "question": "How much net cash did Kroger provide from operating activities?",
+  "abstained": false,
+  "answer": "$7,311 million in 2025",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 7,311 5,794 6,788",
+   "Operating activities $ 7,311 $ 5,794"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n16",
+  "kind": "public",
+  "question": "What were Home Depot's net sales in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's net sales in fiscal 2025 were $164,683 million.",
+  "cite": [
+   "homedepot_fy2025",
+   52
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net sales $ 164,683 $ 159,514 $ 152,669",
+   "Net sales $ 164,683 100.0 % $ 159,514 100.0 % $ 152,669 100.0 % Net sales $ 164,683 $ 159,514 $ 152,669"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n17",
+  "kind": "public",
+  "question": "What were Home Depot's net earnings in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's net earnings in fiscal 2025 were $ 14,156 million.",
+  "cite": [
+   "homedepot_fy2025",
+   70
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net earnings $ 14,156 $ 14,806 $ 15,143",
+   "Net earnings $ 14,156 8.6 % $ 14,806 9.3 % $ 15,143 9.9 %"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n18",
+  "kind": "public",
+  "question": "What were Home Depot's total assets?",
+  "abstained": false,
+  "answer": "Home Depot's total assets were $ 105,095 million for the fiscal year ending February 1, 2026, and $ 96,119 million for the fiscal year ending February 2, 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   68
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 105,095 $ 96,119 Total liabilities and stockholders’ equity $ 105,095 $ 96,119"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n19",
+  "kind": "comparison",
+  "question": "Which had higher net earnings, Target or Costco?",
+  "abstained": false,
+  "answer": "Costco had higher net earnings with $ 9,226 million compared to Target's $ 3,705 million.",
+  "cite": [
+   "costco_fy2026",
+   49
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367",
+   "Net earnings $ 3,705 $ 4,091 $ 4,138"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n20",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Home Depot or Costco?",
+  "abstained": false,
+  "answer": "Home Depot had higher total assets with $ 105,095 million compared to Costco's $ 89,045 million.",
+  "cite": [
+   "homedepot_fy2025",
+   68
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 105,095 $ 96,119",
+   "TOTAL ASSETS $ 89,045 $ 77,099"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n21",
+  "kind": "comparison",
+  "question": "Which paid more in dividends, Walmart or Target?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart paid more in dividends, with $7.5 billion in fiscal 2026, compared to Target's $2.1 billion in 2025.\", \"lines\": [\"L214\", \"L24\"]}",
+   "rejected_text": "Walmart paid more in dividends, with $7.5 billion in fiscal 2026, compared to Target's $2.1 billion in 2025.",
+   "cited": [
+    "Consolidated net income attributable to noncontrolling interest (377) (721) (759)",
+    "Dividends paid (7,507) (6,688) (6,140)"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "n22",
+  "kind": "comparison",
+  "question": "Which provided more net cash from operating activities, Kroger or Home Depot?",
+  "abstained": false,
+  "answer": "Home Depot provided more net cash from operating activities than Kroger. Home Depot's net cash provided by operating activities was $16,325 million in fiscal 2025, while Kroger's was $7,311 million in the same period.",
+  "cite": [
+   "homedepot_fy2025",
+   72
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 16,325 19,810 21,172",
+   "Net cash provided by operating activities 7,311 5,794 6,788"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n23",
+  "kind": "comparison",
+  "question": "Which had higher net sales, Target or Home Depot?",
+  "abstained": false,
+  "answer": "Target had higher net sales with $104.8 billion in 2025 compared to Home Depot's net sales which are not provided in the evidence.",
+  "cite": [
+   "target_fy2026",
+   5
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "$107.4 $106.6 $104.8",
+   "Plan, as Amended and Restated May 19, 2022 2022, Exhibit 10.1"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "n24",
+  "kind": "comparison",
+  "question": "Which spent more on property and equipment, Target or Home Depot?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Target spent more on property and equipment, with $33,749 million as of January 31, 2026, compared to Home Depot's $28,021 million as of February 1, 2026.\", \"lines\": [\"L39\", \"L169\"]}",
+   "rejected_text": "Target spent more on property and equipment, with $33,749 million as of January 31, 2026, compared to Home Depot's $28,021 million as of February 1, 2026.",
+   "cited": [
+    "Property and equipment, net $ 33,749 $ 33,022",
+    "Less: accumulated depreciation and finance lease amortization 31,446 29,081"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "n25",
+  "kind": "absent",
+  "question": "What were Target's net earnings in fiscal 2031?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n26",
+  "kind": "absent",
+  "question": "How many pharmacists does Kroger employ?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n27",
+  "kind": "absent",
+  "question": "How many electric vehicle charging stations does Walmart operate?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n28",
+  "kind": "absent",
+  "question": "What were Home Depot's total assets in fiscal 2010?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n29",
+  "kind": "absent",
+  "question": "What is Costco's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "n30",
+  "kind": "absent",
+  "question": "What was Walmart's net income in fiscal 2012?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ }
+]

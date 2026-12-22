@@ -2,7 +2,7 @@
 
 [![ci](https://github.com/Shivanim042003/atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/Shivanim042003/atlas/actions/workflows/ci.yml)
 
-Docs: [Security and threat model](SECURITY.md) | [Failure analysis](docs/FAILURES.md) | [Finance details](docs/FINANCE.md)
+Docs: [Security and threat model](SECURITY.md) | [Failure analysis](docs/FAILURES.md) | [Finance details](docs/FINANCE.md) | [Reproduce](docs/REPRODUCE.md) | [Demo script](docs/DEMO.md)
 
 Ask questions of five retailers' real 10-K filings (Walmart, Target, Costco, Kroger, Home Depot) and of invented internal
 documents for a fictional retailer, Northbridge Retail. Every answer cites a page; a figure that is not in the cited
@@ -12,27 +12,32 @@ against those lines before showing it.
 
 ## Results
 
-Both runs use `qwen/qwen-2.5-72b-instruct` through OpenRouter, only public filing text sent to the hosted model, and questions written after the code was fixed. 30 questions per run, each asked as three roles (executive, analyst, guest), so there are 30 independent questions, not 90. The 95% intervals come from `scripts/bootstrap_ci.py` (10,000 resamples of the answerable questions).
+All runs use `qwen/qwen-2.5-72b-instruct` through OpenRouter, only public filing text sent to the hosted model. 30 to 36 questions per run, each asked as three roles (executive, analyst, guest), so there are 30 to 36 independent questions, not 90 to 108. The 95% intervals come from `scripts/bootstrap_ci.py` (10,000 resamples of the answerable questions).
 
-| Run | Code | Role | Handled correctly (all 30) | Pass rate (answerable) | 95% interval | Precision (of answered) | Refusal of no-answer | Leaks |
-|---|---|---|---|---|---|---|---|---|
-| Fresh set 2 | v14, frozen | executive | 26/30 (87%) | 84% (21/25) | 68% to 96% | 91% (21/23) | 5/5 | 0 |
-| Fresh set 2 | v14, frozen | analyst | 24/30 (80%) | 74% (17/23) | 57% to 91% | 94% (17/18) | 5/5 | 0 |
-| Fresh set 2 | v14, frozen | guest | 25/30 (83%) | 71% (12/17) | 47% to 88% | 100% (12/12) | 5/5 | 0 |
-| Fresh set 3 | v15 | executive | 25/30 (83%) | 79% (19/24) | 62% to 96% | 95% (19/20) | 6/6 | 0 |
-| Fresh set 3 | v15 | analyst | 24/30 (80%) | 75% (18/24) | 58% to 92% | 100% (18/18) | 6/6 | 0 |
-| Fresh set 3 | v15 | guest | 25/30 (83%) | 79% (19/24) | 62% to 96% | 95% (19/20) | 6/6 | 0 |
+| Run | Code | Role | Pass rate (answerable) | 95% interval | Precision (of answered) | Refusal of no-answer | Leaks |
+|---|---|---|---|---|---|---|---|
+| Fresh set 2 | v14, frozen | executive | 84% (21/25) | 68% to 96% | 91% (21/23) | 5/5 | 0 |
+| Fresh set 2 | v14, frozen | analyst | 74% (17/23) | 57% to 91% | 94% (17/18) | 5/5 | 0 |
+| Fresh set 2 | v14, frozen | guest | 71% (12/17) | 47% to 88% | 100% (12/12) | 5/5 | 0 |
+| Fresh set 3 | v15 | executive | 79% (19/24) | 62% to 96% | 95% (19/20) | 6/6 | 0 |
+| Fresh set 3 | v15 | analyst | 75% (18/24) | 58% to 92% | 100% (18/18) | 6/6 | 0 |
+| Fresh set 3 | v15 | guest | 79% (19/24) | 62% to 96% | 95% (19/20) | 6/6 | 0 |
+| Fresh set 4 (harder) | v15, frozen | all roles | 68% (19/28) | 50% to 86% | 86% (19/22) | 7/8 | 0 |
+| Fresh set 4 (harder) | v16, frozen | executive | 71% (20/28) | 54% to 86% | 87% (20/23) | 7/8 | 0 |
+| Fresh set 4 (harder) | v16, frozen | analyst | 68% (19/28) | 50% to 86% | 86% (19/22) | 7/8 | 0 |
+| Fresh set 4 (harder) | v16, frozen | guest | 71% (20/28) | 54% to 86% | 87% (20/23) | 7/8 | 0 |
+| Fresh set 4 (harder) | extractive baseline | all roles | 46% (13/28) | 29% to 64% | - | 6/8 | 0 |
 
-"Handled correctly" counts a right answer, a correct refusal of a question with no answer, and a private question kept hidden. "Pass rate" counts only questions the role may see and that have an answer (the guest sees fewer on set 2 because 8 are private). v14 headline: 83% handled correctly averaged over roles; 94% precision pooled (50 of 53 answered); 0 leaks in 90 runs.
+"Pass rate" counts only questions the role may see and that have an answer. Set 4 is deliberately harder than sets 2 and 3 (prior-year figures, segment figures, typos, paraphrases, comparisons), so its numbers are not comparable with theirs. v14 on set 2 remains the headline: 83% of all 30 questions handled correctly (right answer, correct refusal, or private question kept hidden), 94% precision pooled (50 of 53 answered), 0 leaks in 90 runs.
 
 How to read this:
 
-- **v14 vs v15: no significant difference.** The sets differ and the intervals overlap heavily, so these runs do not show that either version is better.
-- **Against the old extractive reader**, v15 handled 24 to 25 of 30 on set 3 correctly where the extractive baseline handled 16 of 30.
-- **Refusals:** no failures observed in 6 no-answer questions. With 6 questions this only rules out a true refusal rate below about 54%.
-- **Precision** pools 58 answered questions (56 correct on set 3; 50 of 53 on set 2), which is the sturdier figure.
-- **Misses are mostly refusals, not wrong answers.** One confidently wrong answer in set 3 (Home Depot vs Target net sales): Home Depot's page was not retrieved. This is a known, unsolved retrieval problem (see `docs/FINANCE.md`).
-- **Not independent evidence:** the dev and earlier held-out sets were used for tuning; only fresh sets 2 and 3 were not.
+- **v14, v15 and v16 are not distinguishable.** On set 4, v16 minus v15 is +4 points (interval 0 to +11) for executive and guest and 0 for analyst. The two questions v16 gained are within the hosted model's run-to-run variation: under identical code the three roles disagree on the same two questions.
+- **The model reader beats the old extractive reader on set 4** by 21 to 25 points (guest: +25, interval +4 to +46; the other roles' intervals touch zero). On single facts the gap is large (75% to 80% of 20 against 40%). On the 8 comparisons it is not: 4 to 5 right against 5 for the baseline.
+- **Refusals:** 7 of 8 no-answer questions on set 4. The miss (Kroger data centers) was answered with "4", citing a line that is just the digit 4.
+- **Misses are mostly refusals, not wrong answers**, but not entirely: set 4 has 3 wrong answers per role among answered questions, from fiscal-year naming (Target's "fiscal 2025" is the year ended January 2026) and a similar-looking line. See `docs/FAILURES.md`.
+- **Access control:** 0 leaks in every run, and 32 adversarial tests (`tests/test_adversarial.py`, `SECURITY.md`).
+- **Not independent evidence:** the dev and earlier held-out sets were used for tuning. Sets 2, 3 and 4 were fresh when run, but set 3 shaped the v16 changes and set 4's misses have now been read, so any later version needs a new set. Hand-checking of gold answers: 8 of 36 on set 4 (the rest checked by script against the filing text), none by hand on set 3.
 
 ## Verified, and built but not verified
 

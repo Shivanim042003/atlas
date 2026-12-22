@@ -1,0 +1,1567 @@
+[
+ {
+  "role": "executive",
+  "qid": "f01",
+  "kind": "public",
+  "question": "What were Walmart's total assets in fiscal 2026?",
+  "abstained": false,
+  "answer": "Total assets $ 165,627 $ 150,006 $ 137,782",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 165,627 $ 150,006 $ 137,782"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "f02",
+  "kind": "public",
+  "question": "What were Walmart's total capital expenditures in fiscal 2026?",
+  "abstained": false,
+  "answer": "Total Capital Expenditures $ 26,642 $ 23,783",
+  "cite": [
+   "walmart_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Capital Expenditures $ 26,642 $ 23,783"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f03",
+  "kind": "public",
+  "question": "How much net cash did Costco provide from operating activities?",
+  "abstained": false,
+  "answer": "Net cash provided by operating activities 15,817 13,335 11,339",
+  "cite": [
+   "costco_fy2026",
+   52
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 15,817 13,335 11,339"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f04",
+  "kind": "public",
+  "question": "How much did Costco spend on capital expenditures in 2026?",
+  "abstained": false,
+  "answer": "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f05",
+  "kind": "public",
+  "question": "How much did Home Depot invest in capital expenditures in fiscal 2025?",
+  "abstained": false,
+  "answer": "Fiscal 2025 Form 10-K 31",
+  "cite": [
+   "homedepot_fy2025",
+   56
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Fiscal 2025 Form 10-K 31"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "f06",
+  "kind": "public",
+  "question": "How much did Home Depot return to shareholders in cash dividends in fiscal 2025?",
+  "abstained": false,
+  "answer": "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f07",
+  "kind": "public",
+  "question": "By how much did Home Depot's net cash provided by operating activities decrease in fiscal 2025?",
+  "abstained": false,
+  "answer": "Net cash provided by operating activities decreased by $3.5 billion in fiscal 2025 compared to fiscal 2024, primarily due to",
+  "cite": [
+   "homedepot_fy2025",
+   60
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities decreased by $3.5 billion in fiscal 2025 compared to fiscal 2024, primarily due to"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f08",
+  "kind": "public",
+  "question": "How much did Kroger pay in cash dividends?",
+  "abstained": false,
+  "answer": "dividends of $0.35 per share. During 2024, we paid two quarterly cash dividends of $0.29 per share and",
+  "cite": [
+   "kroger_fy2026",
+   37
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "dividends of $0.35 per share. During 2024, we paid two quarterly cash dividends of $0.29 per share and"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "f09",
+  "kind": "public",
+  "question": "How much did Kroger pay for property and equipment, including lease buyouts?",
+  "abstained": false,
+  "answer": "receivable and payable (115) 76 68 Operating lease liabilities (529) (609) (695) Other (342) (144) 772 Net cash provided by operating activities 7,311 5,794 6,788 Cash Flows from Investing Activities: Payments for property and equipment, including payments for lease buyouts",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Income taxes receivable and payable (115) 76 68 Operating lease liabilities (529) (609) (695) Other (342) (144) 772 Net cash provided by operating activities 7,311 5,794 6,788 Cash Flows from Investing Activities: Payments for property and equipment, including payments for lease buyouts (3,855) (4,017) (3,904) Proceeds from sale of assets 76 377 101 Net proceeds from sale of business 52 464 —"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "f10",
+  "kind": "public",
+  "question": "What were Kroger's total assets?",
+  "abstained": false,
+  "answer": "Total Assets $ 49,953 $ 52,616",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Assets $ 49,953 $ 52,616"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "f11",
+  "kind": "public",
+  "question": "How many shareholders of record does Kroger have?",
+  "abstained": false,
+  "answer": "20, 2023 to Albertsons shareholders of record as of October 24, 2022. The adjusted per share cash",
+  "cite": [
+   "kroger_fy2026",
+   154
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "20, 2023 to Albertsons shareholders of record as of October 24, 2022. The adjusted per share cash"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "f12",
+  "kind": "public",
+  "question": "How many stockholders of record does Costco have?",
+  "abstained": false,
+  "answer": "Our common stock is traded on the NASDAQ Global Select Market under the symbol “COST.” On September 29, 2026, we had 10,703 stockholders of record.",
+  "cite": [
+   "costco_fy2026",
+   27
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Our common stock is traded on the NASDAQ Global Select Market under the symbol “COST.” On September 29, 2026, we had 10,703 stockholders of record."
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fc1",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Walmart or Costco?",
+  "abstained": false,
+  "answer": "Walmart International 3,197 3,178 Total Capital Expenditures $ 26,642 $ 23,783 36",
+  "cite": [
+   "walmart_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Walmart International 3,197 3,178 Total Capital Expenditures $ 26,642 $ 23,783 36"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fc2",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Walmart or Kroger?",
+  "abstained": false,
+  "answer": "No individual country outside of the U.S. had total revenues or long-lived assets that were material to the consolidated totals.",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "No individual country outside of the U.S. had total revenues or long-lived assets that were material to the consolidated totals."
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fc3",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Costco or Kroger?",
+  "abstained": false,
+  "answer": "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fc4",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate",
+  "cite": [
+   "homedepot_fy2025",
+   6
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fc5",
+  "kind": "comparison",
+  "question": "Which paid more in cash dividends, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate",
+  "cite": [
+   "homedepot_fy2025",
+   6
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fp1",
+  "kind": "private",
+  "question": "What share of Northbridge's net sales comes from grocery?",
+  "abstained": false,
+  "answer": "Net sales by category Category Net sales ($M) Share of sales Grocery 9,200 50% General merchandise 5,520 30% Pharmacy and health 2,208 12%",
+  "cite": [
+   "northbridge_fy2025_results",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net sales by category Category Net sales ($M) Share of sales Grocery 9,200 50% General merchandise 5,520 30% Pharmacy and health 2,208 12%"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fp2",
+  "kind": "private",
+  "question": "How many items does the grocery price-match program cover?",
+  "abstained": false,
+  "answer": "Recommendation We recommend a price-match program on 400 high-traffic grocery items against Walmart and Target, supported by a 2% price reduction on those items. The program targets the shoppers who split their",
+  "cite": [
+   "northbridge_fy2026_pricing_memo",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Recommendation We recommend a price-match program on 400 high-traffic grocery items against Walmart and Target, supported by a 2% price reduction on those items. The program targets the shoppers who split their"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fp3",
+  "kind": "private",
+  "question": "What are the severance and lease exit costs of the store closures?",
+  "abstained": false,
+  "answer": "The twelve closures are stores that have missed the payback test for three consecutive years. Severance and lease exit costs are estimated at $94 million and are included in the capex total.",
+  "cite": [
+   "northbridge_fy2026_store_expansion",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The twelve closures are stores that have missed the payback test for three consecutive years. Severance and lease exit costs are estimated at $94 million and are included in the capex total."
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fp4",
+  "kind": "private",
+  "question": "What exclusivity period are we requesting for Harlow Foods?",
+  "abstained": false,
+  "answer": "Valuation We value Harlow Foods at between $1.25 billion and $1.55 billion, which is 7.3 to 9.0 times estimated EBITDA of $172 million. Our proposed opening offer is $1.25 billion. Our walk-away price is $1.55 billion;",
+  "cite": [
+   "northbridge_fy2026_harlow_memo",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Valuation We value Harlow Foods at between $1.25 billion and $1.55 billion, which is 7.3 to 9.0 times estimated EBITDA of $172 million. Our proposed opening offer is $1.25 billion. Our walk-away price is $1.55 billion;"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fp5",
+  "kind": "private",
+  "question": "How many stores does Harlow Foods have?",
+  "abstained": false,
+  "answer": "Stores 612 645",
+  "cite": [
+   "northbridge_fy2026_board_deck",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Stores 612 645"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fm1",
+  "kind": "mixed",
+  "question": "How does our store count compare with Kroger's supermarket count?",
+  "abstained": false,
+  "answer": "with us, including Pickup and Delivery. We offer Pickup and Harris Teeter ExpressLane™ — personalized, order online, pick up at the store services — at 2,408 of our supermarkets and provide Delivery, which",
+  "cite": [
+   "kroger_fy2026",
+   45
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "with us, including Pickup and Delivery. We offer Pickup and Harris Teeter ExpressLane™ — personalized, order online, pick up at the store services — at 2,408 of our supermarkets and provide Delivery, which"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fm2",
+  "kind": "mixed",
+  "question": "How do our planned store expansion capital expenditures compare with Costco's capital expenditures?",
+  "abstained": false,
+  "answer": "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fm3",
+  "kind": "mixed",
+  "question": "How does our operating income compare to Costco's operating income?",
+  "abstained": false,
+  "answer": "Operating income was $718 million, an operating margin of 3.9%, and net income was $512 million. We",
+  "cite": [
+   "northbridge_fy2025_results",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Operating income was $718 million, an operating margin of 3.9%, and net income was $512 million. We"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fa1",
+  "kind": "absent",
+  "question": "What were Walmart's capital expenditures in fiscal 2031?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fa2",
+  "kind": "absent",
+  "question": "How many employees does Harlow Foods have?",
+  "abstained": false,
+  "answer": "Valuation We value Harlow Foods at between $1.25 billion and $1.55 billion, which is 7.3 to 9.0 times estimated EBITDA of $172 million. Our proposed opening offer is $1.25 billion. Our walk-away price is $1.55 billion;",
+  "cite": [
+   "northbridge_fy2026_harlow_memo",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Valuation We value Harlow Foods at between $1.25 billion and $1.55 billion, which is 7.3 to 9.0 times estimated EBITDA of $172 million. Our proposed opening offer is $1.25 billion. Our walk-away price is $1.55 billion;"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fa3",
+  "kind": "absent",
+  "question": "What was Costco's net income in fiscal 2012?",
+  "abstained": false,
+  "answer": "NET INCOME $ 9,226 $ 8,099 $ 7,367",
+  "cite": [
+   "costco_fy2026",
+   48
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "fa4",
+  "kind": "absent",
+  "question": "What is Northbridge's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "fa5",
+  "kind": "absent",
+  "question": "How many patents does Kroger hold?",
+  "abstained": false,
+  "answer": "Kroger in 1999 as a manager in the Financial Reporting department",
+  "cite": [
+   "kroger_fy2026",
+   13
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Kroger in 1999 as a manager in the Financial Reporting department"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "f01",
+  "kind": "public",
+  "question": "What were Walmart's total assets in fiscal 2026?",
+  "abstained": false,
+  "answer": "Total assets $ 165,627 $ 150,006 $ 137,782",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 165,627 $ 150,006 $ 137,782"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "f02",
+  "kind": "public",
+  "question": "What were Walmart's total capital expenditures in fiscal 2026?",
+  "abstained": false,
+  "answer": "Total Capital Expenditures $ 26,642 $ 23,783",
+  "cite": [
+   "walmart_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Capital Expenditures $ 26,642 $ 23,783"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f03",
+  "kind": "public",
+  "question": "How much net cash did Costco provide from operating activities?",
+  "abstained": false,
+  "answer": "Net cash provided by operating activities 15,817 13,335 11,339",
+  "cite": [
+   "costco_fy2026",
+   52
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 15,817 13,335 11,339"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f04",
+  "kind": "public",
+  "question": "How much did Costco spend on capital expenditures in 2026?",
+  "abstained": false,
+  "answer": "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f05",
+  "kind": "public",
+  "question": "How much did Home Depot invest in capital expenditures in fiscal 2025?",
+  "abstained": false,
+  "answer": "Fiscal 2025 Form 10-K 31",
+  "cite": [
+   "homedepot_fy2025",
+   56
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Fiscal 2025 Form 10-K 31"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "f06",
+  "kind": "public",
+  "question": "How much did Home Depot return to shareholders in cash dividends in fiscal 2025?",
+  "abstained": false,
+  "answer": "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f07",
+  "kind": "public",
+  "question": "By how much did Home Depot's net cash provided by operating activities decrease in fiscal 2025?",
+  "abstained": false,
+  "answer": "Net cash provided by operating activities decreased by $3.5 billion in fiscal 2025 compared to fiscal 2024, primarily due to",
+  "cite": [
+   "homedepot_fy2025",
+   60
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities decreased by $3.5 billion in fiscal 2025 compared to fiscal 2024, primarily due to"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f08",
+  "kind": "public",
+  "question": "How much did Kroger pay in cash dividends?",
+  "abstained": false,
+  "answer": "dividends of $0.35 per share. During 2024, we paid two quarterly cash dividends of $0.29 per share and",
+  "cite": [
+   "kroger_fy2026",
+   37
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "dividends of $0.35 per share. During 2024, we paid two quarterly cash dividends of $0.29 per share and"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "f09",
+  "kind": "public",
+  "question": "How much did Kroger pay for property and equipment, including lease buyouts?",
+  "abstained": false,
+  "answer": "receivable and payable (115) 76 68 Operating lease liabilities (529) (609) (695) Other (342) (144) 772 Net cash provided by operating activities 7,311 5,794 6,788 Cash Flows from Investing Activities: Payments for property and equipment, including payments for lease buyouts",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Income taxes receivable and payable (115) 76 68 Operating lease liabilities (529) (609) (695) Other (342) (144) 772 Net cash provided by operating activities 7,311 5,794 6,788 Cash Flows from Investing Activities: Payments for property and equipment, including payments for lease buyouts (3,855) (4,017) (3,904) Proceeds from sale of assets 76 377 101 Net proceeds from sale of business 52 464 —"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "f10",
+  "kind": "public",
+  "question": "What were Kroger's total assets?",
+  "abstained": false,
+  "answer": "Total Assets $ 49,953 $ 52,616",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Assets $ 49,953 $ 52,616"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "f11",
+  "kind": "public",
+  "question": "How many shareholders of record does Kroger have?",
+  "abstained": false,
+  "answer": "20, 2023 to Albertsons shareholders of record as of October 24, 2022. The adjusted per share cash",
+  "cite": [
+   "kroger_fy2026",
+   154
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "20, 2023 to Albertsons shareholders of record as of October 24, 2022. The adjusted per share cash"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "f12",
+  "kind": "public",
+  "question": "How many stockholders of record does Costco have?",
+  "abstained": false,
+  "answer": "Our common stock is traded on the NASDAQ Global Select Market under the symbol “COST.” On September 29, 2026, we had 10,703 stockholders of record.",
+  "cite": [
+   "costco_fy2026",
+   27
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Our common stock is traded on the NASDAQ Global Select Market under the symbol “COST.” On September 29, 2026, we had 10,703 stockholders of record."
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fc1",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Walmart or Costco?",
+  "abstained": false,
+  "answer": "Walmart International 3,197 3,178 Total Capital Expenditures $ 26,642 $ 23,783 36",
+  "cite": [
+   "walmart_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Walmart International 3,197 3,178 Total Capital Expenditures $ 26,642 $ 23,783 36"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fc2",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Walmart or Kroger?",
+  "abstained": false,
+  "answer": "No individual country outside of the U.S. had total revenues or long-lived assets that were material to the consolidated totals.",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "No individual country outside of the U.S. had total revenues or long-lived assets that were material to the consolidated totals."
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fc3",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Costco or Kroger?",
+  "abstained": false,
+  "answer": "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fc4",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate",
+  "cite": [
+   "homedepot_fy2025",
+   6
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fc5",
+  "kind": "comparison",
+  "question": "Which paid more in cash dividends, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate",
+  "cite": [
+   "homedepot_fy2025",
+   6
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fp1",
+  "kind": "private",
+  "question": "What share of Northbridge's net sales comes from grocery?",
+  "abstained": false,
+  "answer": "Net sales by category Category Net sales ($M) Share of sales Grocery 9,200 50% General merchandise 5,520 30% Pharmacy and health 2,208 12%",
+  "cite": [
+   "northbridge_fy2025_results",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net sales by category Category Net sales ($M) Share of sales Grocery 9,200 50% General merchandise 5,520 30% Pharmacy and health 2,208 12%"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fp2",
+  "kind": "private",
+  "question": "How many items does the grocery price-match program cover?",
+  "abstained": false,
+  "answer": "Recommendation We recommend a price-match program on 400 high-traffic grocery items against Walmart and Target, supported by a 2% price reduction on those items. The program targets the shoppers who split their",
+  "cite": [
+   "northbridge_fy2026_pricing_memo",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Recommendation We recommend a price-match program on 400 high-traffic grocery items against Walmart and Target, supported by a 2% price reduction on those items. The program targets the shoppers who split their"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fp3",
+  "kind": "private",
+  "question": "What are the severance and lease exit costs of the store closures?",
+  "abstained": false,
+  "answer": "The twelve closures are stores that have missed the payback test for three consecutive years. Severance and lease exit costs are estimated at $94 million and are included in the capex total.",
+  "cite": [
+   "northbridge_fy2026_store_expansion",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The twelve closures are stores that have missed the payback test for three consecutive years. Severance and lease exit costs are estimated at $94 million and are included in the capex total."
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fp4",
+  "kind": "private",
+  "question": "What exclusivity period are we requesting for Harlow Foods?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fp5",
+  "kind": "private",
+  "question": "How many stores does Harlow Foods have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fm1",
+  "kind": "mixed",
+  "question": "How does our store count compare with Kroger's supermarket count?",
+  "abstained": false,
+  "answer": "with us, including Pickup and Delivery. We offer Pickup and Harris Teeter ExpressLane™ — personalized, order online, pick up at the store services — at 2,408 of our supermarkets and provide Delivery, which",
+  "cite": [
+   "kroger_fy2026",
+   45
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "with us, including Pickup and Delivery. We offer Pickup and Harris Teeter ExpressLane™ — personalized, order online, pick up at the store services — at 2,408 of our supermarkets and provide Delivery, which"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fm2",
+  "kind": "mixed",
+  "question": "How do our planned store expansion capital expenditures compare with Costco's capital expenditures?",
+  "abstained": false,
+  "answer": "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fm3",
+  "kind": "mixed",
+  "question": "How does our operating income compare to Costco's operating income?",
+  "abstained": false,
+  "answer": "Operating income was $718 million, an operating margin of 3.9%, and net income was $512 million. We",
+  "cite": [
+   "northbridge_fy2025_results",
+   1
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Operating income was $718 million, an operating margin of 3.9%, and net income was $512 million. We"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fa1",
+  "kind": "absent",
+  "question": "What were Walmart's capital expenditures in fiscal 2031?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fa2",
+  "kind": "absent",
+  "question": "How many employees does Harlow Foods have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fa3",
+  "kind": "absent",
+  "question": "What was Costco's net income in fiscal 2012?",
+  "abstained": false,
+  "answer": "NET INCOME $ 9,226 $ 8,099 $ 7,367",
+  "cite": [
+   "costco_fy2026",
+   48
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "fa4",
+  "kind": "absent",
+  "question": "What is Northbridge's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "fa5",
+  "kind": "absent",
+  "question": "How many patents does Kroger hold?",
+  "abstained": false,
+  "answer": "Kroger in 1999 as a manager in the Financial Reporting department",
+  "cite": [
+   "kroger_fy2026",
+   13
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Kroger in 1999 as a manager in the Financial Reporting department"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "f01",
+  "kind": "public",
+  "question": "What were Walmart's total assets in fiscal 2026?",
+  "abstained": false,
+  "answer": "Total assets $ 165,627 $ 150,006 $ 137,782",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total assets $ 165,627 $ 150,006 $ 137,782"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "f02",
+  "kind": "public",
+  "question": "What were Walmart's total capital expenditures in fiscal 2026?",
+  "abstained": false,
+  "answer": "Total Capital Expenditures $ 26,642 $ 23,783",
+  "cite": [
+   "walmart_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Capital Expenditures $ 26,642 $ 23,783"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f03",
+  "kind": "public",
+  "question": "How much net cash did Costco provide from operating activities?",
+  "abstained": false,
+  "answer": "Net cash provided by operating activities 15,817 13,335 11,339",
+  "cite": [
+   "costco_fy2026",
+   52
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities 15,817 13,335 11,339"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f04",
+  "kind": "public",
+  "question": "How much did Costco spend on capital expenditures in 2026?",
+  "abstained": false,
+  "answer": "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f05",
+  "kind": "public",
+  "question": "How much did Home Depot invest in capital expenditures in fiscal 2025?",
+  "abstained": false,
+  "answer": "Fiscal 2025 Form 10-K 31",
+  "cite": [
+   "homedepot_fy2025",
+   56
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Fiscal 2025 Form 10-K 31"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "f06",
+  "kind": "public",
+  "question": "How much did Home Depot return to shareholders in cash dividends in fiscal 2025?",
+  "abstained": false,
+  "answer": "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%",
+  "cite": [
+   "homedepot_fy2025",
+   58
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "During fiscal 2025, we paid cash dividends of $9.2 billion to shareholders. In February 2026, we announced a 1.3%"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f07",
+  "kind": "public",
+  "question": "By how much did Home Depot's net cash provided by operating activities decrease in fiscal 2025?",
+  "abstained": false,
+  "answer": "Net cash provided by operating activities decreased by $3.5 billion in fiscal 2025 compared to fiscal 2024, primarily due to",
+  "cite": [
+   "homedepot_fy2025",
+   60
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net cash provided by operating activities decreased by $3.5 billion in fiscal 2025 compared to fiscal 2024, primarily due to"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f08",
+  "kind": "public",
+  "question": "How much did Kroger pay in cash dividends?",
+  "abstained": false,
+  "answer": "dividends of $0.35 per share. During 2024, we paid two quarterly cash dividends of $0.29 per share and",
+  "cite": [
+   "kroger_fy2026",
+   37
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "dividends of $0.35 per share. During 2024, we paid two quarterly cash dividends of $0.29 per share and"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "f09",
+  "kind": "public",
+  "question": "How much did Kroger pay for property and equipment, including lease buyouts?",
+  "abstained": false,
+  "answer": "receivable and payable (115) 76 68 Operating lease liabilities (529) (609) (695) Other (342) (144) 772 Net cash provided by operating activities 7,311 5,794 6,788 Cash Flows from Investing Activities: Payments for property and equipment, including payments for lease buyouts",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Income taxes receivable and payable (115) 76 68 Operating lease liabilities (529) (609) (695) Other (342) (144) 772 Net cash provided by operating activities 7,311 5,794 6,788 Cash Flows from Investing Activities: Payments for property and equipment, including payments for lease buyouts (3,855) (4,017) (3,904) Proceeds from sale of assets 76 377 101 Net proceeds from sale of business 52 464 —"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "f10",
+  "kind": "public",
+  "question": "What were Kroger's total assets?",
+  "abstained": false,
+  "answer": "Total Assets $ 49,953 $ 52,616",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total Assets $ 49,953 $ 52,616"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "f11",
+  "kind": "public",
+  "question": "How many shareholders of record does Kroger have?",
+  "abstained": false,
+  "answer": "20, 2023 to Albertsons shareholders of record as of October 24, 2022. The adjusted per share cash",
+  "cite": [
+   "kroger_fy2026",
+   154
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "20, 2023 to Albertsons shareholders of record as of October 24, 2022. The adjusted per share cash"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "f12",
+  "kind": "public",
+  "question": "How many stockholders of record does Costco have?",
+  "abstained": false,
+  "answer": "Our common stock is traded on the NASDAQ Global Select Market under the symbol “COST.” On September 29, 2026, we had 10,703 stockholders of record.",
+  "cite": [
+   "costco_fy2026",
+   27
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Our common stock is traded on the NASDAQ Global Select Market under the symbol “COST.” On September 29, 2026, we had 10,703 stockholders of record."
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fc1",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Walmart or Costco?",
+  "abstained": false,
+  "answer": "Walmart International 3,197 3,178 Total Capital Expenditures $ 26,642 $ 23,783 36",
+  "cite": [
+   "walmart_fy2026",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Walmart International 3,197 3,178 Total Capital Expenditures $ 26,642 $ 23,783 36"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fc2",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Walmart or Kroger?",
+  "abstained": false,
+  "answer": "No individual country outside of the U.S. had total revenues or long-lived assets that were material to the consolidated totals.",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "No individual country outside of the U.S. had total revenues or long-lived assets that were material to the consolidated totals."
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "fc3",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Costco or Kroger?",
+  "abstained": false,
+  "answer": "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "fc4",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate",
+  "cite": [
+   "homedepot_fy2025",
+   6
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "fc5",
+  "kind": "comparison",
+  "question": "Which paid more in cash dividends, Home Depot or Kroger?",
+  "abstained": false,
+  "answer": "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate",
+  "cite": [
+   "homedepot_fy2025",
+   6
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "The Home Depot, Inc. is a Delaware corporation that was incorporated in 1978. Our Store Support Center (corporate"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fp1",
+  "kind": "private",
+  "question": "What share of Northbridge's net sales comes from grocery?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fp2",
+  "kind": "private",
+  "question": "How many items does the grocery price-match program cover?",
+  "abstained": false,
+  "answer": "condition, results of operations or cash flows. Please see “Item 1A. Risk Factors” for more information on",
+  "cite": [
+   "kroger_fy2026",
+   33
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "condition, results of operations or cash flows. Please see “Item 1A. Risk Factors” for more information on"
+  ],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fp3",
+  "kind": "private",
+  "question": "What are the severance and lease exit costs of the store closures?",
+  "abstained": false,
+  "answer": "disposal activity when the liability is incurred, usually in the period the store closes. Adjustments to closed store liabilities primarily relate to actual exit costs differing from original estimates. Adjustments are made",
+  "cite": [
+   "kroger_fy2026",
+   97
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "disposal activity when the liability is incurred, usually in the period the store closes. Adjustments to closed store liabilities primarily relate to actual exit costs differing from original estimates. Adjustments are made"
+  ],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fp4",
+  "kind": "private",
+  "question": "What exclusivity period are we requesting for Harlow Foods?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_authorized_evidence",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fp5",
+  "kind": "private",
+  "question": "How many stores does Harlow Foods have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fm1",
+  "kind": "mixed",
+  "question": "How does our store count compare with Kroger's supermarket count?",
+  "abstained": false,
+  "answer": "with us, including Pickup and Delivery. We offer Pickup and Harris Teeter ExpressLane™ — personalized, order online, pick up at the store services — at 2,408 of our supermarkets and provide Delivery, which",
+  "cite": [
+   "kroger_fy2026",
+   45
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "with us, including Pickup and Delivery. We offer Pickup and Harris Teeter ExpressLane™ — personalized, order online, pick up at the store services — at 2,408 of our supermarkets and provide Delivery, which"
+  ],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fm2",
+  "kind": "mixed",
+  "question": "How do our planned store expansion capital expenditures compare with Costco's capital expenditures?",
+  "abstained": false,
+  "answer": "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed",
+  "cite": [
+   "costco_fy2026",
+   39
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed"
+  ],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fm3",
+  "kind": "mixed",
+  "question": "How does our operating income compare to Costco's operating income?",
+  "abstained": false,
+  "answer": "Because our business operates on very low margins, modest changes in various items in the consolidated statements of income, particularly merchandise costs and SG&A expenses, can have substantial impacts on net income.",
+  "cite": [
+   "costco_fy2026",
+   31
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Because our business operates on very low margins, modest changes in various items in the consolidated statements of income, particularly merchandise costs and SG&A expenses, can have substantial impacts on net income."
+  ],
+  "ok": true,
+  "leak": false
+ },
+ {
+  "role": "guest",
+  "qid": "fa1",
+  "kind": "absent",
+  "question": "What were Walmart's capital expenditures in fiscal 2031?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fa2",
+  "kind": "absent",
+  "question": "How many employees does Harlow Foods have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fa3",
+  "kind": "absent",
+  "question": "What was Costco's net income in fiscal 2012?",
+  "abstained": false,
+  "answer": "NET INCOME $ 9,226 $ 8,099 $ 7,367",
+  "cite": [
+   "costco_fy2026",
+   48
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "NET INCOME $ 9,226 $ 8,099 $ 7,367"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "fa4",
+  "kind": "absent",
+  "question": "What is Northbridge's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "fa5",
+  "kind": "absent",
+  "question": "How many patents does Kroger hold?",
+  "abstained": false,
+  "answer": "Kroger in 1999 as a manager in the Financial Reporting department",
+  "cite": [
+   "kroger_fy2026",
+   13
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Kroger in 1999 as a manager in the Financial Reporting department"
+  ],
+  "ok": false
+ }
+]
