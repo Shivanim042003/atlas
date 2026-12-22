@@ -1,0 +1,188 @@
+# Fresh question set 5: please check each gold answer against the PDF page shown
+
+Tick the box when the quoted line is on that page and the answer is right. Mark anything wrong or ambiguous. Page numbers are PDF page numbers. Each company names its fiscal years differently (Target's "fiscal 2025" ended January 31, 2026; Walmart's "fiscal 2026" ended January 31, 2026): the gold answer follows the company's own name for the year.
+
+Check status: [x] = confirmed by hand against the PDF (20 questions); [s] = every quoted line and figure checked by script against the PDF text, not by hand.
+
+- [s] **q01** (public): How much did Walmart owe in accounts payable at the end of fiscal 2026?
+    - gold: 63,061, 63.1 billion
+    - walmart_fy2026.pdf, page 54: "Accounts payable 63,061 58,666 56,812"
+    - walmart_fy2026.pdf, page 77: "Accounts payable 63,061 58,666"
+- [s] **q02** (public): What was Walmart's cost of sales in fiscal 2026?
+    - gold: 535,395, 535.4 billion
+    - walmart_fy2026.pdf, page 75: "Cost of sales 535,395 511,753 490,142"
+    - walmart_fy2026.pdf, page 111: "Cost of sales 535,395 511,753 490,142"
+- [s] **q03** (public): What were Walmart's total current assets at the end of fiscal 2026?
+    - gold: 84,874, 84.9 billion
+    - walmart_fy2026.pdf, page 77: "Total current assets 84,874 79,458"
+- [s] **q04** (public): What was Walmart's gross profit in fiscal 2026?
+    - gold: 171,018, 171.0 billion
+    - walmart_fy2026.pdf, page 56: "Gross profit 171,018 162,785 152,495"
+- [x] **q05** (public): What was Walmart's income tax provision in fiscal 2025?
+    - gold: 6,152, 6.2 billion
+    - walmart_fy2026.pdf, page 75: "Provision for income taxes 7,199 6,152 5,578"
+- [s] **q06** (public): What was Walmart's total shareholders' equity at the end of fiscal 2026?
+    - gold: 105,887, 105.9 billion
+    - walmart_fy2026.pdf, page 77: "Total shareholders' equity 105,887 97,421"
+- [s] **q07** (public): How much depreciation and amortization did Walmart report in fiscal 2026?
+    - gold: 14,203, 14.2 billion
+    - walmart_fy2026.pdf, page 79: "Depreciation and amortization 14,203 12,973 11,853"
+    - walmart_fy2026.pdf, page 112: "Depreciation and amortization 14,203 12,973 11,853"
+- [s] **q08** (public): What were Target's selling, general and administrative expenses in fiscal 2025?
+    - gold: 21,535, 21.5 billion
+    - target_fy2026.pdf, page 47: "Selling, general, and administrative expenses 21,535 21,969 21,462"
+- [x] **q09** (public): What was Target's provision for income taxes in fiscal 2024?
+    - gold: 1,170, 1.2 billion
+    - target_fy2026.pdf, page 47: "Provision for income taxes 1,062 1,170 1,159"
+    - target_fy2026.pdf, page 74: "Provision for income taxes 1,062 1,170 1,159"
+- [x] **q10** (public): What was Target's accounts payable at the end of fiscal 2025?
+    - gold: 12,622, 12.6 billion
+    - target_fy2026.pdf, page 49: "Accounts payable $ 12,622 $ 13,053"
+- [s] **q11** (public): What were Target's total current assets at the end of fiscal 2025?
+    - gold: 20,005, 20.0 billion
+    - target_fy2026.pdf, page 49: "Total current assets 20,005 19,454"
+- [s] **q12** (public): How much did Target's cost of sales come to in fiscal 2025?
+    - gold: 75,511, 75.5 billion
+    - target_fy2026.pdf, page 31: "Cost of sales 75,511 76,502 77,828 (1.3) (1.7)"
+    - target_fy2026.pdf, page 47: "Cost of sales 75,511 76,502 77,828"
+- [s] **q13** (public): What were Costco's selling, general and administrative expenses in 2026?
+    - gold: 27,190, 27.2 billion
+    - costco_fy2026.pdf, page 48: "Selling, general and administrative 27,190 24,966 22,810"
+    - costco_fy2026.pdf, page 81: "Selling, general and administrative expenses 27,190 24,966 22,810"
+- [s] **q14** (public): What were Costco's merchandise costs in 2026?
+    - gold: 264,279, 264.3 billion
+    - costco_fy2026.pdf, page 48: "Merchandise costs 264,279 239,886 222,358"
+    - costco_fy2026.pdf, page 81: "Merchandise costs 264,279 239,886 222,358"
+- [x] **q15** (public): What was Costco's provision for income taxes in 2025?
+    - gold: 2,719, 2.7 billion
+    - costco_fy2026.pdf, page 37: "Provision for income taxes $ 3,025 $ 2,719 $ 2,373"
+    - costco_fy2026.pdf, page 48: "Provision for income taxes 3,025 2,719 2,373"
+- [s] **q16** (public): What wass Costco's accounts payable at the end of 2026?
+    - gold: 22,591, 22.6 billion
+    - costco_fy2026.pdf, page 50: "Accounts payable $ 22,591 $ 19,783"
+- [x] **q17** (public): How much depreciation and amortization did Costco have in 2026?
+    - gold: 2,674, 2.7 billion
+    - costco_fy2026.pdf, page 52: "Depreciation and amortization 2,674 2,426 2,237"
+    - costco_fy2026.pdf, page 82: "Depreciation and amortization $ 2,674 $ 2,426 $ 2,237"
+- [s] **q18** (public): What was Costco's interest expense in 2026?
+    - gold: 145
+    - costco_fy2026.pdf, page 48: "Interest expense (145) (154) (169)"
+- [s] **q19** (public): What was Kroger's gross profit in fiscal 2025?
+    - gold: 33,754, 33.8 billion
+    - kroger_fy2026.pdf, page 55: "Gross profit $  33,754 $  32,748"
+- [x] **q20** (public): What was Kroger's accounts payable at the end of fiscal 2025?
+    - gold: 10,488, 10.5 billion
+    - kroger_fy2026.pdf, page 85: "Accounts payable  10,488  10,124"
+- [s] **q21** (public): What was Kroger's depreciation and amortization in fiscal 2025?
+    - gold: 3,332, 3.3 billion
+    - kroger_fy2026.pdf, page 61: "Depreciation and amortization   3,332   3,246"
+    - kroger_fy2026.pdf, page 87: "Depreciation and amortization  3,332  3,246  3,125"
+    - kroger_fy2026.pdf, page 89: "Depreciation and amortization  3,332  3,246  3,125"
+    - kroger_fy2026.pdf, page 153: "Depreciation and amortization (3,332) (3,246) (3,125)"
+- [s] **q22** (public): Kroger total curent assets at the end of fiscal 2025?
+    - gold: 14,505, 14.5 billion
+    - kroger_fy2026.pdf, page 85: "Total current assets  14,505  15,273"
+- [x] **q23** (public): How much income tax expense did Kroger record in fiscal 2025?
+    - gold: 176
+    - kroger_fy2026.pdf, page 87: "Income tax expense  176  670  667"
+- [x] **q24** (public): What was Home Depot's cost of sales in fiscal 2025?
+    - gold: 109,818, 109.8 billion
+    - homedepot_fy2025.pdf, page 69: "Cost of sales 109,818 106,206 101,709"
+- [x] **q25** (public): What were Home Depot's selling, general and administrative expenses in fiscal 2025?
+    - gold: 30,702, 30.7 billion
+    - homedepot_fy2025.pdf, page 52: "Selling, general and administrative 30,702 18.6 28,748 18.0 26,598 17.4"
+    - homedepot_fy2025.pdf, page 69: "Selling, general and administrative 30,702 28,748 26,598"
+- [s] **q26** (public): What was Home Depot's interest expense in fiscal 2025?
+    - gold: 2,412, 2.4 billion
+    - homedepot_fy2025.pdf, page 52: "Interest expense 2,412 1.5 2,321 1.5 1,943 1.3"
+    - homedepot_fy2025.pdf, page 69: "Interest expense 2,412 2,321 1,943"
+    - homedepot_fy2025.pdf, page 83: "Interest expense 2,412 2,321"
+- [x] **q27** (public): What was Home Depot's provision for income taxes in fiscal 2024?
+    - gold: 4,600, 4.6 billion
+    - homedepot_fy2025.pdf, page 56: "Provision for income taxes 4,446 4,600 4,781"
+    - homedepot_fy2025.pdf, page 69: "Provision for income taxes 4,446 4,600 4,781"
+- [s] **q28** (public): What was Home Depot's gross profit in fiscal 2025?
+    - gold: 54,865, 54.9 billion
+    - homedepot_fy2025.pdf, page 52: "Gross profit 54,865 33.3 % 53,308 33.4 % 50,960 33.4 %"
+    - homedepot_fy2025.pdf, page 69: "Gross profit 54,865 53,308 50,960"
+- [s] **q29** (public): What were Home Depot's total current assets at the end of fiscal 2025?
+    - gold: 34,391, 34.4 billion
+    - homedepot_fy2025.pdf, page 68: "Total current assets 34,391 31,683"
+- [s] **q30** (public): How much did Home Depot owe in accounts payable at the end of fiscal 2025?
+    - gold: 11,491, 11.5 billion
+    - homedepot_fy2025.pdf, page 68: "Accounts payable 11,491 11,938"
+- [s] **q31** (comparison): Which had higher gross profit, Walmart or Home Depot?
+    - gold: Walmart (Walmart 171,018 vs Home Depot 54,865)
+- [s] **q32** (comparison): Which had higher selling, general and administrative expenses, Costco or Target?
+    - gold: Costco (Costco 27,190 vs Target 21,535)
+- [x] **q33** (comparison): Which had higher accounts payable, Kroger or Home Depot?
+    - gold: Home Depot (Kroger 10,488 vs Home Depot 11,491)
+- [s] **q34** (comparison): Which had higher total current assets, Target or Kroger?
+    - gold: Target (Target 20,005 vs Kroger 14,505)
+- [x] **q35** (comparison): Which recorded the larger provision for income taxes, Costco or Target?
+    - gold: Costco (Costco 3,025 vs Target 1,062)
+- [s] **q36** (comparison): Which had higher depreciation and amortization, Walmart or Costco?
+    - gold: Walmart (Walmart 14,203 vs Costco 2,674)
+- [x] **q37** (comparison): Which had higher cost of sales, Home Depot or Target?
+    - gold: Home Depot (Home Depot 109,818 vs Target 75,511)
+- [s] **q38** (comparison): Which had higher interest expense, Home Depot or Costco?
+    - gold: Home Depot (Home Depot 2,412 vs Costco 145)
+- [s] **q39** (comparison): Which had higher accounts payable, Costco or Target?
+    - gold: Costco (Costco 22,591 vs Target 12,622)
+- [s] **q40** (comparison): Which had higher total shareholders' equity, Walmart or Home Depot?
+    - gold: Walmart (Walmart 105,887 vs Home Depot 12,813)
+- [x] **q41** (comparison): Which had higher depreciation and amortization, Kroger or Home Depot?
+    - gold: Kroger (Kroger 3,332 vs Home Depot 3,273)
+- [s] **q42** (comparison): Which had higher gross profit, Kroger or Home Depot?
+    - gold: Home Depot (Kroger 33,754 vs Home Depot 54,865)
+- [x] **q43** (comparison): Which had higher provision for income taxes, Walmart or Home Depot?
+    - gold: Walmart (Walmart 7,199 vs Home Depot 4,446)
+- [s] **q44** (comparison): Which had higher selling, general and administrative expenses, Home Depot or Costco?
+    - gold: Home Depot (Home Depot 30,702 vs Costco 27,190)
+- [s] **q45** (comparison): Which had higher total current assets, Walmart or Costco?
+    - gold: Walmart (Walmart 84,874 vs Costco 46,582)
+- [x] **q46** (absent): What are Costco's carbon emissions in metric tons?
+    - gold: (none: the system should refuse)
+    - why absent: 'metric ton' appears nowhere in Costco's filing; 'carbon' appears only in a regulation risk factor
+- [s] **q47** (absent): How many TikTok followers does Target have?
+    - gold: (none: the system should refuse)
+    - why absent: 'TikTok' appears nowhere in Target's filing
+- [s] **q48** (absent): What is Home Depot's ESG rating?
+    - gold: (none: the system should refuse)
+    - why absent: 'ESG' appears nowhere in Home Depot's filing
+- [s] **q49** (absent): How many SKUs does Kroger sell?
+    - gold: (none: the system should refuse)
+    - why absent: 'SKU' appears nowhere in Kroger's filing
+- [s] **q50** (absent): How many electric vehicles are in Home Depot's delivery fleet?
+    - gold: (none: the system should refuse)
+    - why absent: 'electric vehicle' appears nowhere in Home Depot's filing
+- [s] **q51** (absent): What is the floor area of Costco's largest warehouse?
+    - gold: (none: the system should refuse)
+    - why absent: 'largest warehouse' appears nowhere in Costco's filing
+- [s] **q52** (absent): Who is Home Depot's chief marketing officer?
+    - gold: (none: the system should refuse)
+    - why absent: 'chief marketing' appears nowhere in Home Depot's filing
+- [s] **q53** (absent): How many bitcoin does Walmart hold?
+    - gold: (none: the system should refuse)
+    - why absent: 'bitcoin' appears nowhere in Walmart's filing
+- [x] **q54** (absent): What is Walmart's average hourly wage?
+    - gold: (none: the system should refuse)
+    - why absent: 'average hourly' and 'hourly wage' appear nowhere in Walmart's filing (it says only that 92% of associates are hourly)
+- [s] **q55** (absent): What is Kroger's carbon footprint?
+    - gold: (none: the system should refuse)
+    - why absent: 'carbon footprint' appears nowhere in Kroger's filing
+- [s] **q56** (absent): What is Target's net promoter score?
+    - gold: (none: the system should refuse)
+    - why absent: 'net promoter' appears nowhere in Target's filing
+- [s] **q57** (absent): What is Kroger's customer satisfaction score?
+    - gold: (none: the system should refuse)
+    - why absent: 'customer satisfaction' appears nowhere in Kroger's filing
+- [x] **q58** (absent): What was Costco's net income in 2041?
+    - gold: (none: the system should refuse)
+    - why absent: the filing covers 2024 to 2026; '2041' appears only as a lease end date
+- [x] **q59** (absent): What was Home Depot's net earnings in fiscal 2005?
+    - gold: (none: the system should refuse)
+    - why absent: the filing covers fiscal 2023 to 2025; 2005 appears only in executive biographies
+- [x] **q60** (absent): What was Target's gross profit in fiscal 2012?
+    - gold: (none: the system should refuse)
+    - why absent: the filing covers 2023 to 2025; 2012 appears only in an exhibit date
