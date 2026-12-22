@@ -1,5 +1,9 @@
 # Atlas: competitor analysis over real filings, with access control
 
+[![ci](https://github.com/Shivanim042003/atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/Shivanim042003/atlas/actions/workflows/ci.yml)
+
+Docs: [Security and threat model](SECURITY.md) | [Failure analysis](docs/FAILURES.md) | [Finance details](docs/FINANCE.md)
+
 Ask questions of five retailers' real 10-K filings (Walmart, Target, Costco, Kroger, Home Depot) and of invented internal
 documents for a fictional retailer, Northbridge Retail. Every answer cites a page; a figure that is not in the cited
 text is refused. What a user may see depends on their login (guest: public filings; analyst: plus strategy; executive:
@@ -58,6 +62,8 @@ Evaluate: `py scripts\eval_finance.py --config configs\finance_llm.toml --questi
 Compare retrieval options without any model calls: `py scripts\retrieval_ab.py` (needs `pip install fastembed` for bge).
 
 ## Architecture
+
+![Atlas architecture](docs/architecture.svg)
 
 ```
 10-K PDFs + invented private docs

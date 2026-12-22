@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="600" fill="#0f172a">Atlas: how a question becomes a cited answer</text>
+
+  <!-- ingest lane -->
+  <text x="40" y="76" font-size="13" font-weight="600" fill="#64748b">BUILD TIME (once per corpus)</text>
+  <rect x="40" y="88" width="190" height="62" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="135" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">10-K PDFs + private docs</text>
+  <text x="135" y="134" text-anchor="middle" font-size="12" fill="#475569">tagged public / strategy / executive</text>
+  <line x1="230" y1="119" x2="290" y2="119" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="292" y="88" width="190" height="62" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="387" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Text layer / OCR</text>
+  <text x="387" y="134" text-anchor="middle" font-size="12" fill="#475569">pages, lines, chunks</text>
+  <line x1="482" y1="119" x2="542" y2="119" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="544" y="88" width="230" height="62" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="659" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Index: BM25 + dense vectors</text>
+  <text x="659" y="134" text-anchor="middle" font-size="12" fill="#475569">every chunk keeps its group tag</text>
+
+  <!-- query lane -->
+  <text x="40" y="196" font-size="13" font-weight="600" fill="#64748b">QUERY TIME (every question)</text>
+  <rect x="40" y="208" width="150" height="70" rx="8" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="115" y="234" text-anchor="middle" font-size="14" font-weight="600" fill="#0c4a6e">Question</text>
+  <text x="115" y="254" text-anchor="middle" font-size="12" fill="#075985">+ signed-in role</text>
+  <line x1="190" y1="243" x2="236" y2="243" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="238" y="208" width="200" height="70" rx="8" fill="#fef3c7" stroke="#d97706"/>
+  <text x="338" y="232" text-anchor="middle" font-size="14" font-weight="600" fill="#78350f">Access filter</text>
+  <text x="338" y="251" text-anchor="middle" font-size="12" fill="#92400e">only groups the role may see;</text>
+  <text x="338" y="267" text-anchor="middle" font-size="12" fill="#92400e">applied before any search</text>
+  <line x1="438" y1="243" x2="484" y2="243" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="486" y="208" width="230" height="70" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="601" y="232" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Hybrid retrieval</text>
+  <text x="601" y="251" text-anchor="middle" font-size="12" fill="#475569">per-company search, synonyms,</text>
+  <text x="601" y="267" text-anchor="middle" font-size="12" fill="#475569">best chunk per page, RRF fusion</text>
+  <line x1="716" y1="243" x2="762" y2="243" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="764" y="208" width="156" height="70" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="842" y="232" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Evidence pages</text>
+  <text x="842" y="251" text-anchor="middle" font-size="12" fill="#475569">numbered lines [L0]...</text>
+  <text x="842" y="267" text-anchor="middle" font-size="12" fill="#475569">segment pages skipped</text>
+
+  <!-- gate -->
+  <line x1="842" y1="278" x2="842" y2="326" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="620" y="328" width="300" height="84" rx="8" fill="#fee2e2" stroke="#dc2626"/>
+  <text x="770" y="352" text-anchor="middle" font-size="14" font-weight="600" fill="#7f1d1d">Group gate</text>
+  <text x="770" y="372" text-anchor="middle" font-size="12" fill="#991b1b">all evidence public? send to hosted model.</text>
+  <text x="770" y="390" text-anchor="middle" font-size="12" fill="#991b1b">any private text? read locally, nothing leaves.</text>
+
+  <rect x="330" y="328" width="250" height="84" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="455" y="352" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Reader (language model)</text>
+  <text x="455" y="372" text-anchor="middle" font-size="12" fill="#475569">answers in JSON, names the lines used;</text>
+  <text x="455" y="390" text-anchor="middle" font-size="12" fill="#475569">local extractive reader as fallback</text>
+  <line x1="620" y1="370" x2="582" y2="370" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="16" y="328" width="294" height="84" rx="8" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="163" y="352" text-anchor="middle" font-size="14" font-weight="600" fill="#14532d">Checks (any failure = refuse)</text>
+  <text x="163" y="372" text-anchor="middle" font-size="12" fill="#166534">figure is in the cited line, faithful rounding,</text>
+  <text x="163" y="390" text-anchor="middle" font-size="12" fill="#166534">every year and company covered, segment guard</text>
+  <line x1="330" y1="370" x2="312" y2="370" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- outputs -->
+  <line x1="165" y1="412" x2="165" y2="462" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="40" y="464" width="330" height="62" rx="8" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="205" y="490" text-anchor="middle" font-size="14" font-weight="600" fill="#0c4a6e">Answer + page citation (highlighted line)</text>
+  <text x="205" y="510" text-anchor="middle" font-size="12" fill="#075985">checks passed</text>
+  <rect x="410" y="464" width="330" height="62" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="575" y="490" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Refusal with a reason</text>
+  <text x="575" y="510" text-anchor="middle" font-size="12" fill="#475569">no evidence, a check failed, or not in the filings</text>
+  <line x1="260" y1="412" x2="520" y2="462" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text x="900" y="526" text-anchor="end" font-size="11" fill="#94a3b8">Roles: executive / analyst / guest</text>
+</svg>
