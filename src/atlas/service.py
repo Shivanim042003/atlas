@@ -8,7 +8,7 @@ import time
 import uuid
 from pathlib import Path
 
-from .answer import asks_about_future, comparison_covered, make_answerer, segment_page, support_check, validate_citation, years_missing
+from .answer import admits_missing_side, asks_about_future, comparison_covered, make_answerer, segment_page, support_check, validate_citation, years_missing
 from .segments import names_segment
 from .config import Config
 from .external import ExternalCallError
@@ -196,7 +196,8 @@ class Atlas:
                         # A question that names several companies needs evidence for each. Without it a model
                         # will compare against a figure it never saw.
                         named = {company_key(d) for d in routed}
-                        if len(named) > 1 and not comparison_covered(named, cits, company_key):
+                        if len(named) > 1 and (not comparison_covered(named, cits, company_key)
+                                               or admits_missing_side(answer.text)):
                             abstain_reason = "comparison_incomplete"
 
         abstained = abstain_reason is not None

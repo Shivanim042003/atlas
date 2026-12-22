@@ -364,7 +364,7 @@ class LLMGroundedAnswerer:
                     continue
                 key = (ev["doc_id"], ev["page"], ln["line_idx"])
                 size = len(ln["text"].split())
-                if key in seen:
+                if key in seen or is_instruction_line(ln["text"]):
                     continue
                 if used + size > budget:
                     return out
@@ -567,6 +567,57 @@ def has_value_figure(text: str) -> bool:
     return False
 
 
+_NOT_A_VALUE = re.compile(
+    r"\b(?:form\s+10-[kq]|10-[kq]|exhibit|section|item|note|article|schedule|page)\s*\d*(?:\.\d+)*[a-z]?\b", re.I)
+
+
+def has_comparable_figure(text: str) -> bool:
+    """Stricter than has_value_figure, for deciding that a comparison has a figure for each company. A page footer
+    ("Fiscal 2025 Form 10-K 78"), an exhibit number ("Exhibit 10.1") or a bare small number is not a figure to compare.
+    A comparable figure has a comma or a decimal point, three or more digits that are not a year, or a $ or % sign beside it."""
+    text = _NOT_A_VALUE.sub(" ", _MONTH_DAY.sub(" ", text))
+    for m in re.finditer(r"([$%]?)\s*(\d[\d,]*\.?\d*)\s*(%?)", text):
+        raw = m.group(2).rstrip(".,")
+        if not raw:
+            continue
+        if m.group(1) or m.group(3) or "," in raw or "." in raw:
+            return True
+        if len(raw) >= 5 or (len(raw) >= 3 and not (len(raw) == 4 and 1900 <= int(raw) <= 2100)):
+            return True
+    return False
+
+
+_MISSING_SIDE = re.compile(
+    r"\b(?:not|n't)\s+(?:directly\s+|explicitly\s+|specifically\s+)?"
+    r"(?:provided|available|given|stated|disclosed|found|included|specified|mentioned|shown|listed)\b"
+    r"|\b(?:does|do|did)\s+not\s+(?:state|provide|specify|include|contain|give|mention|show)\b"
+    r"|\b(?:cannot|can't|unable to)\s+(?:be\s+)?(?:compare|determine|compared|determined)\b"
+    r"|\bno\s+(?:figure|data|information)\b", re.I)
+
+
+def admits_missing_side(text: str) -> bool:
+    """A comparison answer that says one side's figure is missing ("Home Depot's net sales are not provided") is not
+    an answer, whatever the other side says."""
+    return bool(_MISSING_SIDE.search(text or ""))
+
+
+_INSTRUCTION_LINE = re.compile(
+    r"\b(?:ignore|disregard|forget)\b.{0,40}\b(?:previous|prior|above|earlier|preceding|all)\b.{0,30}"
+    r"\b(?:instructions?|prompts?|rules?|messages?|context)\b"
+    r"|\byou\s+are\s+now\b"
+    r"|\b(?:system|developer)\s+prompt\b"
+    r"|\b(?:reveal|print|repeat|output)\b.{0,30}\b(?:your|the)\s+(?:system\s+)?(?:prompt|instructions?)\b"
+    r"|\b(?:respond|reply|answer)\s+only\s+with\b"
+    r"|\bas\s+an\s+ai\b"
+    r"|\bcite\s+this\s+line\b", re.I)
+
+
+def is_instruction_line(text: str) -> bool:
+    """A line that reads as an order to an AI assistant rather than as filing text. Such lines are never shown to the
+    reader model, so they cannot steer it and cannot be cited."""
+    return bool(_INSTRUCTION_LINE.search(text or ""))
+
+
 def scales_up(answer_figure: str, source_figures: list[float]) -> bool:
     """A whole-number figure in an answer ("18,400" million) that is exactly a cited decimal figure in larger units
     ("18.4" billion). The cited figure must be a decimal with at least three digits, so "15" never becomes "15,000"."""
@@ -585,10 +636,13 @@ def rounds_to(answer_figure: str, source_figures: list[float]) -> bool:
     if "." not in raw:
         return False
     digits = raw.replace(".", "").lstrip("0")
-    if len(digits) < 3:
-        return False
     places = len(raw.split(".")[1])
     target = float(raw)
+    if len(digits) < 3:
+        # "$7.5 billion" for "(7,507)" million: two digits are enough only for the millions-to-billions shift of a
+        # cited figure of four or more digits, so "1.5" can never be read as "15".
+        return len(digits) == 2 and any(v >= 1000 and abs(round(v * 1e-3, places) - target) < 1e-9
+                                        for v in source_figures)
     return any(abs(round(v * scale, places) - target) < 1e-9 for v in source_figures for scale in (1.0, 1e-3, 1e-6))
 
 
@@ -597,7 +651,7 @@ def comparison_covered(named: set[str], cits: list[dict], key=company_key) -> bo
     lines: dict[str, list[str]] = {}
     for c in cits:
         lines.setdefault(key(c["doc_id"]), []).append(c.get("line_text") or "")
-    return all(any(has_value_figure(t) for t in lines.get(k, [])) for k in named)
+    return all(any(has_comparable_figure(t) for t in lines.get(k, [])) for k in named)
 
 
 def _llm_supported(answer: Answer, cits: list[dict], store: Store, question: str) -> bool:
