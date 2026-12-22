@@ -1,7 +1,7 @@
-﻿# v16 code freeze
+# v16 code freeze
 
 Frozen 2026-12-22 15:52 before any run on set 4 (eval/finance_heldout4.json).
-Old code for the before/after run: git tag v15-frozen (commit 7be9dc4).
+Old code for the before/after run: git tag v15-frozen (commit f46bdec).
 Instruction-line scan on the five 10-Ks: 18,399 lines, 0 dropped.
 
 | file | sha256 |
