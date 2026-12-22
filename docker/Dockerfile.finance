@@ -1,0 +1,13 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY pyproject.toml README.md ./
+COPY src ./src
+COPY configs ./configs
+RUN pip install --no-cache-dir .
+COPY corpus ./data/finance/corpus
+COPY entrypoint_finance.sh /entrypoint.sh
+RUN chmod +x /entrypoint.sh && useradd -m atlas && mkdir -p /app/data/finance /app/artifacts && chown -R atlas /app
+USER atlas
+ENV PORT=7860 PYTHONUTF8=1 ATLAS_RATE_LIMIT_PER_MIN=120
+EXPOSE 7860
+ENTRYPOINT ["/entrypoint.sh"]

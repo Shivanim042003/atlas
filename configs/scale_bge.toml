@@ -1,0 +1,54 @@
+# Same corpus as scale.toml, indexed with a learned embedding model (needs: pip install fastembed, and a model download).
+
+[paths]
+corpus_dir = "data/scale/corpus"      # page images + metadata (+ optional provided OCR)
+state_dir = "data/scale_bge/state"        # sqlite store and object store
+artifacts_dir = "artifacts/scale_bge"
+
+[corpus]
+seed = 7
+n_docs = 400
+restricted_fraction = 0.2       # synthetic access group "restricted"
+profile = "scale"
+entity_reuse = 0.35
+noise_level = 0.0
+
+[ingest]
+processing_version = "slice-v1"
+ocr_source = "tesseract"        # tesseract | provided
+ocr_retries = 2
+ocr_workers = 0              # 0 = one Tesseract process per CPU core
+chunk_words = 60                # fixed-size baseline window
+chunk_overlap_words = 0
+embedding_dim = 1024            # used by the hashing encoder only
+encoder = "fastembed:BAAI/bge-small-en-v1.5"
+encoder_query_prefix = "Represent this sentence for searching relevant passages: "
+
+[retrieval]
+mode = "hybrid"                 # dense | lexical | hybrid
+dense_top_k = 120               # chunks
+lexical_top_k = 120             # chunks
+pages_per_branch = 40           # unique pages kept per branch
+rrf_k = 60
+weight_dense = 1.0
+weight_lexical = 1.0
+evidence_pages = 3
+chunks_per_page = 2
+max_evidence = 6
+
+[answer]
+backend = "extractive"          # extractive | openai_compatible
+min_weighted_coverage = 0.5
+# openai_compatible settings (unused by default)
+base_url = ""
+model = ""
+api_key_env = "ATLAS_LLM_API_KEY"
+supports_images = false
+supports_streaming = false
+max_context_tokens = 8000
+max_images_per_request = 0
+
+[eval]
+k_values = [1, 3, 5]
+anls_threshold = 0.5
+region_iou_threshold = 0.5

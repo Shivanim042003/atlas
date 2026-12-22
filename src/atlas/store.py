@@ -41,6 +41,10 @@ CREATE TABLE IF NOT EXISTS chunks (
     bbox_coordinate_system TEXT NOT NULL DEFAULT 'normalized_top_left', vec BLOB NOT NULL
 );
 CREATE INDEX IF NOT EXISTS chunks_doc ON chunks(doc_id);
+CREATE TABLE IF NOT EXISTS page_vectors (
+    doc_id TEXT NOT NULL, page_number INTEGER NOT NULL, encoder TEXT NOT NULL, access_group TEXT NOT NULL,
+    vec BLOB NOT NULL, PRIMARY KEY (doc_id, page_number)
+);
 CREATE TABLE IF NOT EXISTS answer_cache (
     cache_key TEXT PRIMARY KEY, response_json TEXT NOT NULL, doc_ids TEXT NOT NULL, created_at REAL NOT NULL
 );
@@ -137,9 +141,10 @@ class Store:
         return row["access_group"] if row else None
 
     # ---- bulk replace of one document's derived data (single transaction)
-    def replace_document_data(self, doc_id: str, pages: list[dict], lines: list[dict], chunks: list[dict]) -> None:
+    def replace_document_data(self, doc_id: str, pages: list[dict], lines: list[dict], chunks: list[dict],
+                              page_vectors: list[dict] | None = None) -> None:
         with self.conn:
-            for table in ("chunks", "lines", "pages"):
+            for table in ("chunks", "lines", "pages", "page_vectors"):
                 self.conn.execute(f"DELETE FROM {table} WHERE doc_id = ?", (doc_id,))
             self.conn.executemany(
                 "INSERT INTO pages VALUES(:doc_id,:page_number,:object_key,:width,:height,:n_words)", pages)
@@ -153,6 +158,14 @@ class Store:
                    VALUES(:chunk_id,:doc_id,:page_number,:chunk_idx,:element_type,:text,:x0,:y0,:x1,:y1,:first_word,
                    :last_word,:source_object_key,:extraction_method,:content_hash,:parser_version,:index_version,
                    :access_group,:bbox_coordinate_system,:vec)""", chunks)
+            if page_vectors:
+                self.conn.executemany(
+                    "INSERT INTO page_vectors VALUES(:doc_id,:page_number,:encoder,:access_group,:vec)", page_vectors)
+
+    def ready_page_vectors(self) -> list[sqlite3.Row]:
+        return self.conn.execute(
+            """SELECT v.* FROM page_vectors v JOIN documents d ON d.doc_id = v.doc_id WHERE d.state = 'ready'
+               ORDER BY v.doc_id, v.page_number""").fetchall()
 
     def ready_chunks(self) -> list[sqlite3.Row]:
         return self.conn.execute(
@@ -196,7 +209,7 @@ class Store:
     def delete_document(self, doc_id: str) -> dict:
         counts = {}
         with self.conn:
-            for table in ("chunks", "lines", "pages", "documents"):
+            for table in ("chunks", "lines", "pages", "page_vectors", "documents"):
                 cur = self.conn.execute(f"DELETE FROM {table} WHERE doc_id = ?", (doc_id,))
                 counts[table] = cur.rowcount
         counts["cache_entries"] = self.cache_delete_for_doc(doc_id)
@@ -205,7 +218,7 @@ class Store:
 
     def residuals(self, doc_id: str) -> dict:
         out = {}
-        for table in ("chunks", "lines", "pages", "documents"):
+        for table in ("chunks", "lines", "pages", "page_vectors", "documents"):
             out[table] = self.conn.execute(f"SELECT COUNT(*) FROM {table} WHERE doc_id = ?", (doc_id,)).fetchone()[0]
         out["cache_entries"] = sum(
             1 for r in self.conn.execute("SELECT doc_ids FROM answer_cache").fetchall()

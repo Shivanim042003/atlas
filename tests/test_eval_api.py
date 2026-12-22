@@ -15,17 +15,22 @@ def test_eval_end_to_end(atlas, tmp_path):
     assert m["answers"]["overall"]["unsupported_answer_rate"] == 0.0
     assert set(m["retrieval"]["all"]) == {"dense", "lexical", "hybrid"}
     report = render_report(out)
-    assert "Access leakage count: 0" in report and "not comparable to official MP-DocVQA" in report
-    assert json.loads((out / "config_snapshot.json").read_text())["ingest"]["ocr_source"] == "provided"
+    assert "Response leakage count: 0" in report and "not comparable to official MP-DocVQA" in report
+    assert json.loads((out / "config_snapshot.json").read_text(encoding="utf-8"))["ingest"]["ocr_source"] == "provided"
+
+
+def _strip_timing(obj):
+    """Drop wall-clock fields (anything with 'latency' or '_ms' in its key) so only metrics are compared."""
+    if isinstance(obj, dict):
+        return {k: _strip_timing(v) for k, v in obj.items() if "latency" not in k and "_ms" not in k}
+    return obj
 
 
 def test_eval_is_reproducible(atlas, tmp_path):
     a = run_eval(atlas.cfg, tmp_path / "a")
     b = run_eval(atlas.cfg, tmp_path / "b")
-    for key in ("retrieval", "access"):
-        assert a[key] == b[key]
-    strip = lambda s: {k: {m: v for m, v in blk.items() if "latency" not in m} for k, blk in s.items()}
-    assert strip(a["answers"]) == strip(b["answers"])
+    for key in ("retrieval", "retrieval_breakdown", "access", "answers", "corpus"):
+        assert _strip_timing(a[key]) == _strip_timing(b[key]), key
 
 
 def test_api(atlas, questions):

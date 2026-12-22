@@ -22,6 +22,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 PAGE_W, PAGE_H = 850, 1100
 MARGIN_X = 70
+BADGE_COLORS = {"green": (40, 170, 70), "red": (205, 40, 40), "amber": (240, 170, 20), "blue": (40, 90, 200)}
 MAX_TEXT_W = PAGE_W - 2 * MARGIN_X
 
 COMPANY_FIRST = ["Alder", "Brightwater", "Cobalt", "Dunmore", "Elmstead", "Fairlight", "Greystone", "Hawthorne",
@@ -62,6 +63,78 @@ ABSENT_PROJECTS = ["Pinecrest Spur", "Quartzvale Mews", "Rookwood Landing"]
 ABSENT_NAMES = [("Zoltan", "Ferreira"), ("Odalys", "Brandt"), ("Emeka", "Lindholm")]
 
 DOC_TYPES = ["invoice", "letter", "form", "memo"]
+
+# ---- scale profile: larger pools. Reserved names are used only by unanswerable questions and must never
+# ---- appear in the corpus, so they are disjoint from every pool below (asserted at import).
+RESERVED_PLACES = ["Zenith Quay", "Obsidian Row", "Pelican Court", "Xanthe Wharf", "Yarrow Gate", "Vesper Lock",
+                   "Umber Landing", "Tidewater Spur", "Sable Reach", "Quince Dock", "Wren Hollow", "Opal Strand"]
+RESERVED_PROJECTS = ["Pinecrest Spur", "Quartzvale Mews", "Rookwood Landing", "Starling Weir", "Tamarack Rise",
+                     "Umbrage Fold", "Vellum Crossing", "Whinmoor Cut", "Xylem Parade", "Yewdale Steps",
+                     "Zephyr Bluff", "Ambergate Loop"]
+RESERVED_FIRST = ["Zoltan", "Odalys", "Emeka", "Xiomara", "Yevgeny", "Wendeline", "Vikram", "Ulrike", "Tobias",
+                  "Saoirse", "Ragnhild", "Quentin"]
+RESERVED_LAST = ["Ferreira", "Brandt", "Lindholm", "Zawadi", "Yildiz", "Wexler", "Vasquez", "Uchenna", "Tremblay",
+                 "Stavros", "Rosenthal", "Quigley"]
+
+SCALE_COMPANY_FIRST = COMPANY_FIRST + ["Ashgrove", "Bramwell", "Caldera", "Dovetail", "Eastmoor", "Fernhill", "Garnet",
+                                       "Highfield", "Ironbark", "Jadestone", "Kingsley", "Larchmont", "Moorland",
+                                       "Northfield", "Oakhurst", "Peregrine", "Quillfeather", "Rosewood",
+                                       "Stonebridge", "Tidewell"]
+SCALE_COMPANY_LAST = COMPANY_LAST + ["Ventures", "Associates", "Analytics", "Services", "Properties", "Dynamics",
+                                     "Capital", "Labs"]
+SCALE_FIRST_NAMES = FIRST_NAMES + ["Amara", "Bjorn", "Carmen", "Dmitri", "Elena", "Farid", "Greta", "Hiro", "Isla",
+                                   "Jamal", "Katya", "Leon", "Mina", "Nikhil", "Olga", "Pedro", "Rania", "Stefan",
+                                   "Talia", "Umar", "Viola", "Wei", "Yasmin", "Zane"]
+SCALE_LAST_NAMES = LAST_NAMES + ["Abara", "Bergstrom", "Chaudhry", "Dubois", "Eriksen", "Fontaine", "Gallagher",
+                                 "Hoffmann", "Iyer", "Jovanovic", "Kimura", "Larsen", "Mensah", "Novak", "Okonkwo",
+                                 "Petrov", "Quintero", "Romero", "Sato", "Tshabalala", "Underhill", "Voss",
+                                 "Watanabe", "Zhou"]
+SCALE_PLACES = LETTER_PLACES + ["Ashford Quay", "Brackenridge Mill", "Coldwater Yard", "Dunlin Pier", "Elmwood Depot",
+                                "Fairhaven Row", "Gullwing Court", "Heron Annex", "Ironside Hall", "Kestrel Point",
+                                "Lantern Wharf", "Mistral Terrace", "Nettlebed Plaza", "Orchard Lock",
+                                "Pewter Gate", "Quarrybank Hall", "Rushmere Dock", "Saltmarsh Yard",
+                                "Thistle Court", "Umberfield Annex", "Vantage Ridge", "Willowbend Row",
+                                "Yarmouth Spur", "Zinnia Square", "Applecross Lane", "Birchwood Reach",
+                                "Cormorant Slip", "Dovedale Hall"]
+SCALE_TOPICS = LETTER_TOPICS + ["insurance claim", "vendor onboarding", "site access request", "warranty extension"]
+PROJECT_ADJ = ["Amber", "Cedar", "Cinder", "Coral", "Ember", "Flint", "Frost", "Gilded", "Harbor", "Indigo", "Jade",
+               "Linden", "Marble", "Onyx", "Pale", "Russet", "Slate", "Tawny", "Violet", "Willow"]
+PROJECT_NOUN = ["Bridge", "Crossing", "Gate", "Landing", "Mews", "Quay", "Reach", "Row", "Spur", "Terrace", "Vale",
+                "Walk", "Yard", "Arch", "Basin", "Cove", "Dell", "Edge", "Fold", "Green"]
+
+
+def _scale_pools() -> dict[str, list[str]]:
+    return {
+        "companies": [f"{a} {b}" for a in SCALE_COMPANY_FIRST for b in SCALE_COMPANY_LAST],
+        "people": [f"{a} {b}" for a in SCALE_FIRST_NAMES for b in SCALE_LAST_NAMES],
+        "subjects": [f"{p} {t}" for p in SCALE_PLACES for t in SCALE_TOPICS],
+        "projects": [f"{a} {n}" for a in PROJECT_ADJ for n in PROJECT_NOUN],
+    }
+
+
+def _assert_reserved_disjoint() -> None:
+    """Reserved entities must not occur in the corpus: full phrases, and the distinctive token of each
+    (first word of a place/project, every token of a person name). Generic suffixes like "Quay" may be shared."""
+    pools = _scale_pools()
+    phrases = {v for values in pools.values() for v in values}
+    used_tokens = {tok for v in phrases for tok in v.split()}
+    reserved_phrases = set(RESERVED_PLACES + RESERVED_PROJECTS)
+    distinctive = {v.split()[0] for v in RESERVED_PLACES + RESERVED_PROJECTS} | set(RESERVED_FIRST + RESERVED_LAST)
+    overlap = (phrases & reserved_phrases) | (used_tokens & distinctive)
+    if overlap:
+        raise AssertionError(f"reserved absent-entity tokens collide with corpus pools: {sorted(overlap)}")
+
+
+_assert_reserved_disjoint()
+
+
+def _assign(pool: list[str], n: int, reuse: float, rng: random.Random) -> list[str]:
+    """n values drawn from pool with controlled reuse: about n*(1-reuse) distinct values, the rest repeats."""
+    k = min(len(pool), max(1, round(n * (1 - reuse))))
+    base = rng.sample(pool, k)
+    items = base + [rng.choice(base) for _ in range(n - k)]
+    rng.shuffle(items)
+    return items
 
 
 @dataclass
@@ -143,7 +216,19 @@ class Page:
 
     def footer(self, text: str) -> None:
         font = self.font(15)
-        self.draw.text((MARGIN_X, PAGE_H - 70), text, font=font, fill=90)
+        self.draw.text((MARGIN_X, PAGE_H - 70), text, font=font, fill=90 if self.img.mode == "L" else (90, 90, 90))
+
+    def badge(self, color: str, after: "RenderedLine", diameter: int = 40) -> tuple[float, float, float, float]:
+        """Draw a filled status badge (no text) to the right of `after`; returns its pixel bbox.
+        Converts the page to RGB, which only visual pages ever do."""
+        if self.img.mode != "RGB":
+            self.img = self.img.convert("RGB")
+            self.draw = ImageDraw.Draw(self.img)
+        x0 = after.bbox[2] + 30
+        y0 = after.bbox[1] + (after.bbox[3] - after.bbox[1]) / 2 - diameter / 2
+        box = (x0, y0, x0 + diameter, y0 + diameter)
+        self.draw.ellipse(box, fill=BADGE_COLORS[color])
+        return box
 
     def find_line(self, needle: str) -> RenderedLine:
         for line in self.lines:
@@ -151,11 +236,16 @@ class Page:
                 return line
         raise ValueError(f"no rendered line contains {needle!r}")
 
-    def finish(self, rng: random.Random) -> Image.Image:
+    def finish(self, rng: random.Random, noise_level: float = 0.0) -> Image.Image:
+        """Add scan-like degradation. noise_level 0 is the slice default; 1 is heavy noise, blur and fading."""
         arr = np.asarray(self.img, dtype=np.float32)
-        noise = np.random.default_rng(rng.randrange(2**31)).normal(0, 5.0, arr.shape)
-        arr = np.clip(arr + noise, 0, 255).astype(np.uint8)
-        return Image.fromarray(arr).filter(ImageFilter.GaussianBlur(radius=0.45))
+        gen = np.random.default_rng(rng.randrange(2**31))
+        arr = arr + gen.normal(0, 5.0 + 10.0 * noise_level, arr.shape)
+        if noise_level > 0:
+            arr = 255.0 - (255.0 - arr) * (1.0 - 0.35 * noise_level)        # faded ink
+            arr[gen.random(arr.shape) < 0.002 * noise_level] = 0.0          # dark specks
+        arr = np.clip(arr, 0, 255).astype(np.uint8)
+        return Image.fromarray(arr).filter(ImageFilter.GaussianBlur(radius=0.45 + 0.6 * noise_level))
 
 
 @dataclass
@@ -231,6 +321,11 @@ def build_invoice(doc: DocSpec, rng: random.Random, ctx: dict) -> None:
     p2.line("Payment terms: Net 30 days from the invoice date.")
     total_line = p2.line(f"Total amount due: {_money(total)}")
     p2.line(f"Remit payment to {company} Accounts Receivable.")
+    badge_box = None
+    if ctx.get("visual"):
+        color = sorted(BADGE_COLORS)[rng.randrange(len(BADGE_COLORS))]
+        status_line = p2.line("Payment status:")
+        badge_box = p2.badge(color, status_line)
     p2.footer("Page 2 of 2")
     doc.pages = [p1, p2]
 
@@ -240,6 +335,12 @@ def build_invoice(doc: DocSpec, rng: random.Random, ctx: dict) -> None:
                   row_lines[0], "table"),
         _question(doc, f"Who is invoice {number} billed to?", client, 0, bill_line, "form"),
     ]
+    if badge_box:
+        doc.questions.append({
+            "doc_id": doc.doc_id, "question": f"What color is the payment status badge on invoice {number}?",
+            "answers": [color], "answer_page": 2, "gold_bbox": _norm_bbox(badge_box), "evidence_type": "visual",
+            "visual_dependency": "visual_required", "label_source": "generator", "kind": "answerable",
+            "access_group": doc.access_group})
     ctx["used_invoice"] = number
 
 
@@ -337,7 +438,41 @@ def _split_for(doc_id: str) -> str:
     return "dev" if int(hashlib.sha1(doc_id.encode()).hexdigest()[:8], 16) % 2 == 0 else "heldout"
 
 
-def generate_corpus(out_dir: str | Path, seed: int = 7, n_docs: int = 20, restricted_fraction: float = 0.2) -> dict:
+def _slice_absent() -> list[str]:
+    return [f"What is the total amount due on invoice INV-{9000 + n}?" for n in (137, 482)] + [
+        f"Who signed the letter about {place} lease renewal?" for place in ABSENT_PLACES[:2]] + [
+        f"What is the employee ID of {a} {b}?" for a, b in ABSENT_NAMES[:2]] + [
+        f"What budget did the audit committee approve for the {p} project?" for p in ABSENT_PROJECTS[:2]]
+
+
+def _scale_absent(n: int, rng: random.Random) -> list[str]:
+    per_type = -(-n // 4)
+    if per_type > len(RESERVED_PROJECTS):
+        raise ValueError(f"n_unanswerable={n} exceeds reserved absent-entity capacity ({4 * len(RESERVED_PROJECTS)})")
+    numbers = rng.sample(range(9100, 9900), per_type)
+    places = rng.sample(RESERVED_PLACES, min(per_type, len(RESERVED_PLACES)))
+    names = [f"{a} {b}" for a, b in zip(rng.sample(RESERVED_FIRST, per_type), rng.sample(RESERVED_LAST, per_type))]
+    projects = rng.sample(RESERVED_PROJECTS, per_type)
+    out = []
+    for k in range(per_type):
+        out += [f"What is the total amount due on invoice INV-{numbers[k]}?",
+                f"Who signed the letter about {places[k % len(places)]} {SCALE_TOPICS[k % len(SCALE_TOPICS)]}?",
+                f"What is the employee ID of {names[k]}?",
+                f"What budget did the {COMMITTEES[k % len(COMMITTEES)]} committee approve for the {projects[k]} project?"]
+    return out[:n]
+
+
+def generate_corpus(out_dir: str | Path, seed: int = 7, n_docs: int = 20, restricted_fraction: float = 0.2,
+                    profile: str = "slice", entity_reuse: float = 0.0, noise_level: float = 0.0,
+                    n_unanswerable: int = 0, visual_fraction: float = 0.0) -> dict:
+    """profile "slice": the 20-document corpus with all-unique entities (unchanged across versions).
+    profile "scale": large pools, controlled entity reuse, and the distinctiveness filter does real work."""
+    if profile not in ("slice", "scale"):
+        raise ValueError(f"unknown corpus profile {profile!r}")
+    if not 0 <= visual_fraction <= 1:
+        raise ValueError("visual_fraction must be in [0, 1]")
+    if not 0 <= entity_reuse < 1:
+        raise ValueError("entity_reuse must be in [0, 1)")
     out = Path(out_dir)
     if out.exists():
         for child in sorted(out.rglob("*"), reverse=True):
@@ -348,10 +483,18 @@ def generate_corpus(out_dir: str | Path, seed: int = 7, n_docs: int = 20, restri
     out.mkdir(parents=True, exist_ok=True)
     rng = random.Random(seed)
 
-    companies = _sample_unique([f"{a} {b}" for a in COMPANY_FIRST for b in COMPANY_LAST], rng, n_docs)
-    people = _sample_unique([f"{a} {b}" for a in FIRST_NAMES for b in LAST_NAMES], rng, n_docs * 2)
-    subjects = _sample_unique([f"{p} {t}" for p in LETTER_PLACES for t in LETTER_TOPICS], rng, n_docs)
-    projects = _sample_unique(MEMO_PROJECTS, rng, max(1, n_docs // 4 + 1))
+    n_memos = len([i for i in range(n_docs) if DOC_TYPES[i % len(DOC_TYPES)] == "memo"])
+    if profile == "slice":
+        companies = _sample_unique([f"{a} {b}" for a in COMPANY_FIRST for b in COMPANY_LAST], rng, n_docs)
+        people = _sample_unique([f"{a} {b}" for a in FIRST_NAMES for b in LAST_NAMES], rng, n_docs * 2)
+        subjects = _sample_unique([f"{p} {t}" for p in LETTER_PLACES for t in LETTER_TOPICS], rng, n_docs)
+        projects = _sample_unique(MEMO_PROJECTS, rng, max(1, n_docs // 4 + 1))
+    else:
+        pools = _scale_pools()
+        companies = _assign(pools["companies"], n_docs, entity_reuse, rng)
+        people = _assign(pools["people"], n_docs * 2, entity_reuse, rng)
+        subjects = _assign(pools["subjects"], n_docs, entity_reuse, rng)
+        projects = _assign(pools["projects"], max(1, n_memos), entity_reuse, rng)
     numbers = _sample_unique(list(range(1000, 9000)), rng, n_docs)
     n_restricted = round(n_docs * restricted_fraction)
     restricted = set(rng.sample(range(n_docs), n_restricted))
@@ -368,6 +511,8 @@ def generate_corpus(out_dir: str | Path, seed: int = 7, n_docs: int = 20, restri
                "client": companies[(i + 1) % n_docs], "subject": subjects[i], "number": numbers[i]}
         if doc_type == "memo":
             ctx["project"] = next(project_iter)
+        if doc_type == "invoice" and visual_fraction > 0:
+            ctx["visual"] = random.Random(f"{seed}-visual-{doc_id}").random() < visual_fraction
         doc_rng = random.Random(f"{seed}-{doc_id}")
         BUILDERS[doc_type](doc, doc_rng, ctx)
 
@@ -375,36 +520,50 @@ def generate_corpus(out_dir: str | Path, seed: int = 7, n_docs: int = 20, restri
         (doc_dir / "pages").mkdir(parents=True)
         (doc_dir / "ocr").mkdir()
         for n, page in enumerate(doc.pages, 1):
-            page.finish(doc_rng).save(doc_dir / "pages" / f"{n:03d}.png")
+            page.finish(doc_rng, noise_level).save(doc_dir / "pages" / f"{n:03d}.png")
             sidecar = {
                 "page": n, "width": PAGE_W, "height": PAGE_H,
                 "lines": [{"line": li, "words": [{"text": w, "bbox": _norm_bbox(b)} for w, b in line.words]}
                           for li, line in enumerate(page.lines)],
             }
-            (doc_dir / "ocr" / f"{n:03d}.json").write_text(json.dumps(sidecar))
+            (doc_dir / "ocr" / f"{n:03d}.json").write_text(json.dumps(sidecar), encoding="utf-8")
         meta = {"doc_id": doc_id, "doc_type": doc_type, "access_group": doc.access_group, "n_pages": len(doc.pages)}
-        (doc_dir / "meta.json").write_text(json.dumps(meta))
+        (doc_dir / "meta.json").write_text(json.dumps(meta), encoding="utf-8")
         doc_meta.append(meta)
         for q in doc.questions:
             q["split"] = _split_for(doc_id)
+            q["doc_type"] = doc_type
             questions.append(q)
 
+    # Distinctiveness filter: a question whose exact text could be asked of more than one document has no single
+    # correct page, so it would corrupt retrieval metrics. Drop every copy and report the exclusions.
+    docs_by_text: dict[str, list[str]] = {}
+    for q in questions:
+        docs_by_text.setdefault(q["question"], []).append(q["doc_id"])
+    candidates, kept, excluded = len(questions), [], []
+    for q in questions:
+        n_docs_asked = len(docs_by_text[q["question"]])
+        if n_docs_asked > 1:
+            excluded.append({"question": q["question"], "doc_id": q["doc_id"], "doc_type": q["doc_type"],
+                             "reason": "ambiguous_across_documents", "n_documents": n_docs_asked})
+        else:
+            kept.append(q)
+    questions = list(kept)
+
     # Unanswerable questions: entities that exist nowhere in the corpus.
-    absent = [
-        f"What is the total amount due on invoice INV-{9000 + n}?" for n in (137, 482)
-    ] + [f"Who signed the letter about {place} lease renewal?" for place in ABSENT_PLACES[:2]] + [
-        f"What is the employee ID of {a} {b}?" for a, b in ABSENT_NAMES[:2]
-    ] + [f"What budget did the audit committee approve for the {p} project?" for p in ABSENT_PROJECTS[:2]]
+    absent = _slice_absent() if profile == "slice" else _scale_absent(
+        n_unanswerable or max(8, n_docs // 10), random.Random(f"{seed}-absent"))
     for j, text in enumerate(absent):
         questions.append({
             "doc_id": None, "question": text, "answers": [], "answer_page": None, "gold_bbox": None,
             "evidence_type": "none", "visual_dependency": "text_sufficient", "label_source": "generator",
             "kind": "unanswerable", "access_group": None, "split": "dev" if j % 2 == 0 else "heldout",
+            "doc_type": None,
         })
 
     for n, q in enumerate(questions):
         q["qid"] = f"q{n:03d}"
-    with open(out / "questions.jsonl", "w") as fh:
+    with open(out / "questions.jsonl", "w", encoding="utf-8") as fh:
         for q in questions:
             fh.write(json.dumps(q) + "\n")
 
@@ -413,8 +572,12 @@ def generate_corpus(out_dir: str | Path, seed: int = 7, n_docs: int = 20, restri
         if path.is_file():
             digest.update(str(path.relative_to(out)).encode())
             digest.update(path.read_bytes())
-    manifest = {"seed": seed, "n_docs": n_docs, "restricted_fraction": restricted_fraction,
+    manifest = {"seed": seed, "n_docs": n_docs, "restricted_fraction": restricted_fraction, "profile": profile,
+                "entity_reuse": entity_reuse, "noise_level": noise_level, "visual_fraction": visual_fraction,
                 "documents": doc_meta, "n_questions": len(questions), "content_sha256": digest.hexdigest(),
+                "question_filter": {"rule": "drop questions whose exact text is asked of more than one document",
+                                    "n_candidates": candidates, "n_kept": len(kept), "n_excluded": len(excluded),
+                                    "excluded": excluded},
                 "note": "Synthetic corpus with generator labels; not MP-DocVQA."}
-    (out / "manifest.json").write_text(json.dumps(manifest, indent=2))
+    (out / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     return manifest

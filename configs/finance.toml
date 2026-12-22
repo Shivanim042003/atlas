@@ -1,0 +1,69 @@
+# Competitor-analysis Atlas: real 10-K filings read from their PDF text layer (no OCR). Import with: py scripts\import_docs.py <folder> --text-layer --out data\finance\corpus --group public
+
+[paths]
+corpus_dir = "data/finance/corpus"
+state_dir = "data/finance/state"
+artifacts_dir = "artifacts/finance"
+
+[corpus]
+seed = 7
+n_docs = 0
+restricted_fraction = 0.0
+
+[ingest]
+processing_version = "slice-v1"
+ocr_source = "provided"        # tesseract | provided
+ocr_retries = 2
+chunk_words = 60                # fixed-size baseline window
+chunk_overlap_words = 0
+embedding_dim = 1024
+
+[retrieval]
+parent_expansion = "page"        # also read the neighbouring chunks of each evidence page (table rows sit beside the text)
+parent_budget_words = 1200
+own_company = "northbridge"        # 'our' / 'we' questions also search Northbridge's own documents
+company_routing = true          # a question that names a company searches only that company's filings
+mode = "hybrid"                 # dense | lexical | hybrid
+dense_top_k = 120               # chunks
+lexical_top_k = 120             # chunks
+pages_per_branch = 40           # unique pages kept per branch
+rrf_k = 60
+weight_dense = 1.0
+weight_lexical = 1.0
+evidence_pages = 3
+chunks_per_page = 2
+max_evidence = 6
+
+[answer]
+backend = "extractive_sentence"   # extractive | extractive_sentence | openai_compatible
+min_weighted_coverage = 0.5
+abstain_on_future = true       # filings record the past: predictions get 'not found'
+# openai_compatible settings (unused by default)
+base_url = ""
+model = ""
+api_key_env = "ATLAS_LLM_API_KEY"
+supports_images = false
+supports_streaming = false
+max_context_tokens = 8000
+max_images_per_request = 0
+
+[eval]
+k_values = [1, 3, 5]
+anls_threshold = 0.5
+region_iou_threshold = 0.5
+
+[ui]
+title = "Atlas: competitor analysis"
+subtitle = "Northbridge Retail strategy team. Hybrid search over competitor 10-K filings and internal documents. The green line marks the cited text; blue boxes show where matching text was retrieved."
+placeholder = "Ask about a competitor or about Northbridge, e.g. What is our operating margin?"
+scopes = ["public", "public,strategy", "public,strategy,executive"]
+default_scope = "public,strategy,executive"
+
+[auth]
+enabled = true                          # users sign in; the server decides their groups (create users with scripts\manage_users.py)
+users_file = "data/finance/users.json"
+idle_minutes = 15                       # a session ends after 15 minutes without use
+max_session_minutes = 120               # and after 2 hours in all
+max_failed_logins = 5
+lockout_minutes = 5
+secure_cookie = false                   # set true when served over HTTPS

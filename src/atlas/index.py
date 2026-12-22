@@ -1,4 +1,4 @@
-"""In-memory dense and BM25 indexes built from the store.
+﻿"""In-memory dense and BM25 indexes built from the store.
 
 Access control is applied as a mask before any scoring. Corpus statistics (document frequency,
 average length) are computed over the authorized subset only, so scores never depend on
@@ -20,6 +20,7 @@ BM25_K1, BM25_B = 1.5, 0.75
 class SearchIndex:
     def __init__(self, rows, dim: int):
         self.chunk_ids = [r["chunk_id"] for r in rows]
+        self.index_versions = sorted({r["index_version"] for r in rows})
         self.doc_ids = [r["doc_id"] for r in rows]
         self.pages = [r["page_number"] for r in rows]
         self.groups = np.array([r["access_group"] for r in rows], dtype=object)
@@ -45,10 +46,11 @@ class SearchIndex:
     def __len__(self) -> int:
         return len(self.chunk_ids)
 
-    def mask(self, groups: list[str], doc_filter: str | None = None) -> np.ndarray:
+    def mask(self, groups: list[str], doc_filter: "str | list[str] | tuple[str, ...] | None" = None) -> np.ndarray:
         m = np.isin(self.groups, list(groups)) if len(self) else np.zeros(0, dtype=bool)
         if doc_filter is not None:
-            m = m & (self.docs_arr == doc_filter)
+            wanted = [doc_filter] if isinstance(doc_filter, str) else list(doc_filter)
+            m = m & np.isin(self.docs_arr, wanted)
         return m
 
     def dense(self, qvec: np.ndarray, mask: np.ndarray, k: int) -> list[tuple[int, float]]:
@@ -59,11 +61,15 @@ class SearchIndex:
         order = np.argsort(-scores, kind="stable")[:k]
         return [(int(i), float(scores[i])) for i in order if np.isfinite(scores[i])]
 
-    def lexical(self, query: str, mask: np.ndarray, k: int) -> list[tuple[int, float]]:
+    def lexical(self, query: str, mask: np.ndarray, k: int,
+                stats_mask: np.ndarray | None = None) -> list[tuple[int, float]]:
+        """BM25 over `mask` candidates. Corpus statistics (df, average length) come from `stats_mask`, the
+        authorized set; a narrower candidate filter such as one document must not change them."""
         if not mask.any():
             return []
-        n_docs = int(mask.sum())
-        avgdl = float(self.doc_lens[mask].mean()) or 1.0
+        stats = mask if stats_mask is None else stats_mask
+        n_docs = int(stats.sum())
+        avgdl = float(self.doc_lens[stats].mean()) or 1.0
         scores = np.zeros(len(self), dtype=np.float64)
         touched = np.zeros(len(self), dtype=bool)
         for term in set(tokenize(query)):
@@ -73,7 +79,7 @@ class SearchIndex:
             idxs = [i for i in posting if mask[i]]
             if not idxs:
                 continue
-            df = len(idxs)
+            df = sum(1 for i in posting if stats[i])        # document frequency over the authorized set
             idf = math.log(1 + (n_docs - df + 0.5) / (df + 0.5))
             for i in idxs:
                 tf = posting[i]

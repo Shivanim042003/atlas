@@ -4,3 +4,7 @@ __pycache__/
 data/
 artifacts/
 *.egg-info/
+.env
+users.json
+configs/finance_llm_run.toml
+*.log

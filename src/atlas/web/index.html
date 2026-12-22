@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -8,11 +8,12 @@
   :root { --bg:#fafaf7; --fg:#1d1d1b; --muted:#6b6b66; --card:#fff; --line:#dedcd4; --accent:#1f5eff; --ok:#1a7f4b; --warn:#b45309; --bad:#b42318; }
   @media (prefers-color-scheme: dark) { :root { --bg:#161614; --fg:#ecebe6; --muted:#9a9a93; --card:#1f1f1c; --line:#33332f; --accent:#7aa2ff; --ok:#4cc38a; --warn:#f0a35b; --bad:#ff7b72; } }
   * { box-sizing: border-box; }
+  [hidden] { display:none !important; }
   body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui, sans-serif; }
   main { max-width:1100px; margin:0 auto; padding:20px 16px 48px; }
   h1 { font-size:20px; margin:0 0 4px; } .sub { color:var(--muted); margin:0 0 16px; }
   form { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px; }
-  input[type=text] { flex:1 1 320px; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--fg); font:inherit; }
+  input[type=text], input[type=password] { flex:1 1 320px; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--fg); font:inherit; }
   select, button { padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--fg); font:inherit; }
   button.primary { background:var(--accent); color:#fff; border-color:var(--accent); cursor:pointer; }
   .grid { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:16px; }
@@ -34,19 +35,25 @@
 </head>
 <body>
 <main>
-  <h1>Atlas slice viewer</h1>
-  <p class="sub">Synthetic 20-document corpus · hybrid retrieval · extractive baseline reader. Highlighted regions are retrieved regions, not verified answer-supporting regions.</p>
+  <h1 id="title">Atlas</h1>
+  <p class="sub" id="subtitle"></p>
+  <form id="login" hidden>
+    <input type="text" id="user" autocomplete="username" placeholder="Username" required>
+    <input type="password" id="pass" autocomplete="current-password" placeholder="Password" required>
+    <button class="primary" type="submit">Sign in</button>
+    <div id="loginmsg" class="sub" style="flex-basis:100%;margin:0" role="alert"></div>
+  </form>
+  <div id="who" class="sub" hidden><span id="whotext"></span> <button id="logout" type="button">Sign out</button></div>
   <form id="f">
     <input type="text" id="q" placeholder="Ask about a document, e.g. What is the total amount due on invoice INV-…?" required>
-    <select id="groups" title="Synthetic caller scope"><option value="demo">scope: demo</option><option value="demo,restricted">scope: demo + restricted</option></select>
-    <select id="mode"><option value="hybrid">hybrid</option><option value="dense">dense</option><option value="lexical">lexical</option></select>
+    <select id="groups" title="Caller scope (demonstration only: the browser declares its scope)"></select>
     <button class="primary" type="submit">Ask</button>
   </form>
   <div id="out" hidden>
     <div class="grid">
       <div>
         <div class="card"><h2>Answer</h2><div id="answer"></div><div id="badges" style="margin-top:8px"></div></div>
-        <div class="card"><h2>Evidence (click to show on page)</h2><div id="evidence"></div></div>
+        <div class="card"><h2 id="evtitle">Evidence (click to show on page)</h2><div id="evidence"></div></div>
         <div class="card"><h2>Trace</h2><div id="trace"></div></div>
       </div>
       <div class="card"><h2 id="pagetitle">Page</h2><div class="stage" id="stage"></div>
@@ -56,7 +63,58 @@
 </main>
 <script>
 const $ = id => document.getElementById(id);
-let current = null, groups = "demo";
+let current = null, groups = "demo", authMode = false, idleMs = 0, idleTimer = null;
+const FALLBACK = {title:"Atlas slice viewer", subtitle:"", placeholder:"Ask a question", scopes:["demo","demo,restricted"], default_scope:"demo"};
+async function initUi() {
+  let ui = FALLBACK;
+  try { const r = await fetch("/ui-config"); if (r.ok) ui = await r.json(); } catch (e) {}
+  $("title").textContent = ui.title; document.title = ui.title; $("subtitle").textContent = ui.subtitle;
+  $("q").placeholder = ui.placeholder;
+  $("groups").innerHTML = ui.scopes.map(s => `<option value="${esc(s)}">scope: ${esc(s.split(",").join(" + "))}</option>`).join("");
+  let pick = ui.default_scope;
+  try { const s = new URLSearchParams(location.search).get("scope"); if (s && ui.scopes.includes(s.replace(/ /g, "+"))) pick = s.replace(/ /g, "+"); } catch (e) {}
+  $("groups").value = pick; groups = pick;
+  authMode = !!ui.auth;
+  if (authMode) {
+    $("groups").hidden = true; idleMs = (ui.idle_minutes || 15) * 60 * 1000;
+    try { const r = await fetch("/me"); if (r.ok) { showApp(await r.json()); return; } } catch (e) {}
+    showLogin("");
+  }
+}
+
+function clearScreen() {
+  current = null; $("out").hidden = true;
+  for (const id of ["answer", "badges", "evidence", "trace", "stage"]) $(id).innerHTML = "";
+  $("pagetitle").textContent = "Page"; $("q").value = "";
+}
+function showLogin(msg) {
+  clearScreen(); clearTimeout(idleTimer);
+  $("f").hidden = true; $("who").hidden = true; $("login").hidden = false;
+  $("loginmsg").textContent = msg || ""; $("pass").value = "";
+}
+function showApp(me) {
+  $("login").hidden = true; $("f").hidden = false; $("who").hidden = false;
+  $("whotext").textContent = `Signed in as ${me.user}${me.role ? " (" + me.role + ")" : ""}`;
+  bumpIdle();
+}
+function bumpIdle() {                       // the server enforces the limit; this also wipes the screen on time
+  if (!authMode || !idleMs) return;
+  clearTimeout(idleTimer);
+  idleTimer = setTimeout(() => showLogin("Signed out after inactivity."), idleMs);
+}
+document.addEventListener("keydown", bumpIdle); document.addEventListener("click", bumpIdle);
+$("login").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const res = await fetch("/login", {method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({username:$("user").value, password:$("pass").value})});
+  if (res.ok) { $("loginmsg").textContent = ""; showApp(await res.json()); }
+  else { $("pass").value = ""; $("loginmsg").textContent = res.status === 429 ? "Too many attempts. Wait a minute." : "Invalid username or password."; }
+});
+$("logout").addEventListener("click", async () => {
+  try { await fetch("/logout", {method:"POST"}); } catch (e) {}
+  showLogin("Signed out.");
+});
+initUi();
 
 function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
@@ -84,7 +142,7 @@ function showPage(doc, page, regions) {
 }
 
 function regionsFor(doc, page) {
-  const out = current.evidence.filter(e => e.doc_id === doc && e.page === page).map(e => ({bbox:e.bbox}));
+  const out = current.evidence.filter(e => e.doc_id === doc && e.page === page && e.role !== "parent").map(e => ({bbox:e.bbox}));
   for (const c of current.citations) if (c.doc_id === doc && c.page === page) out.push({bbox:c.bbox, cite:true});
   return out;
 }
@@ -92,8 +150,10 @@ function regionsFor(doc, page) {
 $("f").addEventListener("submit", async ev => {
   ev.preventDefault();
   groups = $("groups").value;
+  bumpIdle();
   const res = await fetch("/query", {method:"POST", headers:{"Content-Type":"application/json","X-Atlas-Groups":groups},
-    body: JSON.stringify({question:$("q").value, mode:$("mode").value, use_cache:false})});
+    body: JSON.stringify({question:$("q").value, mode:"hybrid", use_cache:false})});
+  if (res.status === 401 && authMode) { showLogin("Your session ended. Please sign in again."); return; }
   if (!res.ok) { alert("Request failed: " + res.status); return; }
   const r = current = await res.json();
   $("out").hidden = false;
@@ -105,9 +165,13 @@ $("f").addEventListener("submit", async ev => {
     `<span class="badge ${v.structural_ok?'ok':'bad'}">citation structure ${v.structural_ok?'ok':'—'}</span>` +
     `<span class="badge ${v.semantic_ok?'ok':'bad'}">citation supports answer ${v.semantic_ok?'ok':'—'}</span>` +
     `<span class="badge">${esc(r.mode)}</span><span class="badge">${esc(r.answerer)}</span>`;
-  $("evidence").innerHTML = r.evidence.length ? r.evidence.map((e,i) =>
+  $("evtitle").textContent = r.abstained
+    ? "Closest text found (not used: nothing supported an answer)" : "Evidence (click to show on page)";
+  const shown = r.evidence.map((e,i) => [e,i]).filter(([e]) => e.role !== "parent");
+  const extra = r.evidence.length - shown.length;
+  $("evidence").innerHTML = shown.length ? shown.map(([e,i]) =>
     `<div class="ev" data-i="${i}"><b>${esc(e.doc_id)} · p${e.page}</b> · page rank ${e.page_rank}
-     <small>${esc(Object.entries(e.branch_ranks).map(([k,v]) => k+' #'+v).join(' · '))}</small>${esc(e.text.slice(0,160))}…</div>`).join("")
+     <small>${esc(Object.entries(e.branch_ranks).map(([k,v]) => k+' #'+v).join(' · '))}</small>${esc(e.text.slice(0,160))}…</div>`).join("") + (extra ? `<small>+ ${extra} neighbouring text chunks read for context</small>` : "")
     : "<small>No authorized evidence retrieved.</small>";
   document.querySelectorAll(".ev").forEach(el => el.addEventListener("click", () => {
     const e = r.evidence[+el.dataset.i]; showPage(e.doc_id, e.page, regionsFor(e.doc_id, e.page));
@@ -116,8 +180,8 @@ $("f").addEventListener("submit", async ev => {
   $("trace").innerHTML = "<table>" + Object.entries(t).map(([k,v]) => `<tr><td>${esc(k)}</td><td>${v} ms</td></tr>`).join("") +
     `<tr><td>support coverage</td><td>${r.support_coverage}</td></tr><tr><td>corpus version</td><td>${esc(r.corpus_version.slice(0,12))}</td></tr></table>`;
   if (r.citations.length) showPage(r.citations[0].doc_id, r.citations[0].page, regionsFor(r.citations[0].doc_id, r.citations[0].page));
-  else if (r.evidence.length) showPage(r.evidence[0].doc_id, r.evidence[0].page, regionsFor(r.evidence[0].doc_id, r.evidence[0].page));
-  else $("stage").textContent = "";
+  else if (r.evidence.length && !r.abstained) showPage(r.evidence[0].doc_id, r.evidence[0].page, regionsFor(r.evidence[0].doc_id, r.evidence[0].page));
+  else { $("stage").textContent = ""; $("pagetitle").textContent = "Page"; }
 });
 </script>
 </body>

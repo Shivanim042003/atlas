@@ -1,9 +1,12 @@
 import json
 
 import httpx
+import pytest
 
 from atlas.answer import OpenAICompatibleAnswerer, make_answerer
 from atlas.config import AnswerCfg
+
+pytestmark = pytest.mark.usefixtures("allow_external")
 
 
 def test_extractive_matches_gold_on_dev_questions(atlas, questions):

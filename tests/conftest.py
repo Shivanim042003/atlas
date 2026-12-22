@@ -36,7 +36,7 @@ def fresh_atlas(tmp: Path, corpus_dir: Path, ocr_source: str = "provided", only_
         atlas.ingest_corpus()
     else:
         for d in sorted(corpus_dir.iterdir()):
-            if (d / "meta.json").exists() and json.loads((d / "meta.json").read_text())["access_group"] == only_group:
+            if (d / "meta.json").exists() and json.loads((d / "meta.json").read_text(encoding="utf-8"))["access_group"] == only_group:
                 atlas.ingest_document(d)
     return atlas
 
@@ -48,9 +48,14 @@ def atlas(tmp_path_factory, corpus_dir):
 
 @pytest.fixture(scope="session")
 def questions(corpus_dir):
-    return [json.loads(l) for l in (corpus_dir / "questions.jsonl").read_text().splitlines() if l]
+    return [json.loads(l) for l in (corpus_dir / "questions.jsonl").read_text(encoding="utf-8").splitlines() if l]
 
 
 @pytest.fixture
 def mutable_atlas(tmp_path, corpus_dir):
     return fresh_atlas(tmp_path, corpus_dir)
+
+
+@pytest.fixture
+def allow_external(monkeypatch):
+    monkeypatch.setenv("ATLAS_ALLOW_EXTERNAL", "1")

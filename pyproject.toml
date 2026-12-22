@@ -4,13 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "atlas-docs"
-version = "0.1.0"
-description = "Atlas: multimodal document intelligence, Phase 1 vertical slice"
+version = "0.5.0"
+description = "Atlas: multimodal document intelligence, synthetic-corpus research build"
 requires-python = ">=3.11"
 dependencies = ["numpy", "Pillow", "fastapi", "uvicorn", "httpx"]
 
 [project.optional-dependencies]
 dev = ["pytest"]
+encoders = ["fastembed"]
+visual = ["torch", "transformers", "sentencepiece", "protobuf"]
 
 [project.scripts]
 atlas = "atlas.cli:main"

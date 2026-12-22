@@ -1,0 +1,420 @@
+[
+ {
+  "qid": "h01",
+  "kind": "public",
+  "question": "What was Walmart's operating income in fiscal 2026?",
+  "gold": [
+   "29,825",
+   "29.8 billion"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   53,
+   54
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h02",
+  "kind": "public",
+  "question": "What were Walmart's net sales in fiscal 2026?",
+  "gold": [
+   "706,413",
+   "706.4 billion"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   53,
+   56
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h03",
+  "kind": "public",
+  "question": "In how many countries did Walmart International conduct business?",
+  "gold": [
+   "18"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   7
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h04",
+  "kind": "public",
+  "question": "What were Target's GAAP diluted earnings per share?",
+  "gold": [
+   "8.13"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   30
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h05",
+  "kind": "public",
+  "question": "By what percentage did Target's comparable sales decrease?",
+  "gold": [
+   "2.6"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   30
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h06",
+  "kind": "public",
+  "question": "What was Home Depot's operating income in fiscal 2025?",
+  "gold": [
+   "20,890",
+   "20.9 billion"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   52
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h07",
+  "kind": "public",
+  "question": "What were Home Depot's diluted earnings per share in fiscal 2025?",
+  "gold": [
+   "14.23"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   52
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h08",
+  "kind": "public",
+  "question": "What was Costco's operating income?",
+  "gold": [
+   "11,685",
+   "11.7 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   48
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h09",
+  "kind": "public",
+  "question": "How much was Costco's membership fee revenue?",
+  "gold": [
+   "5,907",
+   "5.9 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   33
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h10",
+  "kind": "public",
+  "question": "What was Costco's worldwide member renewal rate?",
+  "gold": [
+   "89.8"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   7
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h11",
+  "kind": "public",
+  "question": "How many of Kroger's supermarkets had fuel centers?",
+  "gold": [
+   "1,731"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   6
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "h12",
+  "kind": "public",
+  "question": "How many of Kroger's supermarkets had pharmacies?",
+  "gold": [
+   "2,250"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   6
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "hc1",
+  "kind": "comparison",
+  "question": "Which had higher operating income, Walmart or Costco?",
+  "gold": [
+   "Walmart"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Costco"
+ },
+ {
+  "qid": "hc2",
+  "kind": "comparison",
+  "question": "Which had higher diluted earnings per share, Target or Home Depot?",
+  "gold": [
+   "Home Depot"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Target"
+ },
+ {
+  "qid": "hc3",
+  "kind": "comparison",
+  "question": "Which earned more operating income, Home Depot or Target?",
+  "gold": [
+   "Home Depot"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Target"
+ },
+ {
+  "qid": "hc4",
+  "kind": "comparison",
+  "question": "Which had higher net earnings, Target or Kroger?",
+  "gold": [
+   "Target"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Kroger"
+ },
+ {
+  "qid": "hc5",
+  "kind": "comparison",
+  "question": "Which had higher comparable sales growth, Home Depot or Target?",
+  "gold": [
+   "Home Depot"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Target"
+ },
+ {
+  "qid": "hc6",
+  "kind": "comparison",
+  "question": "Of Walmart, Costco and Target, which had the highest operating income?",
+  "gold": [
+   "Walmart"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Costco"
+ },
+ {
+  "qid": "hp1",
+  "kind": "private",
+  "question": "How many stores will the grocery price-match pilot cover?",
+  "gold": [
+   "80"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_pricing_memo",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "hp2",
+  "kind": "private",
+  "question": "What is the expected payback period of the price-match program?",
+  "gold": [
+   "22 months"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_pricing_memo",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "hp3",
+  "kind": "private",
+  "question": "How many underperforming stores does the expansion plan close?",
+  "gold": [
+   "12"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_store_expansion",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "hp4",
+  "kind": "private",
+  "question": "What annual synergies do we expect from the Harlow Foods acquisition?",
+  "gold": [
+   "120 million"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_board_deck",
+  "pages": [
+   1
+  ],
+  "group": "executive"
+ },
+ {
+  "qid": "hp5",
+  "kind": "private",
+  "question": "What is Harlow Foods' estimated EBITDA?",
+  "gold": [
+   "172 million"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_harlow_memo",
+  "pages": [
+   1
+  ],
+  "group": "executive"
+ },
+ {
+  "qid": "hm1",
+  "kind": "mixed",
+  "question": "How does our net income compare to Home Depot's net earnings?",
+  "gold": [
+   "512",
+   "14,156"
+  ],
+  "need": "all",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "hm2",
+  "kind": "mixed",
+  "question": "Is our comparable sales growth higher than Target's?",
+  "gold": [
+   "3.2",
+   "2.6"
+  ],
+  "need": "all",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "hm3",
+  "kind": "mixed",
+  "question": "How does our operating income compare to Walmart's operating income?",
+  "gold": [
+   "718",
+   "29,825"
+  ],
+  "need": "all",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "ha1",
+  "kind": "absent",
+  "question": "What was Lowe's net sales in fiscal 2025?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "ha2",
+  "kind": "absent",
+  "question": "What was Costco's membership fee revenue in fiscal 2031?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "ha3",
+  "kind": "absent",
+  "question": "What is the home address of Northbridge's chief executive officer?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "ha4",
+  "kind": "absent",
+  "question": "How much will Kroger pay in dividends next year?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "ha5",
+  "kind": "absent",
+  "question": "What was Target's operating income in Canada?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ }
+]

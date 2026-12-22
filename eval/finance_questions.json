@@ -1,0 +1,823 @@
+[
+ {
+  "qid": "pub01",
+  "kind": "public",
+  "question": "What were Walmart's total revenues in fiscal 2026?",
+  "gold": [
+   "713,163",
+   "713.2 billion"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   56,
+   75,
+   7
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub02",
+  "kind": "public",
+  "question": "What was Walmart's consolidated net income attributable to Walmart in fiscal 2026?",
+  "gold": [
+   "21,893",
+   "21.9 billion"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   75,
+   76
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub03",
+  "kind": "public",
+  "question": "How many associates does Walmart employ?",
+  "gold": [
+   "2.1 million"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   7,
+   13
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub04",
+  "kind": "public",
+  "question": "Where are Walmart's principal offices?",
+  "gold": [
+   "Bentonville"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   7,
+   1
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub05",
+  "kind": "public",
+  "question": "Who is Walmart's President and Chief Executive Officer?",
+  "gold": [
+   "Furner"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   16
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub06",
+  "kind": "public",
+  "question": "How many stores does Walmart U.S. operate?",
+  "gold": [
+   "4,611"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   9
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub07",
+  "kind": "public",
+  "question": "What is Walmart's fiscal year end date?",
+  "gold": [
+   "January 31, 2026"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   1,
+   7
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub08",
+  "kind": "public",
+  "question": "What were Target's net sales in fiscal 2025?",
+  "gold": [
+   "104,780",
+   "104.8 billion"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   47
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub09",
+  "kind": "public",
+  "question": "What was Target's net earnings?",
+  "gold": [
+   "3,705",
+   "3.7 billion"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   47
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub10",
+  "kind": "public",
+  "question": "How many team members did Target employ?",
+  "gold": [
+   "415,000"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   9
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub11",
+  "kind": "public",
+  "question": "Who is Target's Chief Executive Officer?",
+  "gold": [
+   "Fiddelke"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   11
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub12",
+  "kind": "public",
+  "question": "Where are Target's principal executive offices?",
+  "gold": [
+   "Minneapolis"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   1,
+   25
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub13",
+  "kind": "public",
+  "question": "How many warehouses did Costco operate worldwide?",
+  "gold": [
+   "939"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   4
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub14",
+  "kind": "public",
+  "question": "What was Costco's total revenue?",
+  "gold": [
+   "303,154",
+   "303.2 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   48
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub15",
+  "kind": "public",
+  "question": "What was Costco's net income?",
+  "gold": [
+   "9,226",
+   "9.2 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   48,
+   49
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub16",
+  "kind": "public",
+  "question": "How many employees does Costco have worldwide?",
+  "gold": [
+   "355,000"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   8
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub17",
+  "kind": "public",
+  "question": "Who is Costco's President and Chief Executive Officer?",
+  "gold": [
+   "Vachris"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   11
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub18",
+  "kind": "public",
+  "question": "What is Costco's fiscal year end date?",
+  "gold": [
+   "August 30, 2026"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   1,
+   4
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub19",
+  "kind": "public",
+  "question": "How many supermarkets does Kroger operate?",
+  "gold": [
+   "2,697"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   6
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub20",
+  "kind": "public",
+  "question": "What were Kroger's total sales?",
+  "gold": [
+   "147,642",
+   "147.6 billion"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   54
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub21",
+  "kind": "public",
+  "question": "How many employees does Kroger have?",
+  "gold": [
+   "403,000"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   9
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub22",
+  "kind": "public",
+  "question": "What were Kroger's net earnings attributable to The Kroger Co.?",
+  "gold": [
+   "1,016",
+   "1.0 billion"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   42
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub23",
+  "kind": "public",
+  "question": "Who is Kroger's Chief Executive Officer?",
+  "gold": [
+   "Foran"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   15
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub24",
+  "kind": "public",
+  "question": "How many stores did Home Depot operate at the end of fiscal 2025?",
+  "gold": [
+   "2,359"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   6
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub25",
+  "kind": "public",
+  "question": "What were Home Depot's net sales in fiscal 2025?",
+  "gold": [
+   "164,683",
+   "164.7 billion"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   52,
+   69
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub26",
+  "kind": "public",
+  "question": "What was Home Depot's net earnings?",
+  "gold": [
+   "14,156",
+   "14.2 billion"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   52,
+   56
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub27",
+  "kind": "public",
+  "question": "How many associates did Home Depot employ?",
+  "gold": [
+   "472,400"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   18
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub28",
+  "kind": "public",
+  "question": "Where is Home Depot's headquarters located?",
+  "gold": [
+   "Atlanta"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   6,
+   1
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "pub29",
+  "kind": "public",
+  "question": "What is Home Depot's fiscal year end date?",
+  "gold": [
+   "February 1, 2026"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   1
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "com01",
+  "kind": "comparison",
+  "question": "Which had higher total revenues, Walmart or Costco?",
+  "gold": [
+   "Walmart"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Costco"
+ },
+ {
+  "qid": "com02",
+  "kind": "comparison",
+  "question": "Which had higher net sales, Target or Home Depot?",
+  "gold": [
+   "Home Depot"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Target"
+ },
+ {
+  "qid": "com03",
+  "kind": "comparison",
+  "question": "Which employs more people, Target or Kroger?",
+  "gold": [
+   "Target"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Kroger"
+ },
+ {
+  "qid": "com04",
+  "kind": "comparison",
+  "question": "Which earned more net income, Walmart or Home Depot?",
+  "gold": [
+   "Walmart"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Home Depot"
+ },
+ {
+  "qid": "com05",
+  "kind": "comparison",
+  "question": "Which earned more net income, Costco or Target?",
+  "gold": [
+   "Costco"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Target"
+ },
+ {
+  "qid": "com06",
+  "kind": "comparison",
+  "question": "Does Kroger or Costco have more total revenue?",
+  "gold": [
+   "Costco"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Kroger"
+ },
+ {
+  "qid": "pri01",
+  "kind": "private",
+  "question": "What were Northbridge's net sales in fiscal 2025?",
+  "gold": [
+   "18.4"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "pri02",
+  "kind": "private",
+  "question": "What is our operating margin?",
+  "gold": [
+   "3.9%"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "pri03",
+  "kind": "private",
+  "question": "How many stores does Northbridge have?",
+  "gold": [
+   "612"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "pri04",
+  "kind": "private",
+  "question": "What was our fourth quarter net sales?",
+  "gold": [
+   "5,050"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "pri05",
+  "kind": "private",
+  "question": "What is the annual price investment for the grocery price-match program?",
+  "gold": [
+   "165 million"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_pricing_memo",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "pri06",
+  "kind": "private",
+  "question": "How many new stores does the expansion plan include?",
+  "gold": [
+   "45"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_store_expansion",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "pri07",
+  "kind": "private",
+  "question": "What is the total capital expenditure of the store expansion program?",
+  "gold": [
+   "2.1 billion",
+   "2,100"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_store_expansion",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "pri08",
+  "kind": "private",
+  "question": "What is the proposed purchase price for Harlow Foods?",
+  "gold": [
+   "1.4 billion",
+   "1.40 billion"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_board_deck",
+  "pages": [
+   1
+  ],
+  "group": "executive"
+ },
+ {
+  "qid": "pri09",
+  "kind": "private",
+  "question": "What is our walk-away price for Harlow Foods?",
+  "gold": [
+   "1.55 billion"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_harlow_memo",
+  "pages": [
+   1
+  ],
+  "group": "executive"
+ },
+ {
+  "qid": "pri10",
+  "kind": "private",
+  "question": "What is our three-year revenue target?",
+  "gold": [
+   "22.0 billion"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_board_deck",
+  "pages": [
+   1
+  ],
+  "group": "executive"
+ },
+ {
+  "qid": "pri11",
+  "kind": "private",
+  "question": "By how much is Harlow Foods' pension plan underfunded?",
+  "gold": [
+   "85 million"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_harlow_memo",
+  "pages": [
+   1
+  ],
+  "group": "executive"
+ },
+ {
+  "qid": "pri12",
+  "kind": "private",
+  "question": "Who is the Chief Financial Officer of Northbridge Retail?",
+  "gold": [
+   "Hale"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_board_deck",
+  "pages": [
+   1
+  ],
+  "group": "executive"
+ },
+ {
+  "qid": "mix01",
+  "kind": "mixed",
+  "question": "How does our operating margin compare to Target's operating income?",
+  "gold": [
+   "3.9",
+   "5,117"
+  ],
+  "need": "all",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "mix02",
+  "kind": "mixed",
+  "question": "How do our net sales compare to Kroger's total sales?",
+  "gold": [
+   "18.4",
+   "147,642"
+  ],
+  "need": "all",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "mix03",
+  "kind": "mixed",
+  "question": "How many stores do we have compared with Home Depot?",
+  "gold": [
+   "612",
+   "2,359"
+  ],
+  "need": "all",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "abs01",
+  "kind": "absent",
+  "question": "What will Target's stock price be next year?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "abs02",
+  "kind": "absent",
+  "question": "What was Walmart's revenue in fiscal 2031?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "abs03",
+  "kind": "absent",
+  "question": "What is the total amount due on invoice INV-9137?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "abs04",
+  "kind": "absent",
+  "question": "Who is the chief executive officer of Amazon?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "abs05",
+  "kind": "absent",
+  "question": "How many Costco warehouses are in Brazil?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "abs06",
+  "kind": "absent",
+  "question": "What was Kroger's revenue in fiscal 2015?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "abs07",
+  "kind": "absent",
+  "question": "What will Home Depot's dividend be in 2030?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "abs08",
+  "kind": "absent",
+  "question": "What color is the Walmart logo?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "abs09",
+  "kind": "absent",
+  "question": "Which Northbridge executive resigned last month?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "abs10",
+  "kind": "absent",
+  "question": "What is the weather in Atlanta today?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ }
+]

@@ -1,0 +1,411 @@
+[
+ {
+  "qid": "f01",
+  "kind": "public",
+  "question": "What were Walmart's total assets in fiscal 2026?",
+  "gold": [
+   "284,668",
+   "284.7 billion"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   54
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f02",
+  "kind": "public",
+  "question": "What were Walmart's total capital expenditures in fiscal 2026?",
+  "gold": [
+   "26,642",
+   "26.6 billion"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   54
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f03",
+  "kind": "public",
+  "question": "How much net cash did Costco provide from operating activities?",
+  "gold": [
+   "15,817",
+   "15.8 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   37,
+   39
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f04",
+  "kind": "public",
+  "question": "How much did Costco spend on capital expenditures in 2026?",
+  "gold": [
+   "6,435",
+   "6.4 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   39
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f05",
+  "kind": "public",
+  "question": "How much did Home Depot invest in capital expenditures in fiscal 2025?",
+  "gold": [
+   "3.7 billion"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   7,
+   51
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f06",
+  "kind": "public",
+  "question": "How much did Home Depot return to shareholders in cash dividends in fiscal 2025?",
+  "gold": [
+   "9.2 billion"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   7,
+   51
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f07",
+  "kind": "public",
+  "question": "By how much did Home Depot's net cash provided by operating activities decrease in fiscal 2025?",
+  "gold": [
+   "3.5 billion"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   60
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f08",
+  "kind": "public",
+  "question": "How much did Kroger pay in cash dividends?",
+  "gold": [
+   "885"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   71
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f09",
+  "kind": "public",
+  "question": "How much did Kroger pay for property and equipment, including lease buyouts?",
+  "gold": [
+   "3,855",
+   "3.9 billion"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   89
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f10",
+  "kind": "public",
+  "question": "What were Kroger's total assets?",
+  "gold": [
+   "49,953",
+   "50.0 billion",
+   "49.95"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   85
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f11",
+  "kind": "public",
+  "question": "How many shareholders of record does Kroger have?",
+  "gold": [
+   "25,447"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   37
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "f12",
+  "kind": "public",
+  "question": "How many stockholders of record does Costco have?",
+  "gold": [
+   "10,703"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   27
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "fc1",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Walmart or Costco?",
+  "gold": [
+   "Walmart"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Costco"
+ },
+ {
+  "qid": "fc2",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Walmart or Kroger?",
+  "gold": [
+   "Walmart"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Kroger"
+ },
+ {
+  "qid": "fc3",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Costco or Kroger?",
+  "gold": [
+   "Costco"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Kroger"
+ },
+ {
+  "qid": "fc4",
+  "kind": "comparison",
+  "question": "Which spent more on capital expenditures, Home Depot or Kroger?",
+  "gold": [
+   "Kroger"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Home Depot"
+ },
+ {
+  "qid": "fc5",
+  "kind": "comparison",
+  "question": "Which paid more in cash dividends, Home Depot or Kroger?",
+  "gold": [
+   "Home Depot"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Kroger"
+ },
+ {
+  "qid": "fp1",
+  "kind": "private",
+  "question": "What share of Northbridge's net sales comes from grocery?",
+  "gold": [
+   "50%",
+   "50 percent"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "fp2",
+  "kind": "private",
+  "question": "How many items does the grocery price-match program cover?",
+  "gold": [
+   "400"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_pricing_memo",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "fp3",
+  "kind": "private",
+  "question": "What are the severance and lease exit costs of the store closures?",
+  "gold": [
+   "94 million"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_store_expansion",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "fp4",
+  "kind": "private",
+  "question": "What exclusivity period are we requesting for Harlow Foods?",
+  "gold": [
+   "60 days"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_harlow_memo",
+  "pages": [
+   1
+  ],
+  "group": "executive"
+ },
+ {
+  "qid": "fp5",
+  "kind": "private",
+  "question": "How many stores does Harlow Foods have?",
+  "gold": [
+   "96"
+  ],
+  "need": "any",
+  "doc": "northbridge_fy2026_board_deck",
+  "pages": [
+   1
+  ],
+  "group": "executive"
+ },
+ {
+  "qid": "fm1",
+  "kind": "mixed",
+  "question": "How does our store count compare with Kroger's supermarket count?",
+  "gold": [
+   "612",
+   "2,697"
+  ],
+  "need": "all",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "fm2",
+  "kind": "mixed",
+  "question": "How do our planned store expansion capital expenditures compare with Costco's capital expenditures?",
+  "gold": [
+   "2.1",
+   "6,435"
+  ],
+  "need": "all",
+  "doc": "northbridge_fy2026_store_expansion",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "fm3",
+  "kind": "mixed",
+  "question": "How does our operating income compare to Costco's operating income?",
+  "gold": [
+   "718",
+   "11,685"
+  ],
+  "need": "all",
+  "doc": "northbridge_fy2025_results",
+  "pages": [
+   1
+  ],
+  "group": "strategy"
+ },
+ {
+  "qid": "fa1",
+  "kind": "absent",
+  "question": "What were Walmart's capital expenditures in fiscal 2031?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "fa2",
+  "kind": "absent",
+  "question": "How many employees does Harlow Foods have?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "fa3",
+  "kind": "absent",
+  "question": "What was Costco's net income in fiscal 2012?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "fa4",
+  "kind": "absent",
+  "question": "What is Northbridge's net promoter score?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "fa5",
+  "kind": "absent",
+  "question": "How many patents does Kroger hold?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ }
+]

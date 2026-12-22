@@ -41,7 +41,7 @@ def test_changed_processing_version_reingests(tmp_path, corpus_dir):
 def test_failure_is_recorded_not_raised(tmp_path, corpus_dir):
     bad = tmp_path / "bad_doc"
     (bad / "pages").mkdir(parents=True)
-    (bad / "meta.json").write_text(json.dumps({"doc_id": "doc_bad", "access_group": "demo"}))
+    (bad / "meta.json").write_text(json.dumps({"doc_id": "doc_bad", "access_group": "demo"}), encoding="utf-8")
     cfg = make_cfg(tmp_path)
     a = Atlas(cfg)
     out = ingest_document(cfg, a.store, bad)

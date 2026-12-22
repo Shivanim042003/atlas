@@ -1,0 +1,19 @@
+# Finance build. Put the five 10-K PDFs (already converted by scripts/import_docs.py) in ./data/finance/corpus first.
+# Accounts: run scripts/manage_users.py once; it writes ./data/finance/users.json, which is mounted below.
+services:
+  atlas:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file: .env
+    environment:
+      ATLAS_CONFIG: configs/finance_llm.toml
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    entrypoint: ["sh", "-c", "python -m atlas --config configs/finance.toml ingest && exec python -m atlas --config $$ATLAS_CONFIG serve --host 0.0.0.0 --port 8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 30s
+      timeout: 5s
