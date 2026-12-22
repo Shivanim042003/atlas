@@ -1,0 +1,520 @@
+[
+ {
+  "qid": "p01",
+  "kind": "public",
+  "question": "What were Walmart's net sales in fiscal 2025?",
+  "gold": [
+   "674,538",
+   "674.5 billion"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   53,
+   56,
+   75,
+   111
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p02",
+  "kind": "public",
+  "question": "What were Walmart International's net sales in fiscal 2026?",
+  "gold": [
+   "130,423",
+   "130.4 billion"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   60,
+   111
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p03",
+  "kind": "public",
+  "question": "What were Sam's Club U.S. net sales in fiscal 2026?",
+  "gold": [
+   "93,015",
+   "93.0 billion"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   61,
+   111
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p04",
+  "kind": "public",
+  "question": "What were Target's net sales in fiscal 2024?",
+  "gold": [
+   "106,566",
+   "106.6 billion"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   31,
+   47,
+   53,
+   74
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p05",
+  "kind": "public",
+  "question": "What were Target's net earnings in fiscal 2024?",
+  "gold": [
+   "4,091",
+   "4.1 billion"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   47,
+   48,
+   50,
+   51,
+   74
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p06",
+  "kind": "public",
+  "question": "How much cash and cash equivalents did Target have at the end of fiscal 2025?",
+  "gold": [
+   "5,488",
+   "5.5 billion"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   36,
+   49,
+   50,
+   56
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p07",
+  "kind": "public",
+  "question": "What was the value of Target's inventory at the end of fiscal 2025?",
+  "gold": [
+   "12,304",
+   "12.3 billion"
+  ],
+  "need": "any",
+  "doc": "target_fy2026",
+  "pages": [
+   49
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p08",
+  "kind": "public",
+  "question": "What was Costco's total revenue in 2026?",
+  "gold": [
+   "303,154",
+   "303.2 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   48,
+   81
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p09",
+  "kind": "public",
+  "question": "How much did Costco earn from membership fees in 2026?",
+  "gold": [
+   "5,907",
+   "5.9 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   34,
+   48
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p10",
+  "kind": "public",
+  "question": "How much cash and cash equivalents did Costco have at the end of 2026?",
+  "gold": [
+   "20,207",
+   "20.2 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   50,
+   52
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p11",
+  "kind": "public",
+  "question": "What was Costco's total revenue in Canada in 2026?",
+  "gold": [
+   "40,561",
+   "40.6 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   45,
+   81
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p12",
+  "kind": "public",
+  "question": "How many of Kroger's supermarkets had fuel centers?",
+  "gold": [
+   "1,731"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   6,
+   30,
+   45,
+   91
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p13",
+  "kind": "public",
+  "question": "What were Kroger's net earnings attributable to The Kroger Co. in fiscal 2024?",
+  "gold": [
+   "2,665",
+   "2.7 billion"
+  ],
+  "need": "any",
+  "doc": "kroger_fy2026",
+  "pages": [
+   42,
+   51,
+   87
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p14",
+  "kind": "public",
+  "question": "What were Home Depot's diluted earnings per share in fiscal 2025?",
+  "gold": [
+   "14.23"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   52,
+   54,
+   69
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p15",
+  "kind": "public",
+  "question": "What was Home Depot's goodwill at the end of fiscal 2025?",
+  "gold": [
+   "22,344",
+   "22.3 billion"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   68,
+   90
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p16",
+  "kind": "public",
+  "question": "How many stores did Home Depot operate at the end of fiscal 2025?",
+  "gold": [
+   "2,359"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   6,
+   51
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p17",
+  "kind": "public",
+  "question": "What was Home Depot's long-term debt, excluding current installments?",
+  "gold": [
+   "46,341",
+   "46.3 billion"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   68,
+   94
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p18",
+  "kind": "public",
+  "question": "What wer Wal-mart's total assests in fiscal 2025?",
+  "gold": [
+   "260,823",
+   "260.8 billion"
+  ],
+  "need": "any",
+  "doc": "walmart_fy2026",
+  "pages": [
+   54,
+   77,
+   112
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p19",
+  "kind": "public",
+  "question": "How much did Costco spned on its capital expenditure in 2025?",
+  "gold": [
+   "5,498",
+   "5.5 billion"
+  ],
+  "need": "any",
+  "doc": "costco_fy2026",
+  "pages": [
+   52,
+   82
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p20",
+  "kind": "public",
+  "question": "How much net profit did Home Depot report for fiscal 2025?",
+  "gold": [
+   "14,156",
+   "14.2 billion"
+  ],
+  "need": "any",
+  "doc": "homedepot_fy2025",
+  "pages": [
+   52,
+   56,
+   69,
+   70,
+   71,
+   72
+  ],
+  "group": "public"
+ },
+ {
+  "qid": "p21",
+  "kind": "comparison",
+  "question": "Which had higher net earnings, Home Depot or Target?",
+  "gold": [
+   "Home Depot"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Target"
+ },
+ {
+  "qid": "p22",
+  "kind": "comparison",
+  "question": "Which had higher total assets, Target or Kroger?",
+  "gold": [
+   "Target"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Kroger"
+ },
+ {
+  "qid": "p23",
+  "kind": "comparison",
+  "question": "Which had higher inventory, Home Depot or Target?",
+  "gold": [
+   "Home Depot"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Target"
+ },
+ {
+  "qid": "p24",
+  "kind": "comparison",
+  "question": "Which held more cash and cash equivalents, Costco or Walmart?",
+  "gold": [
+   "Costco"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Walmart"
+ },
+ {
+  "qid": "p25",
+  "kind": "comparison",
+  "question": "Which had higher operating income, Walmart or Home Depot?",
+  "gold": [
+   "Walmart"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Home Depot"
+ },
+ {
+  "qid": "p26",
+  "kind": "comparison",
+  "question": "Which paid more in cash dividends, Home Depot or Costco?",
+  "gold": [
+   "Home Depot"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Costco"
+ },
+ {
+  "qid": "p27",
+  "kind": "comparison",
+  "question": "Which had higher sales, Kroger or Target?",
+  "gold": [
+   "Kroger"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Target"
+ },
+ {
+  "qid": "p28",
+  "kind": "comparison",
+  "question": "Which employs more people, Walmart or Target?",
+  "gold": [
+   "Walmart"
+  ],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public",
+  "lose": "Target"
+ },
+ {
+  "qid": "p29",
+  "kind": "absent",
+  "question": "What is Walmart's customer satisfaction score?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "p30",
+  "kind": "absent",
+  "question": "What is Target's market share?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "p31",
+  "kind": "absent",
+  "question": "How many data centers does Kroger own?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "p32",
+  "kind": "absent",
+  "question": "What is Home Depot's Glassdoor rating?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "p33",
+  "kind": "absent",
+  "question": "What was Kroger's net earnings in fiscal 2019?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "p34",
+  "kind": "absent",
+  "question": "How many stores will Home Depot operate in fiscal 2035?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "p35",
+  "kind": "absent",
+  "question": "What is Walmart's employee turnover rate?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ },
+ {
+  "qid": "p36",
+  "kind": "absent",
+  "question": "What is Costco's customer satisfaction score?",
+  "gold": [],
+  "need": "any",
+  "doc": null,
+  "pages": [],
+  "group": "public"
+ }
+]

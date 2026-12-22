@@ -1,0 +1,111 @@
+# Fresh question set 3 (for v15): please check each gold answer against the PDF page shown
+
+Tick the box when the quoted line is on that page and the answer is right. Mark anything wrong or ambiguous. Page numbers are PDF page numbers (the page counter of the PDF viewer).
+
+Check status: [x] = confirmed by hand against the PDF (0 questions); [s] = every quoted line and figure checked by script against the PDF text, not by hand.
+
+- [s] **n01** (public): How much net cash did Walmart provide from operating activities in fiscal 2026?
+    - gold: 41,565, 41.6 billion
+    - walmart_fy2026.pdf, page 55: "Net cash provided by operating activities $ 41,565 $ 36,443 $ 35,726"
+    - walmart_fy2026.pdf, page 62: "Net cash provided by operating activities $ 41,565 $ 36,443 $ 35,726"
+    - walmart_fy2026.pdf, page 79: "Net cash provided by operating activities 41,565 36,443 35,726"
+- [s] **n02** (public): How much did Walmart pay in dividends in fiscal 2026?
+    - gold: 7,507, 7.5 billion
+    - walmart_fy2026.pdf, page 79: "Dividends paid (7,507) (6,688) (6,140)"
+- [s] **n03** (public): What was Walmart's consolidated operating income in fiscal 2026?
+    - gold: 29,825, 29.8 billion
+    - walmart_fy2026.pdf, page 53: "Operating income $ 29,825 $ 29,348"
+    - walmart_fy2026.pdf, page 54: "Operating income $ 29,825 $ 29,348"
+    - walmart_fy2026.pdf, page 56: "Operating income 29,825 29,348 27,012"
+- [s] **n04** (public): Approximately how many associates does Walmart employ worldwide?
+    - gold: 2.1 million
+    - walmart_fy2026.pdf, page 7: "offerings, as well as our supply chain, combined with approximately 2.1 million associates as of January 31, 2026, to better serve"
+    - walmart_fy2026.pdf, page 13: "Our business is focused on serving people and this is delivered by our approximately 2.1 million associates around the world with"
+- [s] **n05** (public): What were Target's net earnings in fiscal 2025?
+    - gold: 3,705, 3.7 billion
+    - target_fy2026.pdf, page 47: "Net earnings $ 3,705 $ 4,091 $ 4,138"
+    - target_fy2026.pdf, page 48: "Net earnings $ 3,705 $ 4,091 $ 4,138"
+    - target_fy2026.pdf, page 50: "Net earnings $ 3,705 $ 4,091 $ 4,138"
+- [s] **n06** (public): What were Target's total assets at the end of fiscal 2025?
+    - gold: 59,490, 59.5 billion
+    - target_fy2026.pdf, page 49: "Total assets $ 59,490 $ 57,769"
+- [s] **n07** (public): How much did Target pay in dividends?
+    - gold: 2,053, 2.1 billion
+    - target_fy2026.pdf, page 50: "Dividends paid (2,053) (2,046) (2,011)"
+- [s] **n08** (public): How much did Target spend on property and equipment?
+    - gold: 3,727, 3.7 billion
+    - target_fy2026.pdf, page 50: "Expenditures for property and equipment (3,727) (2,891) (4,806)"
+- [s] **n09** (public): About how many team members did Target employ at the end of fiscal 2025?
+    - gold: 415,000
+    - target_fy2026.pdf, page 9: "As of January 31, 2026, we employed approximately 415,000 full-time, part-time, and seasonal team members. Because of the"
+- [s] **n10** (public): What were Costco's total assets?
+    - gold: 89,045, 89.0 billion
+    - costco_fy2026.pdf, page 50: "TOTAL ASSETS $ 89,045 $ 77,099"
+    - costco_fy2026.pdf, page 82: "Total assets 89,045 77,099 69,831"
+- [s] **n11** (public): What was Costco's net income in 2026?
+    - gold: 9,226, 9.2 billion
+    - costco_fy2026.pdf, page 33: "â€¢ Net income increased 14% to $9,226, $20.76 per diluted share, compared to $8,099, $18.21 per diluted share in"
+    - costco_fy2026.pdf, page 48: "NET INCOME $ 9,226 $ 8,099 $ 7,367"
+    - costco_fy2026.pdf, page 49: "NET INCOME $ 9,226 $ 8,099 $ 7,367"
+- [s] **n12** (public): How many warehouses did Costco operate worldwide at the end of 2026?
+    - gold: 939
+    - costco_fy2026.pdf, page 4: "Iceland, and New Zealand. Costco operated 939, 914, and 890 warehouses worldwide at August 30, 2026, August 31,"
+    - costco_fy2026.pdf, page 26: "At August 30, 2026, we operated 939 membership warehouses:"
+    - costco_fy2026.pdf, page 27: "July 6â€”August 2, 2026 65,000 939.11 65,000 1,176"
+- [s] **n13** (public): What were Kroger's net earnings attributable to The Kroger Co.?
+    - gold: 1,016, 1.0 billion
+    - kroger_fy2026.pdf, page 42: "Net earnings attributable to The Kroger Co. $  1,016  (61.9)%  $  2,665"
+    - kroger_fy2026.pdf, page 51: "Net earnings attributable to The Kroger Co. $  1,016 $  2,665 $  2,164"
+    - kroger_fy2026.pdf, page 87: "Net earnings attributable to The Kroger Co. $ 1,016 $ 2,665 $ 2,164"
+- [s] **n14** (public): What were Kroger's total sales?
+    - gold: 147,642, 147.6 billion
+    - kroger_fy2026.pdf, page 42: "Sales(1) $  147,642  0.4 %  $  147,123"
+    - kroger_fy2026.pdf, page 55: "Sales $  147,642 $"
+    - kroger_fy2026.pdf, page 87: "Sales $147,642 $147,123 $150,039"
+- [s] **n15** (public): How much net cash did Kroger provide from operating activities?
+    - gold: 7,311, 7.3 billion
+    - kroger_fy2026.pdf, page 67: "Operating activities $  7,311 $  5,794"
+    - kroger_fy2026.pdf, page 89: "Net cash provided by operating activities  7,311  5,794  6,788"
+- [s] **n16** (public): What were Home Depot's net sales in fiscal 2025?
+    - gold: 164,683, 164.7 billion
+    - homedepot_fy2025.pdf, page 52: "Net sales $ 164,683 $ 159,514 $ 152,669"
+    - homedepot_fy2025.pdf, page 69: "Net sales $ 164,683 $ 159,514 $ 152,669"
+    - homedepot_fy2025.pdf, page 83: "Net sales $ 151,966 $ 12,717 $ 164,683 $ 153,108 $ 6,406 $ 159,514"
+- [s] **n17** (public): What were Home Depot's net earnings in fiscal 2025?
+    - gold: 14,156, 14.2 billion
+    - homedepot_fy2025.pdf, page 52: "Net earnings $ 14,156 8.6 % $ 14,806 9.3 % $ 15,143 9.9 %"
+    - homedepot_fy2025.pdf, page 56: "Net earnings $ 14,156 $ 14,806 $ 15,143"
+    - homedepot_fy2025.pdf, page 69: "Net earnings $ 14,156 $ 14,806 $ 15,143"
+- [s] **n18** (public): What were Home Depot's total assets?
+    - gold: 105,095, 105.1 billion
+    - homedepot_fy2025.pdf, page 68: "Total assets $ 105,095 $ 96,119"
+- [s] **n19** (comparison): Which had higher net earnings, Target or Costco?
+    - gold: Costco (Target 3,705 vs Costco 9,226)
+- [s] **n20** (comparison): Which had higher total assets, Home Depot or Costco?
+    - gold: Home Depot (Home Depot 105,095 vs Costco 89,045)
+- [s] **n21** (comparison): Which paid more in dividends, Walmart or Target?
+    - gold: Walmart (Walmart 7,507 vs Target 2,053)
+- [s] **n22** (comparison): Which provided more net cash from operating activities, Kroger or Home Depot?
+    - gold: Home Depot (Home Depot 16,325 vs Kroger 7,311)
+- [s] **n23** (comparison): Which had higher net sales, Target or Home Depot?
+    - gold: Home Depot (Home Depot 164,683 vs Target 104,780)
+- [s] **n24** (comparison): Which spent more on property and equipment, Target or Home Depot?
+    - gold: Target (Target 3,727 vs Home Depot capital expenditures 3,679)
+- [s] **n25** (absent): What were Target's net earnings in fiscal 2031?
+    - gold: (none: the system should refuse)
+    - why absent: fiscal 2031 is in the future; Target's filing mentions 2031 only as a debt maturity year
+- [s] **n26** (absent): How many pharmacists does Kroger employ?
+    - gold: (none: the system should refuse)
+    - why absent: 'pharmacist' appears nowhere in Kroger's filing (checked)
+- [s] **n27** (absent): How many electric vehicle charging stations does Walmart operate?
+    - gold: (none: the system should refuse)
+    - why absent: 'charging' appears nowhere in Walmart's filing (checked)
+- [s] **n28** (absent): What were Home Depot's total assets in fiscal 2010?
+    - gold: (none: the system should refuse)
+    - why absent: fiscal 2010 appears in Home Depot's filing only in an exhibit list
+- [s] **n29** (absent): What is Costco's net promoter score?
+    - gold: (none: the system should refuse)
+    - why absent: 'net promoter' appears in none of the five filings (checked)
+- [s] **n30** (absent): What was Walmart's net income in fiscal 2012?
+    - gold: (none: the system should refuse)
+    - why absent: '2012' appears nowhere in Walmart's filing (checked)

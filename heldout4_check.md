@@ -1,0 +1,134 @@
+# Fresh question set 4: please check each gold answer against the PDF page shown
+
+Tick the box when the quoted line is on that page and the answer is right. Mark anything wrong or ambiguous. Page numbers are PDF page numbers.
+
+Check status: [x] = confirmed by hand against the PDF (8 questions); [s] = every quoted line and figure checked by script against the PDF text, not by hand.
+
+- [x] **p01** (public): What were Walmart's net sales in fiscal 2025?
+    - gold: 674,538, 674.5 billion
+    - walmart_fy2026.pdf, page 53: "Net sales $ 706,413 $ 674,538"
+    - walmart_fy2026.pdf, page 56: "Net sales $ 706,413 $ 674,538 $ 642,637"
+    - walmart_fy2026.pdf, page 75: "Net sales $ 706,413 $ 674,538 $ 642,637"
+- [x] **p02** (public): What were Walmart International's net sales in fiscal 2026?
+    - gold: 130,423, 130.4 billion
+    - walmart_fy2026.pdf, page 60: "Net sales $ 130,423 $ 121,885 $ 114,641"
+    - walmart_fy2026.pdf, page 111: "Net sales $ 130,423 $ 121,885 $ 114,641"
+- [s] **p03** (public): What were Sam's Club U.S. net sales in fiscal 2026?
+    - gold: 93,015, 93.0 billion
+    - walmart_fy2026.pdf, page 61: "Net sales $ 93,015 $ 90,238 $ 86,179"
+    - walmart_fy2026.pdf, page 111: "Net sales $ 93,015 $ 90,238 $ 86,179"
+- [x] **p04** (public): What were Target's net sales in fiscal 2024?
+    - gold: 106,566, 106.6 billion
+    - target_fy2026.pdf, page 31: "Net sales $ 104,780 $ 106,566 $ 107,412 (1.7)% (0.8)%"
+    - target_fy2026.pdf, page 47: "Net sales $ 104,780 $ 106,566 $ 107,412"
+    - target_fy2026.pdf, page 53: "Net sales $ 104,780 $ 106,566 $ 107,412"
+- [s] **p05** (public): What were Target's net earnings in fiscal 2024?
+    - gold: 4,091, 4.1 billion
+    - target_fy2026.pdf, page 47: "Net earnings $ 3,705 $ 4,091 $ 4,138"
+    - target_fy2026.pdf, page 48: "Net earnings $ 3,705 $ 4,091 $ 4,138"
+    - target_fy2026.pdf, page 50: "Net earnings $ 3,705 $ 4,091 $ 4,138"
+- [s] **p06** (public): How much cash and cash equivalents did Target have at the end of fiscal 2025?
+    - gold: 5,488, 5.5 billion
+    - target_fy2026.pdf, page 36: "- Cash and cash equivalents 5,488 4,762 3,805"
+    - target_fy2026.pdf, page 49: "Cash and cash equivalents $ 5,488 $ 4,762"
+    - target_fy2026.pdf, page 50: "Cash and cash equivalents at end of period $ 5,488 $ 4,762 $ 3,805"
+- [s] **p07** (public): What was the value of Target's inventory at the end of fiscal 2025?
+    - gold: 12,304, 12.3 billion
+    - target_fy2026.pdf, page 49: "Inventory 12,304 12,740"
+- [s] **p08** (public): What was Costco's total revenue in 2026?
+    - gold: 303,154, 303.2 billion
+    - costco_fy2026.pdf, page 48: "Total revenue 303,154 275,235 254,453"
+    - costco_fy2026.pdf, page 81: "Total revenue $ 303,154 $ 275,235 $ 254,453"
+- [s] **p09** (public): How much did Costco earn from membership fees in 2026?
+    - gold: 5,907, 5.9 billion
+    - costco_fy2026.pdf, page 34: "Membership fees $ 5,907 $ 5,323 $ 4,828"
+    - costco_fy2026.pdf, page 48: "Membership fees 5,907 5,323 4,828"
+- [s] **p10** (public): How much cash and cash equivalents did Costco have at the end of 2026?
+    - gold: 20,207, 20.2 billion
+    - costco_fy2026.pdf, page 50: "Cash and cash equivalents $ 20,207 $ 14,161"
+    - costco_fy2026.pdf, page 52: "CASH AND CASH EQUIVALENTS END OF YEAR $ 20,207 $ 14,161 $ 9,906"
+- [x] **p11** (public): What was Costco's total revenue in Canada in 2026?
+    - gold: 40,561, 40.6 billion
+    - costco_fy2026.pdf, page 45: "$40,561 million of total revenue in the United States (U.S.) and Canada, respectively, for the year ended"
+    - costco_fy2026.pdf, page 81: "Total revenue $ 40,561 $ 36,923 $ 34,874"
+- [s] **p12** (public): How many of Kroger's supermarkets had fuel centers?
+    - gold: 1,731
+    - kroger_fy2026.pdf, page 6: "subsidiaries, 2,697 supermarkets, of which 2,250 had pharmacies and 1,731 had fuel centers."
+    - kroger_fy2026.pdf, page 30: "We sell a significant amount of fuel in our 1,731 fuel centers, which could face increased regulation,"
+    - kroger_fy2026.pdf, page 45: "subsidiaries, 2,697 supermarkets, of which 2,250 had pharmacies and 1,731 had fuel centers. We connect"
+- [x] **p13** (public): What were Kroger's net earnings attributable to The Kroger Co. in fiscal 2024?
+    - gold: 2,665, 2.7 billion
+    - kroger_fy2026.pdf, page 42: "Net earnings attributable to The Kroger Co. $ 1,016 (61.9)% $ 2,665"
+    - kroger_fy2026.pdf, page 51: "Net earnings attributable to The Kroger Co. $ 1,016 $ 2,665 $ 2,164"
+    - kroger_fy2026.pdf, page 87: "Net earnings attributable to The Kroger Co. $ 1,016 $ 2,665 $ 2,164"
+- [s] **p14** (public): What were Home Depot's diluted earnings per share in fiscal 2025?
+    - gold: 14.23
+    - homedepot_fy2025.pdf, page 52: "Diluted earnings per share $14.23 $14.91 $15.11 (4.6)% (1.3)%"
+    - homedepot_fy2025.pdf, page 54: "Diluted earnings per share were $14.23 in fiscal 2025 compared to $14.91 in fiscal 2024. The decrease in diluted earnings"
+    - homedepot_fy2025.pdf, page 69: "Diluted earnings per share $ 14.23 $ 14.91 $ 15.11"
+- [s] **p15** (public): What was Home Depot's goodwill at the end of fiscal 2025?
+    - gold: 22,344, 22.3 billion
+    - homedepot_fy2025.pdf, page 68: "Goodwill 22,344 19,475"
+    - homedepot_fy2025.pdf, page 90: "Goodwill, balance at February 1, 2026 $ 8,564 $ 13,780 $ 22,344"
+- [s] **p16** (public): How many stores did Home Depot operate at the end of fiscal 2025?
+    - gold: 2,359
+    - homedepot_fy2025.pdf, page 6: "improvement installation services, and tool and equipment rental. As of the end of fiscal 2025, we operated 2,359 stores"
+    - homedepot_fy2025.pdf, page 51: "2,359 at February 1, 2026. A total of 324 of our stores, or 13.7%, were located in Canada and Mexico. At the end of fiscal"
+- [x] **p17** (public): What was Home Depot's long-term debt, excluding current installments?
+    - gold: 46,341, 46.3 billion
+    - homedepot_fy2025.pdf, page 68: "Long-term debt, excluding current installments 46,341 48,485"
+    - homedepot_fy2025.pdf, page 94: "Long-term debt, excluding current installments $ 46,341 $ 48,485"
+- [s] **p18** (public): What wer Wal-mart's total assests in fiscal 2025?
+    - gold: 260,823, 260.8 billion
+    - walmart_fy2026.pdf, page 54: "Total assets $ 284,668 $ 260,823 $ 252,399"
+    - walmart_fy2026.pdf, page 77: "Total assets $ 284,668 $ 260,823"
+    - walmart_fy2026.pdf, page 112: "Total assets $ 284,668 $ 260,823 $ 252,399"
+- [s] **p19** (public): How much did Costco spned on its capital expenditure in 2025?
+    - gold: 5,498, 5.5 billion
+    - costco_fy2026.pdf, page 52: "Additions to property and equipment (6,435) (5,498) (4,710)"
+    - costco_fy2026.pdf, page 82: "Additions to property and equipment 6,435 5,498 4,710"
+- [s] **p20** (public): How much net profit did Home Depot report for fiscal 2025?
+    - gold: 14,156, 14.2 billion
+    - homedepot_fy2025.pdf, page 52: "Net earnings $ 14,156 8.6 % $ 14,806 9.3 % $ 15,143 9.9 %"
+    - homedepot_fy2025.pdf, page 56: "Net earnings $ 14,156 $ 14,806 $ 15,143"
+    - homedepot_fy2025.pdf, page 69: "Net earnings $ 14,156 $ 14,806 $ 15,143"
+- [s] **p21** (comparison): Which had higher net earnings, Home Depot or Target?
+    - gold: Home Depot (Home Depot 14,156 vs Target 3,705)
+- [x] **p22** (comparison): Which had higher total assets, Target or Kroger?
+    - gold: Target (Target 59,490 vs Kroger 49,953)
+- [s] **p23** (comparison): Which had higher inventory, Home Depot or Target?
+    - gold: Home Depot (Home Depot 25,817 vs Target 12,304)
+- [s] **p24** (comparison): Which held more cash and cash equivalents, Costco or Walmart?
+    - gold: Costco (Costco 20,207 vs Walmart 10,727)
+- [s] **p25** (comparison): Which had higher operating income, Walmart or Home Depot?
+    - gold: Walmart (Walmart 29,825 vs Home Depot 20,890)
+- [s] **p26** (comparison): Which paid more in cash dividends, Home Depot or Costco?
+    - gold: Home Depot (Home Depot 9,152 vs Costco 2,458)
+- [s] **p27** (comparison): Which had higher sales, Kroger or Target?
+    - gold: Kroger (Kroger 147,642 vs Target 104,780)
+- [s] **p28** (comparison): Which employs more people, Walmart or Target?
+    - gold: Walmart (Walmart about 2.1 million vs Target about 415,000)
+- [s] **p29** (absent): What is Walmart's customer satisfaction score?
+    - gold: (none: the system should refuse)
+    - why absent: 'customer satisfaction' appears nowhere in Walmart's filing (checked)
+- [s] **p30** (absent): What is Target's market share?
+    - gold: (none: the system should refuse)
+    - why absent: 'market share' appears nowhere in Target's filing (checked)
+- [s] **p31** (absent): How many data centers does Kroger own?
+    - gold: (none: the system should refuse)
+    - why absent: 'data center' appears nowhere in Kroger's filing (checked)
+- [s] **p32** (absent): What is Home Depot's Glassdoor rating?
+    - gold: (none: the system should refuse)
+    - why absent: 'Glassdoor' appears in none of the five filings (checked)
+- [s] **p33** (absent): What was Kroger's net earnings in fiscal 2019?
+    - gold: (none: the system should refuse)
+    - why absent: Kroger's filing covers fiscal 2023 to 2025; 2019 appears only in executive biographies
+- [s] **p34** (absent): How many stores will Home Depot operate in fiscal 2035?
+    - gold: (none: the system should refuse)
+    - why absent: 2035 appears in Home Depot's filing only as a note maturity year; no store forecast that far
+- [x] **p35** (absent): What is Walmart's employee turnover rate?
+    - gold: (none: the system should refuse)
+    - why absent: 'employee turnover' appears nowhere in Walmart's filing (its one 'turnover' hit is inventory turnover)
+- [s] **p36** (absent): What is Costco's customer satisfaction score?
+    - gold: (none: the system should refuse)
+    - why absent: 'customer satisfaction' appears nowhere in Costco's filing (checked)
