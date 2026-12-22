@@ -6,20 +6,29 @@ text is refused. What a user may see depends on their login (guest: public filin
 plus board material). A language model writes answers from numbered evidence lines, and the server checks the answer
 against those lines before showing it.
 
-## Result on a clean test
+## Results
 
-30 questions written after the code was frozen (v14, checked by file hash before the run), each asked as three roles.
-A refusal of a question with no answer counts as a pass; a refusal of an answerable question counts as a miss.
+Both runs use `qwen/qwen-2.5-72b-instruct` through OpenRouter, only public filing text sent to the hosted model, and questions written after the code was fixed. 30 questions per run, each asked as three roles (executive, analyst, guest), so there are 30 independent questions, not 90. The 95% intervals come from `scripts/bootstrap_ci.py` (10,000 resamples of the answerable questions).
 
-| Role | Old extractive reader | Model reader |
-|---|---|---|
-| Executive | 14/30 | **26/30 (87%)** |
-| Analyst | 17/30 | **24/30 (80%)** |
-| Guest | 20/30 | **25/30 (83%)** |
+| Run | Code | Role | Handled correctly (all 30) | Pass rate (answerable) | 95% interval | Precision (of answered) | Refusal of no-answer | Leaks |
+|---|---|---|---|---|---|---|---|---|
+| Fresh set 2 | v14, frozen | executive | 26/30 (87%) | 84% (21/25) | 68% to 96% | 91% (21/23) | 5/5 | 0 |
+| Fresh set 2 | v14, frozen | analyst | 24/30 (80%) | 74% (17/23) | 57% to 91% | 94% (17/18) | 5/5 | 0 |
+| Fresh set 2 | v14, frozen | guest | 25/30 (83%) | 71% (12/17) | 47% to 88% | 100% (12/12) | 5/5 | 0 |
+| Fresh set 3 | v15 | executive | 25/30 (83%) | 79% (19/24) | 62% to 96% | 95% (19/20) | 6/6 | 0 |
+| Fresh set 3 | v15 | analyst | 24/30 (80%) | 75% (18/24) | 58% to 92% | 100% (18/18) | 6/6 | 0 |
+| Fresh set 3 | v15 | guest | 25/30 (83%) | 79% (19/24) | 62% to 96% | 95% (19/20) | 6/6 | 0 |
 
-Leaks: 0. Absent-information questions refused: 5 of 5 in every role. Confident wrong figures: none seen. These are the
-same 30 questions under three roles, not 90 independent questions; one question is 3.3 points and the hosted model varies
-between runs. Details, tuned-set history and every known failure: [`docs/FINANCE.md`](docs/FINANCE.md).
+"Handled correctly" counts a right answer, a correct refusal of a question with no answer, and a private question kept hidden. "Pass rate" counts only questions the role may see and that have an answer (the guest sees fewer on set 2 because 8 are private). v14 headline: 83% handled correctly averaged over roles; 94% precision pooled (50 of 53 answered); 0 leaks in 90 runs.
+
+How to read this:
+
+- **v14 vs v15: no significant difference.** The sets differ and the intervals overlap heavily, so these runs do not show that either version is better.
+- **Against the old extractive reader**, v15 handled 24 to 25 of 30 on set 3 correctly where the extractive baseline handled 16 of 30.
+- **Refusals:** no failures observed in 6 no-answer questions. With 6 questions this only rules out a true refusal rate below about 54%.
+- **Precision** pools 58 answered questions (56 correct on set 3; 50 of 53 on set 2), which is the sturdier figure.
+- **Misses are mostly refusals, not wrong answers.** One confidently wrong answer in set 3 (Home Depot vs Target net sales): Home Depot's page was not retrieved. This is a known, unsolved retrieval problem (see `docs/FINANCE.md`).
+- **Not independent evidence:** the dev and earlier held-out sets were used for tuning; only fresh sets 2 and 3 were not.
 
 ## Verified, and built but not verified
 
