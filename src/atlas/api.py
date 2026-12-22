@@ -43,6 +43,8 @@ log = logging.getLogger("atlas.api")
 
 
 COOKIE = "atlas_session"
+CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; "
+       "img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
 
 
 class LoginRequest(BaseModel):
@@ -81,6 +83,9 @@ class RateLimiter:
             q = self.hits[client]
             while q and now - q[0] > 60:
                 q.popleft()
+            if len(self.hits) > 10000:                     # drop clients with no recent hits so memory stays bounded
+                for k in [k for k, v in self.hits.items() if k != client and (not v or now - v[-1] > 60)]:
+                    del self.hits[k]
             if len(q) >= self.per_minute:
                 return False
             q.append(now)
@@ -106,6 +111,14 @@ def create_app(cfg: Config, atlas: Atlas | None = None, tokens: dict[str, list[s
         guard = LoginGuard(cfg.auth.max_failed_logins, cfg.auth.lockout_minutes * 60)
 
     app.state.sessions, app.state.guard = sessions, guard   # exposed for tests
+
+    production = os.environ.get("ATLAS_PRODUCTION") == "1"
+    if production:                                         # refuse to start in a weak configuration
+        if sessions is None and not tokens:
+            raise RuntimeError("ATLAS_PRODUCTION=1 but neither login mode nor API tokens is configured "
+                               "(dev-header mode lets anyone claim any group)")
+        if sessions is not None and not cfg.auth.secure_cookie:
+            raise RuntimeError("ATLAS_PRODUCTION=1 requires [auth] secure_cookie = true (serve over HTTPS)")
 
     def bearer_groups(request: Request) -> list[str] | None:
         auth = request.headers.get("authorization", "")
@@ -140,10 +153,15 @@ def create_app(cfg: Config, atlas: Atlas | None = None, tokens: dict[str, list[s
             response = JSONResponse({"detail": "internal error"}, status_code=500)
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.headers["Cache-Control"] = "no-store"
+        response.headers["Content-Security-Policy"] = CSP
+        response.headers["X-Frame-Options"] = "DENY"
+        response.headers["Referrer-Policy"] = "no-referrer"
         return response
 
     @app.get("/health")
     def health():
+        if production:                                     # nothing about the corpus for unauthenticated callers
+            return {"status": "ok" if not svc.index_mismatch else "degraded"}
         with svc.lock:
             return {"status": "ok" if not svc.index_mismatch else "degraded", "chunks": len(svc.index),
                     "corpus_version": svc.corpus_version, "answerer": svc.answerer.name, "encoder": svc.encoder.name,
