@@ -59,3 +59,9 @@ def mutable_atlas(tmp_path, corpus_dir):
 @pytest.fixture
 def allow_external(monkeypatch):
     monkeypatch.setenv("ATLAS_ALLOW_EXTERNAL", "1")
+
+@pytest.fixture(autouse=True)
+def _clean_atlas_env(monkeypatch):
+    """A setting left in the shell (ATLAS_PRODUCTION=1 from running the server) must not change test outcomes."""
+    for name in ("ATLAS_PRODUCTION", "ATLAS_REQUIRE_AUTH", "ATLAS_RATE_LIMIT_PER_MIN", "ATLAS_API_TOKENS"):
+        monkeypatch.delenv(name, raising=False)

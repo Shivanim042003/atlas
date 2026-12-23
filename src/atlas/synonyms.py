@@ -10,6 +10,8 @@ GROUPS: list[tuple[re.Pattern, str]] = [
     (re.compile(r"\b(?:employees?|employs?|employed|employ|headcount|workforce|associates?|team members?)\b", re.I),
      "employees associates team members"),
     (re.compile(r"\bnet (?:income|earnings|profit)\b|\bprofit\b", re.I), "net income net earnings"),
+    (re.compile(r"\bcapital expenditures?\b|\bcapex\b|\bcapital spending\b", re.I),
+     "additions to property and equipment purchases of property and equipment"),
 ]
 
 

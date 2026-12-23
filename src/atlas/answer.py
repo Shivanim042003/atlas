@@ -330,6 +330,39 @@ def years_missing(question: str, cits: list[dict], store: Store) -> list[str]:
     return sorted(y for y in wanted if y not in text)
 
 
+_DATE = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+20\d\d"
+_SEP = r"(?:\s*,\s*(?:and\s+)?|\s+and\s+)"
+_NAME_LIST = re.compile(r"references?\s+to\s+(20\d\d(?:" + _SEP + r"20\d\d)*)[^.]{0,60}?years?\s+ended\s+(" + _DATE + r"(?:" + _SEP + _DATE + r")*)", re.I)
+_NAME_ONE = re.compile(r"fiscal(?:\s+year)?\s+(20\d\d)\s+(?:fiscal\s+year\s+)?ended\s+(" + _DATE + ")", re.I)
+_COVER = re.compile(r"for\s+the\s+fiscal\s+year\s+ended\s+(" + _DATE + ")", re.I)
+
+
+def fiscal_naming(page_texts) -> list[tuple[str, str]]:
+    """How a filing names its own fiscal years, read from its text: [("2025", "January 31, 2026"), ...], newest first.
+    Companies differ (Target and Kroger call the year that ended January 31, 2026 "2025"; Walmart calls it "2026"), and
+    a column headed "2025" can be the year before the one a question means. Sources, in order of trust: a sentence such
+    as "References to 2025, 2024 and 2023 are to the fiscal years ended January 31, 2026, ...", then "Fiscal 2025 ended
+    January 31, 2026", then the cover page's year-end date named by its calendar year."""
+    found: dict[str, str] = {}
+    cover = None
+    for text in page_texts:
+        flat = " ".join(text.split())
+        for m in _NAME_LIST.finditer(flat):
+            years = re.findall(r"20\d\d", m.group(1))
+            dates = re.findall(_DATE, m.group(2))
+            if len(years) == len(dates):
+                for y, d in zip(years, dates):
+                    found.setdefault(y, d)
+        for m in _NAME_ONE.finditer(flat):
+            found.setdefault(m.group(1), m.group(2))
+        if cover is None:
+            c = _COVER.search(flat)
+            cover = c.group(1) if c else None
+    if cover and not found:
+        found[cover[-4:]] = cover
+    return sorted(found.items(), reverse=True)[:3]
+
+
 class LLMGroundedAnswerer:
     """A language model writes the answer from numbered evidence lines and names the lines it used. Those lines become
     the citation. Works with any OpenAI-compatible endpoint: Ollama, OpenRouter, a hosted API."""
@@ -343,7 +376,12 @@ class LLMGroundedAnswerer:
         "side, set answer to null. (5) Write dates in full with the year, as they appear in the evidence. (6) If the "
         "evidence does not contain the answer, set answer to null. (7) A page marked SEGMENT PAGE reports one segment of "
         "a company, not the whole company: use it only if the question names that segment; otherwise answer from "
-        "company-wide lines, or set answer to null when there are none. Reply with JSON only: "
+        "company-wide lines, or set answer to null when there are none. (8) Each page heading says how that filing "
+        "names its years, for example (its years: 2025 = year ended January 31, 2026). Match the year in the question "
+        "to that period, not to a column whose heading merely contains the same number; balance-sheet columns are "
+        "dated, so use the column for the period end the heading names. (9) Capital expenditures are purchases of, or "
+        "additions to, property and equipment; total net cash used in investing activities is not capital expenditure. "
+        "Reply with JSON only: "
         '{"answer": string or null, "lines": ["L3", "L7"]} where lines lists every evidence line you used.')
     MAX_CITATIONS = 4
 
@@ -355,6 +393,20 @@ class LLMGroundedAnswerer:
         self.sleep = time.sleep
         self.name = f"llm-grounded:{cfg.model}"
         self.capabilities = Capabilities(False, False, cfg.max_context_tokens, 0)
+        self._naming: dict[str, str] = {}
+
+    def _years_note(self, store: Store, doc_id: str) -> str:
+        """The heading text that tells the reader how this filing names its years (read once per document)."""
+        if doc_id not in self._naming:
+            texts, page = [], 1
+            has_pages = getattr(store, "page_row", None)         # a store that cannot list its pages gets no note
+            while has_pages and has_pages(doc_id, page):
+                texts.append(" ".join(ln["text"] for ln in store.lines_for_page(doc_id, page)))
+                page += 1
+            pairs = fiscal_naming(texts)
+            self._naming[doc_id] = "; ".join(f"{y} = year ended {d}" for y, d in pairs)
+        note = self._naming[doc_id]
+        return f" (its years: {note})" if note else ""
 
     def _catalog(self, evidence: list[dict], store: Store) -> list[tuple[dict, dict]]:
         budget, used, seen, out = int(self.cfg.max_context_tokens * 0.6), 0, set(), []
@@ -372,6 +424,27 @@ class LLMGroundedAnswerer:
                 used += size
                 out.append((ev, ln))
         return out
+
+    def _attach_uncited(self, text: str, chosen: list[int], catalog: list, groups: dict) -> None:
+        """A figure the answer states that is in no cited line, but is in exactly one retrieved, authorized line, is
+        read from that line: attach it as a citation. The checks that follow are unchanged, so the figure must still
+        appear in the cited text and each named company must still have a comparable figure. Only value figures (a
+        comma, a decimal point or five digits) qualify, and a figure found in lines of more than one document is not
+        attached because the line it came from is then a guess."""
+        cited = _figures(" ".join(catalog[i][1]["text"] for i in chosen))
+        for raw in (m.rstrip(".,") for m in _FIGURE.findall(text)):
+            n = raw.replace(",", "")
+            if n in cited or not ("," in raw or "." in raw or len(n) >= 5):
+                continue
+            hits = [i for i, (_, ln) in enumerate(catalog) if i not in chosen and n in _figures(ln["text"])]
+            docs = {catalog[i][0]["doc_id"] for i in hits}
+            if hits and len(docs) == 1:
+                ev, ln = catalog[hits[0]]
+                groups.setdefault((ev["doc_id"], ev["page"]), []).append((ev, ln))
+                chosen.append(hits[0])
+                cited |= _figures(ln["text"])
+            if len(groups) >= self.MAX_CITATIONS:
+                return
 
     def answer(self, question: str, evidence: list[dict], store: Store) -> Answer:
         catalog = self._catalog(evidence, store)
@@ -392,7 +465,7 @@ class LLMGroundedAnswerer:
             if (ev["doc_id"], ev["page"]) != last:
                 last = (ev["doc_id"], ev["page"])
                 tag = " SEGMENT PAGE" if mark_segments and segment_page(store, ev["doc_id"], ev["page"]) else ""
-                parts.append(f"\n== {ev['doc_id']}, page {ev['page']}{tag} ==")
+                parts.append(f"\n== {ev['doc_id']}, page {ev['page']}{tag}{self._years_note(store, ev['doc_id'])} ==")
             parts.append(f"[L{i}] {' '.join(ln['text'].split())}")
         headers = {"Content-Type": "application/json"}
         key = os.environ.get(self.cfg.api_key_env)
@@ -428,6 +501,8 @@ class LLMGroundedAnswerer:
         for i in chosen:
             ev, ln = catalog[i]
             groups.setdefault((ev["doc_id"], ev["page"]), []).append((ev, ln))
+        if len(groups) < self.MAX_CITATIONS:
+            self._attach_uncited(text, chosen, catalog, groups)
         cites = []
         for (doc_id, page), items in list(groups.items())[: self.MAX_CITATIONS]:
             lines = sorted((ln for _, ln in items), key=lambda ln: ln["line_idx"])
@@ -662,6 +737,8 @@ def _llm_supported(answer: Answer, cits: list[dict], store: Store, question: str
     - numbers the question itself supplied are not claims;
     - an answer with no claimed number must reuse most of its new content words (not those of the question) from the cited lines."""
     source = " ".join(c.get("line_text") or "" for c in cits)
+    if not re.search(r"[A-Za-z]{3,}", source):              # cited lines that are only numbers say nothing about what they count
+        return False
     in_source = _figures(source)
     page_text = " ".join(ln["text"] for c in cits for ln in store.lines_for_page(c["doc_id"], c["page"]))
     in_page = _figures(page_text)
