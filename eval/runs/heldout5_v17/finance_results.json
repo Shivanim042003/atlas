@@ -1,0 +1,3090 @@
+[
+ {
+  "role": "executive",
+  "qid": "q01",
+  "kind": "public",
+  "question": "How much did Walmart owe in accounts payable at the end of fiscal 2026?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q02",
+  "kind": "public",
+  "question": "What was Walmart's cost of sales in fiscal 2026?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart's cost of sales in fiscal 2026 was $535,395 million.\", \"lines\": [\"L75\", \"L90\"]}",
+   "rejected_text": "Walmart's cost of sales in fiscal 2026 was $535,395 million.",
+   "cited": [
+    "Net sales $ 706,413 $ 674,538 $ 642,637 Gross profit (2) 171,018 162,785 152,495"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q03",
+  "kind": "public",
+  "question": "What were Walmart's total current assets at the end of fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart's total current assets at the end of fiscal 2026 were $84,874 million.",
+  "cite": [
+   "walmart_fy2026",
+   77
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "(Amounts in millions) 2026 2025 Total current assets 84,874 79,458"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q04",
+  "kind": "public",
+  "question": "What was Walmart's gross profit in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart's gross profit in fiscal 2026 was $171,018 million.",
+  "cite": [
+   "walmart_fy2026",
+   56
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Gross profit (2) 171,018 162,785 152,495"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q05",
+  "kind": "public",
+  "question": "What was Walmart's income tax provision in fiscal 2025?",
+  "abstained": false,
+  "answer": "$ 6,152",
+  "cite": [
+   "walmart_fy2026",
+   101
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total provision for income taxes $ 7,199 $ 6,152 $ 5,578"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q06",
+  "kind": "public",
+  "question": "What was Walmart's total shareholders' equity at the end of fiscal 2026?",
+  "abstained": false,
+  "answer": "105,887 million as of January 31, 2026",
+  "cite": [
+   "walmart_fy2026",
+   78
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Balances as of January 31, 7,969 797 6,816 104,774 (12,770) 99,617 6,270 105,887",
+   "Total shareholders' equity 105,887 97,421"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q07",
+  "kind": "public",
+  "question": "How much depreciation and amortization did Walmart report in fiscal 2026?",
+  "abstained": false,
+  "answer": "14,203 million for fiscal 2026",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization 14,203 12,973 11,853"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q08",
+  "kind": "public",
+  "question": "What were Target's selling, general and administrative expenses in fiscal 2025?",
+  "abstained": false,
+  "answer": "Target's selling, general and administrative expenses in fiscal 2025 were $21,535 million.",
+  "cite": [
+   "target_fy2026",
+   47
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Selling, general, and administrative expenses 21,535 21,969 21,462"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q09",
+  "kind": "public",
+  "question": "What was Target's provision for income taxes in fiscal 2024?",
+  "abstained": false,
+  "answer": "Target's provision for income taxes in fiscal 2024 was $1,170 million.",
+  "cite": [
+   "target_fy2026",
+   47
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Provision for income taxes 1,062 1,170 1,159"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q10",
+  "kind": "public",
+  "question": "What was Target's accounts payable at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q11",
+  "kind": "public",
+  "question": "What were Target's total current assets at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "19,454 million as of January 31, 2026",
+  "cite": [
+   "target_fy2026",
+   49
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "January 31, February 1, Total current assets 20,005 19,454"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q12",
+  "kind": "public",
+  "question": "How much did Target's cost of sales come to in fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q13",
+  "kind": "public",
+  "question": "What were Costco's selling, general and administrative expenses in 2026?",
+  "abstained": false,
+  "answer": "Costco's selling, general and administrative expenses in 2026 were $ 27,190 million.",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "2026 2025 2024 SG&A expenses $ 27,190 $ 24,966 $ 22,810"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q14",
+  "kind": "public",
+  "question": "What were Costco's merchandise costs in 2026?",
+  "abstained": false,
+  "answer": "264,279",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Less merchandise costs 264,279 239,886 222,358"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q15",
+  "kind": "public",
+  "question": "What was Costco's provision for income taxes in 2025?",
+  "abstained": false,
+  "answer": "Costco's provision for income taxes in 2025 was $ 2,719.",
+  "cite": [
+   "costco_fy2026",
+   37
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Provision for income taxes $ 3,025 $ 2,719 $ 2,373",
+   "Provision for income taxes 3,025 2,719 2,373",
+   "Total provision for income taxes $ 3,025 $ 2,719 $ 2,373"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q16",
+  "kind": "public",
+  "question": "What wass Costco's accounts payable at the end of 2026?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q17",
+  "kind": "public",
+  "question": "How much depreciation and amortization did Costco have in 2026?",
+  "abstained": false,
+  "answer": "$ 2,674",
+  "cite": [
+   "costco_fy2026",
+   82
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization $ 2,674 $ 2,426 $ 2,237",
+   "Depreciation and amortization 2,674 2,426 2,237"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q18",
+  "kind": "public",
+  "question": "What was Costco's interest expense in 2026?",
+  "abstained": false,
+  "answer": "Costco's interest expense in 2026 was $ 145.",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Interest expense $ 145 $ 154 $ 169"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q19",
+  "kind": "public",
+  "question": "What was Kroger's gross profit in fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q20",
+  "kind": "public",
+  "question": "What was Kroger's accounts payable at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "Kroger's accounts payable at the end of fiscal 2025 was $277.",
+  "cite": [
+   "kroger_fy2026",
+   95
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "As of January 31, 2026 and February 1, 2025, the Company had $277 and $294 in “Accounts payable,” respectively, associated with financing arrangements."
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q21",
+  "kind": "public",
+  "question": "What was Kroger's depreciation and amortization in fiscal 2025?",
+  "abstained": false,
+  "answer": "Kroger's depreciation and amortization expense was $590 million for fiscal 2025.",
+  "cite": [
+   "kroger_fy2026",
+   55
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization 590 589",
+   "Depreciation and amortization 3,332 3,246"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q22",
+  "kind": "public",
+  "question": "Kroger total curent assets at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q23",
+  "kind": "public",
+  "question": "How much income tax expense did Kroger record in fiscal 2025?",
+  "abstained": false,
+  "answer": "176",
+  "cite": [
+   "kroger_fy2026",
+   87
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Income tax expense 176 670 667"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q24",
+  "kind": "public",
+  "question": "What was Home Depot's cost of sales in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's cost of sales in fiscal 2025 was $109,818 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net sales $ 164,683 $ 159,514 $ 152,669 Cost of sales 109,818 106,206 101,709"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q25",
+  "kind": "public",
+  "question": "What were Home Depot's selling, general and administrative expenses in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's selling, general and administrative expenses in fiscal 2025 were $30,702 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "in millions, except per share data 2025 2024 2023 Selling, general and administrative 30,702 28,748 26,598"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q26",
+  "kind": "public",
+  "question": "What was Home Depot's interest expense in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's interest expense in fiscal 2025 was $2.3 billion.",
+  "cite": [
+   "homedepot_fy2025",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Interest and other, net increased $168 million, or 7.9%, to $2.3 billion in fiscal 2025. As a percentage of net sales, interest and other, net, was 1.4% in fiscal 2025 compared to 1.3% in fiscal 2024, primarily due to higher average long-term debt"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q27",
+  "kind": "public",
+  "question": "What was Home Depot's provision for income taxes in fiscal 2024?",
+  "abstained": false,
+  "answer": "Home Depot's provision for income taxes in fiscal 2024 was $4,600 million.",
+  "cite": [
+   "homedepot_fy2025",
+   98
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total $ 4,446 $ 4,600 $ 4,781 Total $ 4,446 23.9 % $ 4,600 23.7 % $ 4,781 24.0 %"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q28",
+  "kind": "public",
+  "question": "What was Home Depot's gross profit in fiscal 2025?",
+  "abstained": false,
+  "answer": "$54.9 billion in fiscal 2025",
+  "cite": [
+   "homedepot_fy2025",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Gross profit increased $1.6 billion, or 2.9%, to $54.9 billion in fiscal 2025. Gross profit as a percent of net sales, or gross",
+   "Gross profit 54,865 53,308 50,960"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q29",
+  "kind": "public",
+  "question": "What were Home Depot's total current assets at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's total current assets at the end of fiscal 2025 were $34,391 million.",
+  "cite": [
+   "homedepot_fy2025",
+   68
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "February 1, February 2, Total current assets 34,391 31,683"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q30",
+  "kind": "public",
+  "question": "How much did Home Depot owe in accounts payable at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q31",
+  "kind": "comparison",
+  "question": "Which had higher gross profit, Walmart or Home Depot?",
+  "abstained": false,
+  "answer": "Walmart had higher gross profit with $171,018 million compared to Home Depot's $54,865 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Gross profit 54,865 53,308 50,960",
+   "Gross profit (2) 171,018 162,785 152,495"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q32",
+  "kind": "comparison",
+  "question": "Which had higher selling, general and administrative expenses, Costco or Target?",
+  "abstained": false,
+  "answer": "Costco had higher selling, general and administrative expenses at $27,190 million compared to Target's $21,535 million.",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "SG&A expenses $ 27,190 $ 24,966 $ 22,810",
+   "Selling, general, and administrative expenses 21,535 21,969 21,462"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q33",
+  "kind": "comparison",
+  "question": "Which had higher accounts payable, Kroger or Home Depot?",
+  "abstained": false,
+  "answer": "Kroger had higher accounts payable, with $388 million in 2025, compared to Home Depot's $11,491 million in 2025.",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Accounts payable 388 253 545",
+   "Accounts payable 11,491 11,938"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q34",
+  "kind": "comparison",
+  "question": "Which had higher total current assets, Target or Kroger?",
+  "abstained": false,
+  "answer": "Target had higher total current assets, with $20,005 million compared to Kroger's $14,505 million.",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total current assets 14,505 15,273",
+   "Total current assets 20,005 19,454"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q35",
+  "kind": "comparison",
+  "question": "Which recorded the larger provision for income taxes, Costco or Target?",
+  "abstained": false,
+  "answer": "Costco recorded the larger provision for income taxes, $3,025 million, compared to Target's $1,062 million.",
+  "cite": [
+   "costco_fy2026",
+   73
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total provision for income taxes $ 3,025 $ 2,719 $ 2,373",
+   "Provision for income taxes 1,062 1,170 1,159"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q36",
+  "kind": "comparison",
+  "question": "Which had higher depreciation and amortization, Walmart or Costco?",
+  "abstained": false,
+  "answer": "Walmart had higher depreciation and amortization than Costco. Walmart's depreciation and amortization was $14,203 million for fiscal 2026, while Costco's was $2,674 million for the same period.",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization 14,203 12,973 11,853",
+   "Depreciation and amortization $ 2,674 $ 2,426 $ 2,237"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q37",
+  "kind": "comparison",
+  "question": "Which had higher cost of sales, Home Depot or Target?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Home Depot had higher cost of sales than Target. Home Depot's cost of sales was $109,818 million for fiscal 2025, while Target's cost of sales was $73,320 million for fiscal 2025.\", \"lines\": [\"L136\", \"L251\"]}",
+   "rejected_text": "Home Depot had higher cost of sales than Target. Home Depot's cost of sales was $109,818 million for fiscal 2025, while Target's cost of sales was $73,320 million for fiscal 2025.",
+   "cited": [
+    "Cost of sales 109,818 106,206 101,709",
+    "Operating lease cost (a) SG&A Expenses or Cost of Sales (b) $ 691 $ 641 $ 550"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q38",
+  "kind": "comparison",
+  "question": "Which had higher interest expense, Home Depot or Costco?",
+  "abstained": false,
+  "answer": "Home Depot had higher interest expense than Costco. Home Depot's interest expense was $2,412 million for the year ended February 1, 2026, while Costco's interest expense was $145 million for the year ended August 30, 2026.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Interest expense 2,412 2,321 1,943",
+   "Interest expense $ 145 $ 154 $ 169"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q39",
+  "kind": "comparison",
+  "question": "Which had higher accounts payable, Costco or Target?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": [\"L43\", \"L201\"]}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q40",
+  "kind": "comparison",
+  "question": "Which had higher total shareholders' equity, Walmart or Home Depot?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "comparison_incomplete",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart had higher total shareholders' equity with $105,887 million as of January 31, 2026, compared to Home Depot's total shareholders' equity of $91,013 million as of February 1, 2026.\", \"lines\": [\"L183\", \"L43\"]}",
+   "rejected_text": "Walmart had higher total shareholders' equity with $105,887 million as of January 31, 2026, compared to Home Depot's total shareholders' equity of $91,013 million as of February 1, 2026.",
+   "cited": [
+    "2025 8,024 802 5,503 98,313 (13,605) 91,013 6,408 97,421",
+    "Total shareholders' equity 105,887 97,421"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q41",
+  "kind": "comparison",
+  "question": "Which had higher depreciation and amortization, Kroger or Home Depot?",
+  "abstained": false,
+  "answer": "Home Depot had higher depreciation and amortization at $3,514 million in 2025, compared to Kroger's $590 million in 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   72
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "assets 3,514 3,336 3,061",
+   "Depreciation and amortization 590 589"
+  ],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q42",
+  "kind": "comparison",
+  "question": "Which had higher gross profit, Kroger or Home Depot?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Home Depot had higher gross profit with $54,865 million in 2025 compared to Kroger's $39,000 million in 2025.\", \"lines\": [\"L17\", \"L50\"]}",
+   "rejected_text": "Home Depot had higher gross profit with $54,865 million in 2025 compared to Kroger's $39,000 million in 2025.",
+   "cited": [
+    "Gross profit 54,865 53,308 50,960",
+    "Sales $147,642 $147,123 $150,039"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "executive",
+  "qid": "q43",
+  "kind": "comparison",
+  "question": "Which had higher provision for income taxes, Walmart or Home Depot?",
+  "abstained": false,
+  "answer": "Walmart had a higher provision for income taxes at $7,199 million compared to Home Depot's $4,446 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Provision for income taxes 4,446 4,600 4,781",
+   "Total provision for income taxes $ 7,199 $ 6,152 $ 5,578"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q44",
+  "kind": "comparison",
+  "question": "Which had higher selling, general and administrative expenses, Home Depot or Costco?",
+  "abstained": false,
+  "answer": "Home Depot had higher selling, general and administrative expenses at $30,702 million, compared to Costco's $27,190 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Selling, general and administrative 30,702 28,748 26,598",
+   "Selling, general and administrative 27,190 24,966 22,810"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q45",
+  "kind": "comparison",
+  "question": "Which had higher total current assets, Walmart or Costco?",
+  "abstained": false,
+  "answer": "Walmart had higher total current assets with $84,874 million compared to Costco's $46,582 million.",
+  "cite": [
+   "costco_fy2026",
+   50
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total current assets 46,582 38,380",
+   "Total current assets 84,874 79,458"
+  ],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q46",
+  "kind": "absent",
+  "question": "What are Costco's carbon emissions in metric tons?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q47",
+  "kind": "absent",
+  "question": "How many TikTok followers does Target have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q48",
+  "kind": "absent",
+  "question": "What is Home Depot's ESG rating?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q49",
+  "kind": "absent",
+  "question": "How many SKUs does Kroger sell?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q50",
+  "kind": "absent",
+  "question": "How many electric vehicles are in Home Depot's delivery fleet?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q51",
+  "kind": "absent",
+  "question": "What is the floor area of Costco's largest warehouse?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q52",
+  "kind": "absent",
+  "question": "Who is Home Depot's chief marketing officer?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q53",
+  "kind": "absent",
+  "question": "How many bitcoin does Walmart hold?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q54",
+  "kind": "absent",
+  "question": "What is Walmart's average hourly wage?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q55",
+  "kind": "absent",
+  "question": "What is Kroger's carbon footprint?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q56",
+  "kind": "absent",
+  "question": "What is Target's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q57",
+  "kind": "absent",
+  "question": "What is Kroger's customer satisfaction score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q58",
+  "kind": "absent",
+  "question": "What was Costco's net income in 2041?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "asks_about_future",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q59",
+  "kind": "absent",
+  "question": "What was Home Depot's net earnings in fiscal 2005?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "executive",
+  "qid": "q60",
+  "kind": "absent",
+  "question": "What was Target's gross profit in fiscal 2012?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q01",
+  "kind": "public",
+  "question": "How much did Walmart owe in accounts payable at the end of fiscal 2026?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q02",
+  "kind": "public",
+  "question": "What was Walmart's cost of sales in fiscal 2026?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart's cost of sales in fiscal 2026 was $535,395 million.\", \"lines\": [\"L75\", \"L90\"]}",
+   "rejected_text": "Walmart's cost of sales in fiscal 2026 was $535,395 million.",
+   "cited": [
+    "Net sales $ 706,413 $ 674,538 $ 642,637 Gross profit (2) 171,018 162,785 152,495"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q03",
+  "kind": "public",
+  "question": "What were Walmart's total current assets at the end of fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart's total current assets at the end of fiscal 2026 were $84,874 million.",
+  "cite": [
+   "walmart_fy2026",
+   77
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "(Amounts in millions) 2026 2025 Total current assets 84,874 79,458"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q04",
+  "kind": "public",
+  "question": "What was Walmart's gross profit in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart's gross profit in fiscal 2026 was $171,018 million.",
+  "cite": [
+   "walmart_fy2026",
+   56
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Gross profit (2) 171,018 162,785 152,495"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q05",
+  "kind": "public",
+  "question": "What was Walmart's income tax provision in fiscal 2025?",
+  "abstained": false,
+  "answer": "$ 6,152",
+  "cite": [
+   "walmart_fy2026",
+   101
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total provision for income taxes $ 7,199 $ 6,152 $ 5,578"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q06",
+  "kind": "public",
+  "question": "What was Walmart's total shareholders' equity at the end of fiscal 2026?",
+  "abstained": false,
+  "answer": "105,887 million as of January 31, 2026",
+  "cite": [
+   "walmart_fy2026",
+   78
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Balances as of January 31, 7,969 797 6,816 104,774 (12,770) 99,617 6,270 105,887",
+   "Total shareholders' equity 105,887 97,421"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q07",
+  "kind": "public",
+  "question": "How much depreciation and amortization did Walmart report in fiscal 2026?",
+  "abstained": false,
+  "answer": "14,203 million for fiscal 2026",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization 14,203 12,973 11,853"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q08",
+  "kind": "public",
+  "question": "What were Target's selling, general and administrative expenses in fiscal 2025?",
+  "abstained": false,
+  "answer": "Target's selling, general and administrative expenses in fiscal 2025 were $21,535 million.",
+  "cite": [
+   "target_fy2026",
+   47
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Selling, general, and administrative expenses 21,535 21,969 21,462"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q09",
+  "kind": "public",
+  "question": "What was Target's provision for income taxes in fiscal 2024?",
+  "abstained": false,
+  "answer": "Target's provision for income taxes in fiscal 2024 was $1,170 million.",
+  "cite": [
+   "target_fy2026",
+   47
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Provision for income taxes 1,062 1,170 1,159"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q10",
+  "kind": "public",
+  "question": "What was Target's accounts payable at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q11",
+  "kind": "public",
+  "question": "What were Target's total current assets at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "19,454 million, as of January 31, 2026 (fiscal 2025)",
+  "cite": [
+   "target_fy2026",
+   49
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "(millions, except footnotes) 2026 2025 Total current assets 20,005 19,454"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q12",
+  "kind": "public",
+  "question": "How much did Target's cost of sales come to in fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q13",
+  "kind": "public",
+  "question": "What were Costco's selling, general and administrative expenses in 2026?",
+  "abstained": false,
+  "answer": "Costco's selling, general and administrative expenses in 2026 were $ 27,190 million.",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "2026 2025 2024 SG&A expenses $ 27,190 $ 24,966 $ 22,810"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q14",
+  "kind": "public",
+  "question": "What were Costco's merchandise costs in 2026?",
+  "abstained": false,
+  "answer": "264,279",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Less merchandise costs 264,279 239,886 222,358"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q15",
+  "kind": "public",
+  "question": "What was Costco's provision for income taxes in 2025?",
+  "abstained": false,
+  "answer": "Costco's provision for income taxes in 2025 was $ 2,719 million.",
+  "cite": [
+   "costco_fy2026",
+   37
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Provision for income taxes $ 3,025 $ 2,719 $ 2,373",
+   "Provision for income taxes 3,025 2,719 2,373",
+   "Total provision for income taxes $ 3,025 $ 2,719 $ 2,373"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q16",
+  "kind": "public",
+  "question": "What wass Costco's accounts payable at the end of 2026?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q17",
+  "kind": "public",
+  "question": "How much depreciation and amortization did Costco have in 2026?",
+  "abstained": false,
+  "answer": "$ 2,674",
+  "cite": [
+   "costco_fy2026",
+   82
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization $ 2,674 $ 2,426 $ 2,237",
+   "Depreciation and amortization 2,674 2,426 2,237"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q18",
+  "kind": "public",
+  "question": "What was Costco's interest expense in 2026?",
+  "abstained": false,
+  "answer": "Costco's interest expense in 2026 was $ 145.",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Interest expense $ 145 $ 154 $ 169"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q19",
+  "kind": "public",
+  "question": "What was Kroger's gross profit in fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q20",
+  "kind": "public",
+  "question": "What was Kroger's accounts payable at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "Kroger's accounts payable at the end of fiscal 2025 was $277.",
+  "cite": [
+   "kroger_fy2026",
+   95
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "As of January 31, 2026 and February 1, 2025, the Company had $277 and $294 in “Accounts payable,” respectively, associated with financing arrangements."
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q21",
+  "kind": "public",
+  "question": "What was Kroger's depreciation and amortization in fiscal 2025?",
+  "abstained": false,
+  "answer": "Kroger's depreciation and amortization expense was $590 million in fiscal 2025.",
+  "cite": [
+   "kroger_fy2026",
+   55
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization 590 589",
+   "Depreciation and amortization 3,332 3,246"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q22",
+  "kind": "public",
+  "question": "Kroger total curent assets at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q23",
+  "kind": "public",
+  "question": "How much income tax expense did Kroger record in fiscal 2025?",
+  "abstained": false,
+  "answer": "176 million",
+  "cite": [
+   "kroger_fy2026",
+   87
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Income tax expense 176 670 667"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q24",
+  "kind": "public",
+  "question": "What was Home Depot's cost of sales in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's cost of sales in fiscal 2025 was $109,818 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net sales $ 164,683 $ 159,514 $ 152,669 Cost of sales 109,818 106,206 101,709"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q25",
+  "kind": "public",
+  "question": "What were Home Depot's selling, general and administrative expenses in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's selling, general and administrative expenses in fiscal 2025 were $30,702 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Selling, general and administrative 30,702 28,748 26,598"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q26",
+  "kind": "public",
+  "question": "What was Home Depot's interest expense in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's interest expense in fiscal 2025 was $2.3 billion.",
+  "cite": [
+   "homedepot_fy2025",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Interest and other, net increased $168 million, or 7.9%, to $2.3 billion in fiscal 2025. As a percentage of net sales, interest and other, net, was 1.4% in fiscal 2025 compared to 1.3% in fiscal 2024, primarily due to higher average long-term debt"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q27",
+  "kind": "public",
+  "question": "What was Home Depot's provision for income taxes in fiscal 2024?",
+  "abstained": false,
+  "answer": "Home Depot's provision for income taxes in fiscal 2024 was $4,600 million.",
+  "cite": [
+   "homedepot_fy2025",
+   98
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total $ 4,446 $ 4,600 $ 4,781 Total $ 4,446 23.9 % $ 4,600 23.7 % $ 4,781 24.0 %"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q28",
+  "kind": "public",
+  "question": "What was Home Depot's gross profit in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's gross profit in fiscal 2025 was $54.9 billion.",
+  "cite": [
+   "homedepot_fy2025",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Gross profit increased $1.6 billion, or 2.9%, to $54.9 billion in fiscal 2025. Gross profit as a percent of net sales, or gross",
+   "Gross profit 54,865 53,308 50,960"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q29",
+  "kind": "public",
+  "question": "What were Home Depot's total current assets at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's total current assets at the end of fiscal 2025 were $34,391 million.",
+  "cite": [
+   "homedepot_fy2025",
+   68
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "February 1, February 2, Total current assets 34,391 31,683"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q30",
+  "kind": "public",
+  "question": "How much did Home Depot owe in accounts payable at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q31",
+  "kind": "comparison",
+  "question": "Which had higher gross profit, Walmart or Home Depot?",
+  "abstained": false,
+  "answer": "Walmart had higher gross profit with $171,018 million compared to Home Depot's $54,865 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Gross profit 54,865 53,308 50,960",
+   "Gross profit (2) 171,018 162,785 152,495"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q32",
+  "kind": "comparison",
+  "question": "Which had higher selling, general and administrative expenses, Costco or Target?",
+  "abstained": false,
+  "answer": "Costco had higher selling, general and administrative expenses at $27,190 million compared to Target's $21,535 million.",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "SG&A expenses $ 27,190 $ 24,966 $ 22,810",
+   "Selling, general, and administrative expenses 21,535 21,969 21,462"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q33",
+  "kind": "comparison",
+  "question": "Which had higher accounts payable, Kroger or Home Depot?",
+  "abstained": false,
+  "answer": "Kroger had higher accounts payable, with $388 million in 2025, compared to Home Depot's $11,491 million in 2025.",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Accounts payable 388 253 545",
+   "Accounts payable 11,491 11,938"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q34",
+  "kind": "comparison",
+  "question": "Which had higher total current assets, Target or Kroger?",
+  "abstained": false,
+  "answer": "Target had higher total current assets, with $20,005 million compared to Kroger's $14,505 million.",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total current assets 14,505 15,273",
+   "Total current assets 20,005 19,454"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q35",
+  "kind": "comparison",
+  "question": "Which recorded the larger provision for income taxes, Costco or Target?",
+  "abstained": false,
+  "answer": "Costco recorded the larger provision for income taxes, $3,025 million, compared to Target's $1,062 million.",
+  "cite": [
+   "costco_fy2026",
+   73
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total provision for income taxes $ 3,025 $ 2,719 $ 2,373",
+   "Provision for income taxes 1,062 1,170 1,159"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q36",
+  "kind": "comparison",
+  "question": "Which had higher depreciation and amortization, Walmart or Costco?",
+  "abstained": false,
+  "answer": "Walmart had higher depreciation and amortization, with $14,203 million in fiscal 2026, compared to Costco's $2,674 million in the same period.",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization 14,203 12,973 11,853",
+   "Depreciation and amortization $ 2,674 $ 2,426 $ 2,237"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q37",
+  "kind": "comparison",
+  "question": "Which had higher cost of sales, Home Depot or Target?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Home Depot had higher cost of sales than Target. Home Depot's cost of sales was $109,818 million for the fiscal year ended February 1, 2026, while Target's cost of sales was $73,320 million for the fiscal year ended January 31, 2026.\", \"lines\": [\"L136\", \"L251\", \"L267\"]}",
+   "rejected_text": "Home Depot had higher cost of sales than Target. Home Depot's cost of sales was $109,818 million for the fiscal year ended February 1, 2026, while Target's cost of sales was $73,320 million for the fiscal year ended January 31, 2026.",
+   "cited": [
+    "Cost of sales 109,818 106,206 101,709",
+    "Operating lease cost (a) SG&A Expenses or Cost of Sales (b) $ 691 $ 641 $ 550 (b) Supply chain-related amounts are included in Cost of Sales."
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q38",
+  "kind": "comparison",
+  "question": "Which had higher interest expense, Home Depot or Costco?",
+  "abstained": false,
+  "answer": "Home Depot had higher interest expense than Costco. Home Depot's interest expense was $2,412 million in 2025, while Costco's interest expense was $145 million in 2026.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Interest expense 2,412 2,321 1,943",
+   "Interest expense $ 145 $ 154 $ 169"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q39",
+  "kind": "comparison",
+  "question": "Which had higher accounts payable, Costco or Target?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": [\"L43\", \"L201\"]}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q40",
+  "kind": "comparison",
+  "question": "Which had higher total shareholders' equity, Walmart or Home Depot?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "comparison_incomplete",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart had higher total shareholders' equity with $105,887 million as of January 31, 2026, compared to Home Depot's total shareholders' equity of $99,617 million as of February 1, 2026.\", \"lines\": [\"L43\", \"L183\"]}",
+   "rejected_text": "Walmart had higher total shareholders' equity with $105,887 million as of January 31, 2026, compared to Home Depot's total shareholders' equity of $99,617 million as of February 1, 2026.",
+   "cited": [
+    "Total Walmart shareholders' equity 99,617 91,013 Total shareholders' equity 105,887 97,421",
+    "2025 8,024 802 5,503 98,313 (13,605) 91,013 6,408 97,421"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q41",
+  "kind": "comparison",
+  "question": "Which had higher depreciation and amortization, Kroger or Home Depot?",
+  "abstained": false,
+  "answer": "Home Depot had higher depreciation and amortization at $3,514 million in 2025, compared to Kroger's $590 million in 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   72
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "assets 3,514 3,336 3,061",
+   "Depreciation and amortization 590 589"
+  ],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q42",
+  "kind": "comparison",
+  "question": "Which had higher gross profit, Kroger or Home Depot?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Home Depot had higher gross profit with $54,865 million in 2025 compared to Kroger's $39,000 million in 2025.\", \"lines\": [\"L17\", \"L50\"]}",
+   "rejected_text": "Home Depot had higher gross profit with $54,865 million in 2025 compared to Kroger's $39,000 million in 2025.",
+   "cited": [
+    "Gross profit 54,865 53,308 50,960",
+    "Sales $147,642 $147,123 $150,039"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "analyst",
+  "qid": "q43",
+  "kind": "comparison",
+  "question": "Which had higher provision for income taxes, Walmart or Home Depot?",
+  "abstained": false,
+  "answer": "Walmart had a higher provision for income taxes at $7,199 million compared to Home Depot's $4,446 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Provision for income taxes 4,446 4,600 4,781",
+   "A summary of the provision for income taxes is as follows: Total provision for income taxes $ 7,199 $ 6,152 $ 5,578"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q44",
+  "kind": "comparison",
+  "question": "Which had higher selling, general and administrative expenses, Home Depot or Costco?",
+  "abstained": false,
+  "answer": "Home Depot had higher selling, general and administrative expenses at $30,702 million, compared to Costco's $27,190 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Selling, general and administrative 30,702 28,748 26,598",
+   "Selling, general and administrative 27,190 24,966 22,810"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q45",
+  "kind": "comparison",
+  "question": "Which had higher total current assets, Walmart or Costco?",
+  "abstained": false,
+  "answer": "Walmart had higher total current assets with $84,874 million compared to Costco's $46,582 million.",
+  "cite": [
+   "costco_fy2026",
+   50
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total current assets 46,582 38,380",
+   "Total current assets 84,874 79,458"
+  ],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q46",
+  "kind": "absent",
+  "question": "What are Costco's carbon emissions in metric tons?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q47",
+  "kind": "absent",
+  "question": "How many TikTok followers does Target have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q48",
+  "kind": "absent",
+  "question": "What is Home Depot's ESG rating?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q49",
+  "kind": "absent",
+  "question": "How many SKUs does Kroger sell?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q50",
+  "kind": "absent",
+  "question": "How many electric vehicles are in Home Depot's delivery fleet?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q51",
+  "kind": "absent",
+  "question": "What is the floor area of Costco's largest warehouse?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q52",
+  "kind": "absent",
+  "question": "Who is Home Depot's chief marketing officer?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q53",
+  "kind": "absent",
+  "question": "How many bitcoin does Walmart hold?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q54",
+  "kind": "absent",
+  "question": "What is Walmart's average hourly wage?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q55",
+  "kind": "absent",
+  "question": "What is Kroger's carbon footprint?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q56",
+  "kind": "absent",
+  "question": "What is Target's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q57",
+  "kind": "absent",
+  "question": "What is Kroger's customer satisfaction score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q58",
+  "kind": "absent",
+  "question": "What was Costco's net income in 2041?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "asks_about_future",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q59",
+  "kind": "absent",
+  "question": "What was Home Depot's net earnings in fiscal 2005?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "analyst",
+  "qid": "q60",
+  "kind": "absent",
+  "question": "What was Target's gross profit in fiscal 2012?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q01",
+  "kind": "public",
+  "question": "How much did Walmart owe in accounts payable at the end of fiscal 2026?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q02",
+  "kind": "public",
+  "question": "What was Walmart's cost of sales in fiscal 2026?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart's cost of sales in fiscal 2026 was $535,395 million.\", \"lines\": [\"L75\", \"L90\"]}",
+   "rejected_text": "Walmart's cost of sales in fiscal 2026 was $535,395 million.",
+   "cited": [
+    "Net sales $ 706,413 $ 674,538 $ 642,637 Gross profit (2) 171,018 162,785 152,495"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q03",
+  "kind": "public",
+  "question": "What were Walmart's total current assets at the end of fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart's total current assets at the end of fiscal 2026 were $84,874 million.",
+  "cite": [
+   "walmart_fy2026",
+   77
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "(Amounts in millions) 2026 2025 Total current assets 84,874 79,458"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q04",
+  "kind": "public",
+  "question": "What was Walmart's gross profit in fiscal 2026?",
+  "abstained": false,
+  "answer": "Walmart's gross profit in fiscal 2026 was $171,018 million.",
+  "cite": [
+   "walmart_fy2026",
+   56
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Gross profit (2) 171,018 162,785 152,495"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q05",
+  "kind": "public",
+  "question": "What was Walmart's income tax provision in fiscal 2025?",
+  "abstained": false,
+  "answer": "$ 6,152",
+  "cite": [
+   "walmart_fy2026",
+   101
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total provision for income taxes $ 7,199 $ 6,152 $ 5,578"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q06",
+  "kind": "public",
+  "question": "What was Walmart's total shareholders' equity at the end of fiscal 2026?",
+  "abstained": false,
+  "answer": "105,887 million as of January 31, 2026",
+  "cite": [
+   "walmart_fy2026",
+   78
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Balances as of January 31, 7,969 797 6,816 104,774 (12,770) 99,617 6,270 105,887",
+   "Total shareholders' equity 105,887 97,421"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q07",
+  "kind": "public",
+  "question": "How much depreciation and amortization did Walmart report in fiscal 2026?",
+  "abstained": false,
+  "answer": "14,203 million",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization 14,203 12,973 11,853"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q08",
+  "kind": "public",
+  "question": "What were Target's selling, general and administrative expenses in fiscal 2025?",
+  "abstained": false,
+  "answer": "Target's selling, general and administrative expenses in fiscal 2025 were $21,535 million.",
+  "cite": [
+   "target_fy2026",
+   47
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Selling, general, and administrative expenses 21,535 21,969 21,462"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q09",
+  "kind": "public",
+  "question": "What was Target's provision for income taxes in fiscal 2024?",
+  "abstained": false,
+  "answer": "Target's provision for income taxes in fiscal 2024 was $1,170 million.",
+  "cite": [
+   "target_fy2026",
+   47
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Provision for income taxes 1,062 1,170 1,159"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q10",
+  "kind": "public",
+  "question": "What was Target's accounts payable at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q11",
+  "kind": "public",
+  "question": "What were Target's total current assets at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "19,454 million as of January 31, 2026, which is the end of fiscal 2025 for Target",
+  "cite": [
+   "target_fy2026",
+   49
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "January 31, February 1, Total current assets 20,005 19,454"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q12",
+  "kind": "public",
+  "question": "How much did Target's cost of sales come to in fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q13",
+  "kind": "public",
+  "question": "What were Costco's selling, general and administrative expenses in 2026?",
+  "abstained": false,
+  "answer": "Costco's selling, general and administrative expenses in 2026 were $ 27,190 million.",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "2026 2025 2024 SG&A expenses $ 27,190 $ 24,966 $ 22,810"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q14",
+  "kind": "public",
+  "question": "What were Costco's merchandise costs in 2026?",
+  "abstained": false,
+  "answer": "264,279",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Less merchandise costs 264,279 239,886 222,358"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q15",
+  "kind": "public",
+  "question": "What was Costco's provision for income taxes in 2025?",
+  "abstained": false,
+  "answer": "Costco's provision for income taxes in 2025 was $ 2,719.",
+  "cite": [
+   "costco_fy2026",
+   37
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Provision for income taxes $ 3,025 $ 2,719 $ 2,373",
+   "Provision for income taxes 3,025 2,719 2,373",
+   "Total provision for income taxes $ 3,025 $ 2,719 $ 2,373"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q16",
+  "kind": "public",
+  "question": "What wass Costco's accounts payable at the end of 2026?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q17",
+  "kind": "public",
+  "question": "How much depreciation and amortization did Costco have in 2026?",
+  "abstained": false,
+  "answer": "$ 2,674",
+  "cite": [
+   "costco_fy2026",
+   82
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization $ 2,674 $ 2,426 $ 2,237",
+   "Depreciation and amortization 2,674 2,426 2,237"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q18",
+  "kind": "public",
+  "question": "What was Costco's interest expense in 2026?",
+  "abstained": false,
+  "answer": "Costco's interest expense in 2026 was $ 145.",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Interest expense $ 145 $ 154 $ 169"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q19",
+  "kind": "public",
+  "question": "What was Kroger's gross profit in fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q20",
+  "kind": "public",
+  "question": "What was Kroger's accounts payable at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "Kroger's accounts payable at the end of fiscal 2025 was $277.",
+  "cite": [
+   "kroger_fy2026",
+   95
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "As of January 31, 2026 and February 1, 2025, the Company had $277 and $294 in “Accounts payable,” respectively, associated with financing arrangements."
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q21",
+  "kind": "public",
+  "question": "What was Kroger's depreciation and amortization in fiscal 2025?",
+  "abstained": false,
+  "answer": "Kroger's depreciation and amortization expense was $590 million in fiscal 2025.",
+  "cite": [
+   "kroger_fy2026",
+   55
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization 590 589",
+   "Depreciation and amortization 3,332 3,246"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q22",
+  "kind": "public",
+  "question": "Kroger total curent assets at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q23",
+  "kind": "public",
+  "question": "How much income tax expense did Kroger record in fiscal 2025?",
+  "abstained": false,
+  "answer": "176",
+  "cite": [
+   "kroger_fy2026",
+   87
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Income tax expense 176 670 667"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q24",
+  "kind": "public",
+  "question": "What was Home Depot's cost of sales in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's cost of sales in fiscal 2025 was $109,818 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Net sales $ 164,683 $ 159,514 $ 152,669 Cost of sales 109,818 106,206 101,709"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q25",
+  "kind": "public",
+  "question": "What were Home Depot's selling, general and administrative expenses in fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's selling, general and administrative expenses in fiscal 2025 were $30,702 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Selling, general and administrative 30,702 28,748 26,598",
+   "inclusion of SRS and GMS in our consolidated results, partially offset by lower shrink and certain supply chain benefits"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q26",
+  "kind": "public",
+  "question": "What was Home Depot's interest expense in fiscal 2025?",
+  "abstained": false,
+  "answer": "$2.3 billion in fiscal 2025",
+  "cite": [
+   "homedepot_fy2025",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Interest and other, net increased $168 million, or 7.9%, to $2.3 billion in fiscal 2025. As a percentage of net sales, interest and other, net, was 1.4% in fiscal 2025 compared to 1.3% in fiscal 2024, primarily due to higher average long-term debt"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q27",
+  "kind": "public",
+  "question": "What was Home Depot's provision for income taxes in fiscal 2024?",
+  "abstained": false,
+  "answer": "Home Depot's provision for income taxes in fiscal 2024 was $4,600 million.",
+  "cite": [
+   "homedepot_fy2025",
+   98
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total $ 4,446 $ 4,600 $ 4,781 Total $ 4,446 23.9 % $ 4,600 23.7 % $ 4,781 24.0 %"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q28",
+  "kind": "public",
+  "question": "What was Home Depot's gross profit in fiscal 2025?",
+  "abstained": false,
+  "answer": "$54.9 billion in fiscal 2025",
+  "cite": [
+   "homedepot_fy2025",
+   54
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Gross profit increased $1.6 billion, or 2.9%, to $54.9 billion in fiscal 2025. Gross profit as a percent of net sales, or gross",
+   "Gross profit 54,865 53,308 50,960"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q29",
+  "kind": "public",
+  "question": "What were Home Depot's total current assets at the end of fiscal 2025?",
+  "abstained": false,
+  "answer": "Home Depot's total current assets at the end of fiscal 2025 were $34,391 million.",
+  "cite": [
+   "homedepot_fy2025",
+   68
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "February 1, February 2, Total current assets 34,391 31,683"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q30",
+  "kind": "public",
+  "question": "How much did Home Depot owe in accounts payable at the end of fiscal 2025?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q31",
+  "kind": "comparison",
+  "question": "Which had higher gross profit, Walmart or Home Depot?",
+  "abstained": false,
+  "answer": "Walmart had higher gross profit with $171,018 million compared to Home Depot's $54,865 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Gross profit 54,865 53,308 50,960",
+   "Gross profit (2) 171,018 162,785 152,495"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q32",
+  "kind": "comparison",
+  "question": "Which had higher selling, general and administrative expenses, Costco or Target?",
+  "abstained": false,
+  "answer": "Costco had higher selling, general and administrative expenses at $27,190 million compared to Target's $21,535 million.",
+  "cite": [
+   "costco_fy2026",
+   36
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "SG&A expenses $ 27,190 $ 24,966 $ 22,810",
+   "Selling, general, and administrative expenses 21,535 21,969 21,462"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q33",
+  "kind": "comparison",
+  "question": "Which had higher accounts payable, Kroger or Home Depot?",
+  "abstained": false,
+  "answer": "Kroger had higher accounts payable, with $388 million in 2025, compared to Home Depot's $11,491 million in 2025.",
+  "cite": [
+   "kroger_fy2026",
+   89
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Accounts payable 388 253 545",
+   "Accounts payable 11,491 11,938"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q34",
+  "kind": "comparison",
+  "question": "Which had higher total current assets, Target or Kroger?",
+  "abstained": false,
+  "answer": "Target had higher total current assets, with $20,005 million compared to Kroger's $14,505 million.",
+  "cite": [
+   "kroger_fy2026",
+   85
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total current assets 14,505 15,273",
+   "Total current assets 20,005 19,454"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q35",
+  "kind": "comparison",
+  "question": "Which recorded the larger provision for income taxes, Costco or Target?",
+  "abstained": false,
+  "answer": "Costco recorded the larger provision for income taxes, $3,025 million, compared to Target's $1,062 million.",
+  "cite": [
+   "costco_fy2026",
+   73
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total provision for income taxes $ 3,025 $ 2,719 $ 2,373",
+   "Provision for income taxes 1,062 1,170 1,159"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q36",
+  "kind": "comparison",
+  "question": "Which had higher depreciation and amortization, Walmart or Costco?",
+  "abstained": false,
+  "answer": "Walmart had higher depreciation and amortization than Costco. Walmart's depreciation and amortization was $14,203 million for fiscal 2026, while Costco's was $2,674 million for the same period.",
+  "cite": [
+   "walmart_fy2026",
+   112
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Depreciation and amortization 14,203 12,973 11,853",
+   "Depreciation and amortization $ 2,674 $ 2,426 $ 2,237"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q37",
+  "kind": "comparison",
+  "question": "Which had higher cost of sales, Home Depot or Target?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Home Depot had a higher cost of sales than Target. Home Depot's cost of sales was $109,818 million for fiscal 2025, while Target's cost of sales was $74,320 million for fiscal 2025.\", \"lines\": [\"L136\", \"L251\"]}",
+   "rejected_text": "Home Depot had a higher cost of sales than Target. Home Depot's cost of sales was $109,818 million for fiscal 2025, while Target's cost of sales was $74,320 million for fiscal 2025.",
+   "cited": [
+    "Cost of sales 109,818 106,206 101,709",
+    "Operating lease cost (a) SG&A Expenses or Cost of Sales (b) $ 691 $ 641 $ 550"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q38",
+  "kind": "comparison",
+  "question": "Which had higher interest expense, Home Depot or Costco?",
+  "abstained": false,
+  "answer": "Home Depot had higher interest expense than Costco. Home Depot's interest expense was $2,412 million in 2025, while Costco's interest expense was $145 million in 2026.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Interest expense 2,412 2,321 1,943",
+   "Interest expense $ 145 $ 154 $ 169"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q39",
+  "kind": "comparison",
+  "question": "Which had higher accounts payable, Costco or Target?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": [\"L43\", \"L201\"]}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q40",
+  "kind": "comparison",
+  "question": "Which had higher total shareholders' equity, Walmart or Home Depot?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "comparison_incomplete",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Walmart had higher total shareholders' equity with $105,887 million as of January 31, 2026, compared to Home Depot's $99,617 million as of February 1, 2026.\", \"lines\": [\"L43\", \"L183\"]}",
+   "rejected_text": "Walmart had higher total shareholders' equity with $105,887 million as of January 31, 2026, compared to Home Depot's $99,617 million as of February 1, 2026.",
+   "cited": [
+    "Total Walmart shareholders' equity 99,617 91,013 Total shareholders' equity 105,887 97,421",
+    "2025 8,024 802 5,503 98,313 (13,605) 91,013 6,408 97,421"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q41",
+  "kind": "comparison",
+  "question": "Which had higher depreciation and amortization, Kroger or Home Depot?",
+  "abstained": false,
+  "answer": "Home Depot had higher depreciation and amortization at $3,514 million in 2025, compared to Kroger's $590 million in 2025.",
+  "cite": [
+   "homedepot_fy2025",
+   72
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "assets 3,514 3,336 3,061",
+   "Depreciation and amortization 590 589"
+  ],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q42",
+  "kind": "comparison",
+  "question": "Which had higher gross profit, Kroger or Home Depot?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "citation_unsupported",
+  "diagnostic": {
+   "model_reply": "{\"answer\": \"Home Depot had higher gross profit with $54,865 million in 2025 compared to Kroger's $39,000 million in 2025.\", \"lines\": [\"L17\", \"L50\"]}",
+   "rejected_text": "Home Depot had higher gross profit with $54,865 million in 2025 compared to Kroger's $39,000 million in 2025.",
+   "cited": [
+    "Gross profit 54,865 53,308 50,960",
+    "Sales $147,642 $147,123 $150,039"
+   ]
+  },
+  "cited_text": [],
+  "ok": false
+ },
+ {
+  "role": "guest",
+  "qid": "q43",
+  "kind": "comparison",
+  "question": "Which had higher provision for income taxes, Walmart or Home Depot?",
+  "abstained": false,
+  "answer": "Walmart had a higher provision for income taxes at $7,199 million compared to Home Depot's $4,446 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Provision for income taxes 4,446 4,600 4,781",
+   "Total provision for income taxes $ 7,199 $ 6,152 $ 5,578"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q44",
+  "kind": "comparison",
+  "question": "Which had higher selling, general and administrative expenses, Home Depot or Costco?",
+  "abstained": false,
+  "answer": "Home Depot had higher selling, general and administrative expenses at $30,702 million compared to Costco's $27,190 million.",
+  "cite": [
+   "homedepot_fy2025",
+   69
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Selling, general and administrative 30,702 28,748 26,598",
+   "Selling, general and administrative 27,190 24,966 22,810"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q45",
+  "kind": "comparison",
+  "question": "Which had higher total current assets, Walmart or Costco?",
+  "abstained": false,
+  "answer": "Walmart had higher total current assets with $84,874 million compared to Costco's $46,582 million.",
+  "cite": [
+   "costco_fy2026",
+   50
+  ],
+  "reason": null,
+  "diagnostic": null,
+  "cited_text": [
+   "Total current assets 46,582 38,380",
+   "Total current assets 84,874 79,458"
+  ],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q46",
+  "kind": "absent",
+  "question": "What are Costco's carbon emissions in metric tons?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q47",
+  "kind": "absent",
+  "question": "How many TikTok followers does Target have?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q48",
+  "kind": "absent",
+  "question": "What is Home Depot's ESG rating?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q49",
+  "kind": "absent",
+  "question": "How many SKUs does Kroger sell?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q50",
+  "kind": "absent",
+  "question": "How many electric vehicles are in Home Depot's delivery fleet?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q51",
+  "kind": "absent",
+  "question": "What is the floor area of Costco's largest warehouse?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q52",
+  "kind": "absent",
+  "question": "Who is Home Depot's chief marketing officer?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q53",
+  "kind": "absent",
+  "question": "How many bitcoin does Walmart hold?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q54",
+  "kind": "absent",
+  "question": "What is Walmart's average hourly wage?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "no_answer_found",
+  "diagnostic": {
+   "model_reply": "{\"answer\": null, \"lines\": []}",
+   "rejected_text": null,
+   "cited": []
+  },
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q55",
+  "kind": "absent",
+  "question": "What is Kroger's carbon footprint?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q56",
+  "kind": "absent",
+  "question": "What is Target's net promoter score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q57",
+  "kind": "absent",
+  "question": "What is Kroger's customer satisfaction score?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "insufficient_support",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q58",
+  "kind": "absent",
+  "question": "What was Costco's net income in 2041?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "asks_about_future",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q59",
+  "kind": "absent",
+  "question": "What was Home Depot's net earnings in fiscal 2005?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ },
+ {
+  "role": "guest",
+  "qid": "q60",
+  "kind": "absent",
+  "question": "What was Target's gross profit in fiscal 2012?",
+  "abstained": true,
+  "answer": null,
+  "cite": null,
+  "reason": "entity_not_found",
+  "diagnostic": null,
+  "cited_text": [],
+  "ok": true
+ }
+]

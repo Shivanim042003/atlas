@@ -53,3 +53,8 @@ Written before any v17 run:
 | `src/atlas/textutil.py` | `ffe68f306f04343a0b5478921c94b9822ffd215d547ef89997daeba66e77ffce` |
 | `configs/finance.toml` | `255cc6d9c37b5adc7997a139b4420c46b0d49842b60d489eab512e79a3f65301` |
 | `configs/finance_llm.toml` | `4fc52ad5ea624bcf45745a60d60d06ca9df33929f17ecc381912f85f96400810` |
+### v17 result on set 5 (added after the runs)
+
+Executive role, pass rate: v17 60% (27/45), v16 56% (25/45). v17 minus v16 is +4 points, 95% interval -4 to +13, so by the criteria above
+it is reported as **not distinguishable**. v17 minus the keyword baseline is +24 points (+4 to +44). 0 leaks in every run. Details and the
+diagnosis of each change are in `docs/FAILURES.md`. The saved runs are in `eval/runs/heldout5_v16`, `heldout5_v17` and `heldout5_baseline`.

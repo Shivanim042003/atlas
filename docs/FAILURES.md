@@ -88,3 +88,43 @@ answered); refusal of no-answer questions 5/5 for every role; leaks 0.
 
 Why the remaining changes wait: they would change `answer.py` after set 4's misses were read, so they need a new
 frozen version and a fresh question set to be tested without bias.
+
+## Set 5 (60 questions; frozen v16 against frozen v17)
+
+Set 5 was committed before any v17 code existed. It has 30 fact questions, 15 comparisons and 15 questions the filings cannot
+answer. Every figure was read mechanically from the filing text; 20 of the 60 were also checked by hand against the PDF pages.
+
+**Result.** v17 is not distinguishable from v16, which is what the criteria written in `docs/FREEZE.md` said to report.
+
+| Executive role, 45 answerable questions | Pass rate | 95% interval | Difference | 95% interval of the difference |
+|---|---|---|---|---|
+| v17 | 60% (27/45) | 44% to 73% | v17 minus v16: **+4 pts** | -4 to +13 (not distinguishable) |
+| v16 | 56% (25/45) | 40% to 69% | v17 minus baseline: **+24 pts** | **+4 to +44** (distinguishable) |
+| Keyword baseline | about 36% (16/45) | | v16 minus baseline: +20 pts | -2 to +40 (not distinguishable) |
+
+The analyst and guest roles give the same picture (v17 minus v16: +7, interval -2 to +18; and +4, interval -4 to +13). All 15 no-answer
+questions were refused by both versions, there were 0 leaks, and v17's precision (correct among answered) was 82% (27/33) against 76% (25/33).
+
+**What the four v17 changes did**, from a question-by-question comparison of the two runs (executive role):
+
+- *Fiscal-year naming in the page heading.* Helped on q29 (Home Depot current assets): the same line was cited, and the reader now took
+  the column for the year ended February 1, 2026 instead of the year before. On q20 (Kroger) it moved the answer from the prior-year
+  $294 to the current-year $277, but both are the wrong line.
+- *Capital-expenditure wording.* Not tested: set 5 has no capital-expenditure question.
+- *Refusing citations that contain only numbers.* No answer that v16 got right was refused because of it.
+- *Attaching the retrieved line for an uncited figure.* Citation counts rose in one question (q21), which stayed wrong. It rescued nothing.
+
+Net changes were three questions fixed (q06, q29, q44) and one broken (q33). Only q29 traces to a change. On q06, q33 and q44 both versions
+cited the same lines and the model reached different conclusions, so those are ordinary run-to-run variation, not evidence for or against v17.
+
+**Why the remaining questions were missed** (v17):
+
+1. *The right line was not retrieved.* Kroger accounts payable (q20, q33): the reader cites small payables figures from notes (277 and
+   294 "associated with financing arrangements"; 388) instead of the balance sheet's 10,488. A prompt cannot fix a line that is not in the evidence.
+2. *A correct figure that no cited line states is refused.* q02: the reader computed Walmart's cost of sales as 706,413 minus 171,018 = 535,395,
+   which is right, but cited the sales and gross-profit line. The check refused it. This is the intended behaviour.
+3. *The reader invented the figure for the missing side of a comparison.* q37 (Target cost of sales "$73,320 million") and q42 (Kroger gross
+   profit "$39,000 million") were rejected by the citation check, so the user sees a refusal, not a made-up number. v16 said "not provided".
+4. *A different line with the same label.* q41 (Home Depot depreciation and amortization 3,514 instead of 3,273), the same answer in both versions.
+
+Other misses on this set were not diagnosed. Set 5 is now a development set; a later version needs a new freeze and a new set.
